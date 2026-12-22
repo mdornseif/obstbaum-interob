@@ -6,6 +6,7 @@
 Schreibt ORDNER/obstbaum.qgz und legt die Darstellung zusätzlich in obstbaum.gpkg ab.
 """
 import json
+import math
 import pathlib
 import sqlite3
 import sys
@@ -13,9 +14,10 @@ import sys
 from qgis.core import (Qgis, QgsApplication, QgsAttributeEditorContainer, QgsAttributeEditorField, QgsAttributeEditorRelation,
                        QgsCategorizedSymbolRenderer, QgsCoordinateReferenceSystem, QgsCoordinateTransform, QgsDefaultValue,
                        QgsEditFormConfig, QgsEditorWidgetSetup, QgsMapLayer, QgsMapRendererParallelJob, QgsMapSettings,
-                       QgsMapThemeCollection, QgsMarkerSymbol, QgsPalLayerSettings, QgsProject, QgsProperty, QgsRasterLayer,
-                       QgsReferencedRectangle, QgsRelation, QgsRendererCategory, QgsSingleSymbolRenderer, QgsSymbolLayer,
-                       QgsTextBufferSettings, QgsTextFormat, QgsUnitTypes, QgsVectorLayer, QgsVectorLayerSimpleLabeling,
+                       QgsMapThemeCollection, QgsMapUnitScale, QgsMarkerSymbol, QgsPalLayerSettings, QgsProject, QgsProperty,
+                       QgsRasterLayer,
+                       QgsReferencedRectangle, QgsRelation, QgsRendererCategory, QgsRuleBasedLabeling, QgsSingleSymbolRenderer, QgsSymbolLayer,
+                       QgsTextBufferSettings, QgsTextFormat, QgsUnitTypes, QgsVectorLayer,
                        QgsVectorLayerTemporalProperties)
 from qgis.PyQt.QtCore import QSize
 from qgis.PyQt.QtGui import QColor, QFont
@@ -26,19 +28,21 @@ SCHEMA = {t: json.loads((ROOT / f"schema/obstbaum-{s}.schema.json").read_text("u
 FARBEN = {"Apfel": "#d7301f", "Birne": "#9dbb2f", "Quitte": "#e6c700", "Mispel": "#a6611a", "Walnuss": "#6b4a2b",
           "Süßkirsche": "#7a0032", "Sauerkirsche": "#b3003c", "Kirsche": "#96002c", "Pflaume": "#5b3a9b", "Zwetschge": "#3c3c96",
           "Mirabelle": "#f2a900", "Reneklode": "#7fae7f", "Speierling": "#c77c48", "Eberesche": "#f0592a"}
+# Auf diesen Farben ist weiße Schrift schlecht lesbar.
+HELL = ("Birne", "Quitte", "Mirabelle", "Reneklode")
 MERKMALE = {"vitalitaet": "Vitalität", "jahresphase": "Jahresphase", "fruchtbehang": "Fruchtbehang", "stammumfang": "Stammumfang",
             "hoehe": "Höhe", "bhd": "Brusthöhendurchmesser", "kronendurchmesser": "Kronendurchmesser", "stammlaenge": "Stammlänge",
             "kronenansatz": "Kronenansatz", "jahrestrieb": "Jahrestrieb", "ernte_liter": "Ernte (Liter)", "ernte_kilo": "Ernte (kg)",
             "totholzanteil": "Totholzanteil"}
 EINHEITEN = {"stammumfang": "cm", "hoehe": "m", "bhd": "cm", "kronendurchmesser": "m", "stammlaenge": "m", "kronenansatz": "m",
              "jahrestrieb": "cm", "ernte_liter": "l", "ernte_kilo": "kg", "totholzanteil": "%"}
-NAMEN = {"uri": "Kennung (URI)", "gleicher_baum": "Kennungen in anderen Apps", "vorgaenger": "Vorgänger", "baumnummer": "Baumnummer",
+NAMEN = {"uri": "Kennung (URI)", "gleicher_baum": "Kennungen in anderen Apps (eine je Zeile)", "vorgaenger": "Vorgänger", "baumnummer": "Baumnummer",
          "status": "Status", "geaendert": "Zuletzt geändert", "lage_genauigkeit_m": "Genauigkeit der Lage (m)", "obstart": "Obstart",
-         "obstart_lat": "Botanischer Name", "obstart_ids": "Kennungen der Obstart", "sorte": "Sorte", "sorte_bestimmung": "Bestimmung der Sorte",
-         "sorte_ids": "Kennungen der Sorte", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "weitere_felder": "Weitere Felder",
+         "obstart_lat": "Botanischer Name", "obstart_ids": "Kennungen der Obstart (eine je Zeile)", "sorte": "Sorte", "sorte_bestimmung": "Bestimmung der Sorte",
+         "sorte_ids": "Kennungen der Sorte (eine je Zeile)", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "weitere_felder": "Weitere Felder",
          "baum": "Baum", "zeitpunkt": "Zeitpunkt (leer = jetzt)", "merkmal": "Merkmal", "wert": "Wert", "stufe": "Stufe in Worten",
          "einheit": "Einheit", "skala": "Skala", "methode": "Methode", "messhoehe_m": "Messhöhe (m)", "beobachter": "Beobachtet von",
-         "fotos": "Belegfotos (URIs)", "ersetzt": "Ersetzt Beobachtung (URI)", "bemerkung": "Bemerkung", "datei": "Bild",
+         "fotos": "Belegfotos (eine URI je Zeile)", "ersetzt": "Ersetzt Beobachtung (URI)", "bemerkung": "Bemerkung", "datei": "Bild",
          "aufgenommen": "Aufgenommen", "motiv": "Motiv", "richtung_grad": "Blickrichtung (Grad)",
          "richtung_genauigkeit_grad": "Genauigkeit der Richtung (Grad)", "urheber": "Fotografiert von", "sha1": "SHA-1", "zeit_utc": "Zeit (UTC)"}
 VERSTECKT = {"fid", "weitere_felder", "zeit_utc", "sha1"}
@@ -82,11 +86,11 @@ def formular(l, t, rel):
         elif name == "baum":
             w = QgsEditorWidgetSetup("RelationReference", {"Relation": rel[t].id(), "AllowNULL": False, "ShowOpenFormButton": True, "OrderByValue": True})
         elif name == "datei":
-            w = QgsEditorWidgetSetup("ExternalResource", {"DocumentViewer": 1, "RelativeStorage": 1, "StorageMode": 0, "FileWidget": True, "FileWidgetButton": True, "UseLink": True})
+            w = QgsEditorWidgetSetup("ExternalResource", {"DocumentViewer": 1, "RelativeStorage": 1, "StorageMode": 0, "FileWidget": True, "FileWidgetButton": True})
         elif name in VERSTECKT:
             w = QgsEditorWidgetSetup("Hidden", {})
         else:
-            w = QgsEditorWidgetSetup("TextEdit", {"IsMultiline": name == "bemerkung"})
+            w = QgsEditorWidgetSetup("TextEdit", {"IsMultiline": name == "bemerkung" or s.get("type") == "array"})
         l.setEditorWidgetSetup(i, w)
         c.setReadOnly(i, name in FEST)
     l.setDefaultValueDefinition(felder.indexOf("uri"), QgsDefaultValue("'urn:uuid:' || uuid('WithoutBraces')"))
@@ -107,29 +111,84 @@ def formular(l, t, rel):
     l.setDisplayExpression(TITEL[t])
 
 
-def punkt(farbe, form="circle", groesse=5):
-    return QgsMarkerSymbol.createSimple({"name": form, "color": farbe, "size": str(groesse), "outline_color": "#ffffff", "outline_width": "0.6"})
+# Karteneinheiten je Meter: Web-Mercator streckt mit der Breite, bei uns (etwa 51 Grad) um das 1,6-Fache.
+# Symbole und Schrift rechnen damit gleich, unabhängig davon, ob die App das Ellipsoid kennt.
+STRECKUNG = 1 / math.cos(math.radians(51))
 
 
-def beschriften(l, ausdruck, massstab):
+def mm(meter):
+    """Ausdruck: Meter auf dem Boden als Millimeter auf dem Bildschirm."""
+    return f"(({meter})*{1000 * STRECKUNG:.0f}/@map_scale)"
+
+
+def meter(minimum, maximum):
+    """Größe in Metern auf dem Boden, aber nie kleiner oder größer als die Grenzen in Millimetern."""
+    g = QgsMapUnitScale()
+    g.minSizeMMEnabled, g.minSizeMM, g.maxSizeMMEnabled, g.maxSizeMM = True, minimum, True, maximum
+    return g
+
+
+def zeichen(form, farbe, groesse, minimum, maximum, rand="#ffffff"):
+    s = QgsMarkerSymbol.createSimple({"name": form, "color": farbe, "outline_color": rand, "outline_width": "0.3"})
+    s.setSize(groesse * STRECKUNG)
+    s.setSizeUnit(Qgis.RenderUnit.MapUnits)
+    s.setSizeMapUnitScale(meter(minimum, maximum))
+    return s
+
+
+def punkt(farbe):
+    return zeichen("circle", farbe, 6, 1.6, 9)
+
+
+def schrift(farbe, saum):
     f = QgsTextFormat()
-    f.setFont(QFont("Noto Sans"))
-    f.setSize(9)
-    f.setColor(QColor("#1b1b1b"))
-    b = QgsTextBufferSettings()
-    b.setEnabled(True)
-    b.setSize(1)
-    b.setColor(QColor(255, 255, 255, 230))
-    f.setBuffer(b)
+    f.setFont(QFont("Helvetica Neue"))
+    f.setFamilies(["Helvetica Neue", "Noto Sans", "Roboto", "Arial"])
+    f.setForcedBold(True)
+    f.setSize(2)
+    f.setSizeUnit(Qgis.RenderUnit.Millimeters)
+    f.setColor(QColor(farbe))
+    if saum:
+        b = QgsTextBufferSettings()
+        b.setEnabled(True)
+        b.setSize(0.5)
+        b.setColor(QColor(255, 255, 255, 230))
+        f.setBuffer(b)
+    return f
+
+
+def regel(ausdruck, massstab, format, groesse, unten=0, farbe=None):
+    """Beschriftung auf dem Punkt oder, mit unten in Metern, mittig darunter. groesse: Meter auf dem Boden (Ausdruck)."""
     s = QgsPalLayerSettings()
     s.fieldName, s.isExpression = ausdruck, True
-    s.setFormat(f)
-    s.placement = Qgis.LabelPlacement.OrderedPositionsAroundPoint
-    s.dist = 0.6
-    s.offsetType = Qgis.LabelOffsetType.FromSymbolBounds
+    s.setFormat(format)
+    e = s.dataDefinedProperties()
+    e.setProperty(QgsPalLayerSettings.Property.Size, QgsProperty.fromExpression(f"clamp(1.2, {mm(groesse)}, 3.4)"))
+    if farbe:
+        e.setProperty(QgsPalLayerSettings.Property.Color, QgsProperty.fromExpression(farbe))
+    s.setDataDefinedProperties(e)
+    s.placement = Qgis.LabelPlacement.OverPoint
     s.multilineAlign = Qgis.LabelMultiLineAlignment.Center
-    s.scaleVisibility, s.minimumScale, s.maximumScale = True, massstab, 0
-    l.setLabeling(QgsVectorLayerSimpleLabeling(s))
+    if unten:
+        s.quadOffset = Qgis.LabelQuadrantPosition.Below
+        s.offsetUnits = Qgis.RenderUnit.Millimeters
+        e.setProperty(QgsPalLayerSettings.Property.OffsetXY, QgsProperty.fromExpression(f"array(0, min({mm(unten)}, 5))"))
+        s.setDataDefinedProperties(e)
+    else:
+        s.quadOffset = Qgis.LabelQuadrantPosition.Over
+        o = s.placementSettings()
+        o.setOverlapHandling(Qgis.LabelOverlapHandling.AllowOverlapIfRequired)
+        s.setPlacementSettings(o)
+    r = QgsRuleBasedLabeling.Rule(s)
+    r.setMinimumScale(massstab)
+    return r
+
+
+def beschriften(l, *regeln):
+    w = QgsRuleBasedLabeling.Rule(None)
+    for r in regeln:
+        w.appendChild(r)
+    l.setLabeling(QgsRuleBasedLabeling(w))
     l.setLabelsEnabled(True)
 
 
@@ -164,20 +223,21 @@ def main(ordner, bild=None):
 
     vorhanden = lay["baeume"].uniqueValues(lay["baeume"].fields().indexOf("obstart"))
     arten = sorted(set(FARBEN) | {x for x in vorhanden if x})
-    kat = [QgsRendererCategory("gerodet", punkt("#8a8a8a", "cross2", 3.5), "gerodet")]
-    kat[0].symbol().setColor(QColor("#6e6e6e"))
-    kat[0].symbol().symbolLayer(0).setStrokeColor(QColor("#6e6e6e"))
+    kat = [QgsRendererCategory("gerodet", zeichen("cross2", "#6e6e6e", 3, 1.2, 4, "#6e6e6e"), "gerodet")]
     kat += [QgsRendererCategory(a, punkt(FARBEN.get(a, "#4f7f5f")), a) for a in arten] + [QgsRendererCategory(None, punkt("#4f7f5f"), "andere")]
     lay["baeume"].setRenderer(QgsCategorizedSymbolRenderer("if(status='gerodet','gerodet',obstart)", kat))
-    beschriften(lay["baeume"], "if(status='gerodet','',concat(baumnummer, if(@map_scale<700 and baumnummer is not null and sorte is not null,'\\n',''),"
-                " if(@map_scale<700, wordwrap(coalesce(sorte,if(baumnummer is null,obstart,null)),14), null)))", 3000)
-    kamera = QgsMarkerSymbol.createSimple({"name": "filled_arrowhead", "color": "#1769aa", "size": "4", "outline_color": "#ffffff", "outline_width": "0.4"})
+    dunkel = ",".join(f"'{a}'" for a in HELL)
+    beschriften(lay["baeume"],
+                regel("if(status='gerodet',null,baumnummer)", 2000, schrift("#ffffff", False), "2.7*3/max(3,length(baumnummer))",
+                      farbe=f"if(obstart in ({dunkel}),'#1b1b1b','#ffffff')"),
+                regel("if(status='gerodet',null,wordwrap(sorte,16))", 1000, schrift("#1b1b1b", True), "1.6", 3.2))
+    kamera = zeichen("filled_arrowhead", "#1769aa", 3, 1.6, 5)
     # Die Pfeilspitze zeigt ohne Drehung nach rechts, 0 Grad ist aber Nord.
     kamera.symbolLayer(0).setDataDefinedProperty(QgsSymbolLayer.PropertyAngle, QgsProperty.fromExpression("coalesce(richtung_grad,0)-90"))
     lay["fotos"].setRenderer(QgsSingleSymbolRenderer(kamera))
-    lay["verlauf_karte"].setRenderer(QgsSingleSymbolRenderer(punkt("#f28e2b", groesse=7)))
+    lay["verlauf_karte"].setRenderer(QgsSingleSymbolRenderer(zeichen("circle", "#f28e2b", 7, 2, 10)))
     lay["verlauf_karte"].setDisplayExpression(BEOBACHTUNG)
-    beschriften(lay["verlauf_karte"], f"{BEOBACHTUNG}", 700)
+    beschriften(lay["verlauf_karte"], regel(BEOBACHTUNG, 1000, schrift("#1b1b1b", True), "1.6", 3.7))
     lay["verlauf_karte"].setReadOnly(True)
     lay["verlauf_karte"].setFlags(lay["verlauf_karte"].flags() & ~QgsMapLayer.LayerFlag.Identifiable)
     z = lay["verlauf_karte"].temporalProperties()

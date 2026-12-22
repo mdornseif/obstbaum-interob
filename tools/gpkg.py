@@ -5,6 +5,7 @@
   python3 tools/gpkg.py zurueck DATEI ORDNER   schreibt die GeoJSON-Dateien nach ORDNER
 
 Vorhandene Dateien werden nie überschrieben. Die Tabellen folgen den Schemas.
+Listen von URIs stehen als Text im Feld, eine je Zeile. So sind sie in QField einzeln antippbar.
 Auslöser in der Datei vergeben uri und geaendert selbst, egal womit bearbeitet wird.
 """
 import json
@@ -117,10 +118,10 @@ def hin(ordner):
             karte = rand
         for k, f in felder.items():
             db.execute("INSERT INTO gpkg_data_columns VALUES(?,?,?,?,?,?,?)", (t, k, f"{t}_{k}", None, f["description"],
-                       "application/json" if f["type"] == "array" else None, f"{t}_{k}" if "enum" in f else None))
+                       "text/uri-list" if f["type"] == "array" else None, f"{t}_{k}" if "enum" in f else None))
         for f in daten[t]:
             p = f["properties"]
-            z = {k: json.dumps(v, ensure_ascii=False) if isinstance(v, list) else v for k, v in p.items() if k in felder}
+            z = {k: "\n".join(v) if isinstance(v, list) else v for k, v in p.items() if k in felder}
             rest = {k: v for k, v in p.items() if k not in felder}
             z["weitere_felder"] = json.dumps(rest, ensure_ascii=False) if rest else None
             if geo:
@@ -149,7 +150,8 @@ def lesen(datei):
                 if v is None or v == "":
                     continue
                 if f["type"] == "array":
-                    v = json.loads(v) if isinstance(v, str) else v
+                    # Ältere Dateien enthalten hier noch JSON.
+                    v = json.loads(v) if v.lstrip().startswith("[") else v.split()
                     if not v:
                         continue
                 elif isinstance(v, float) and v.is_integer():

@@ -169,6 +169,14 @@ class GeoPackage(unittest.TestCase):
             quellen = set(re.findall(r"<datasource>([^<]*gpkg[^<]*)", t))
             self.assertEqual(quellen, {f"./obstbaum.gpkg|layername={n}" for n in (*gpkg.TEILE, "verlauf_karte")})
 
+    def test_uri_listen(self):
+        a, b = "https://example.org/a#b", "urn:uuid:00000000-0000-4000-8000-000000000002"
+        for text in (f"{a}\n{b}", f" {a}\r\n\n{b}\n", f'["{a}", "{b}"]'):
+            self.db.execute("UPDATE baeume SET sorte_ids=? WHERE fid=1", (text,))
+            self.assertEqual(self.stand()["baeume"][0]["sorte_ids"], [a, b])
+        self.db.execute("UPDATE baeume SET sorte_ids=' ' WHERE fid=1")
+        self.assertNotIn("sorte_ids", self.stand()["baeume"][0])
+
     def test_fehlende_angaben_werden_ergaenzt(self):
         self.db.execute("INSERT INTO baeume(uri,status,obstart) VALUES('urn:uuid:00000000-0000-4000-8000-000000000001','stehend','Apfel')")
         uri, stand = self.db.execute("SELECT uri,geaendert FROM baeume ORDER BY fid DESC").fetchone()
