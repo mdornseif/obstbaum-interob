@@ -28,6 +28,11 @@ class Format(unittest.TestCase):
     def test_schema_und_beispiel(self):
         Draft202012Validator.check_schema(v.SCHEMA)
         self.assertEqual(v.pruefe(BSP), ([], []))
+        einfach = json.loads((v.ROOT / "examples/einfach.geojson").read_text("utf-8"))
+        self.assertEqual(v.pruefe(einfach), ([], []))
+        angaben = v.SCHEMA["$defs"]["angaben"]
+        self.assertEqual(set(einfach["features"][0]["properties"]), set(angaben["required"]))
+        self.assertEqual(set(BSP["features"][0]["properties"]), set(angaben["properties"]))
 
     def test_obstarten_gleich_schema(self):
         enum = v.SCHEMA["$defs"]["angaben"]["properties"]["obstart"]["enum"]

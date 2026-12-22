@@ -101,14 +101,16 @@ dt{font-weight:600}dd{margin:0 0 .4rem}
 
 DATEIEN = {"schema/obstbaum-kern.schema.json": "JSON-Schema",
            "data/obstarten.json": "Liste der Obstarten",
-           "examples/beispiel.geojson": "Beispieldatei"}
+           "examples/einfach.geojson": "einfaches Beispiel",
+           "examples/beispiel.geojson": "komplexes Beispiel"}
 REPO = "https://github.com/mdornseif/obstbaum-interob"
 
 
 def build(schlicht=False):
     s = load("schema/obstbaum-kern.schema.json")
     arten = load("data/obstarten.json")["obstarten"]
-    bsp = (ROOT / "examples/beispiel.geojson").read_text("utf-8")
+    einfach = (ROOT / "examples/einfach.geojson").read_text("utf-8")
+    komplex = (ROOT / "examples/beispiel.geojson").read_text("utf-8")
     baum, ang = s["$defs"]["baum"], s["$defs"]["angaben"]
     pf = set(ang["required"])
     keys = sorted(ang["properties"], key=lambda k: k not in pf)
@@ -137,14 +139,15 @@ def build(schlicht=False):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {kopf}</head><body>
 <header><h1>{h(s['title'])}</h1><p>{h(s['description'])}</p><p>{h(s['x-stand'])}</p>{dateien}</header>
-<section><h2>Felder im Überblick</h2><p><b>Pflicht:</b> {', '.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k in pf)}, dazu der Standort.</p>
+<section><h2>Einfaches Beispiel</h2><p>Ein Baum, nur mit den Pflichtangaben. Die Bäume in beiden Beispielen sind erfunden.</p><pre>{h(einfach)}</pre></section>
+<section><h2>Komplexes Beispiel</h2><p>Drei Bäume: ein Apfelbaum mit allen Feldern, sein gerodeter Vorgänger und eine Zwetschge mit unbestimmter Sorte aus einer anderen App.</p><pre>{h(komplex)}</pre></section>
+<section class="soft"><h2>Felder im Überblick</h2><p><b>Pflicht:</b> {', '.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k in pf)}, dazu der Standort.</p>
 <p><b>Optional:</b></p><div class="liste">{'<br>'.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k not in pf)}</div></section>
-<section class="soft"><h2>Regeln</h2><ul>{''.join(f'<li>{h(r)}</li>' for r in s['x-regeln'])}</ul></section>
+<section><h2>Regeln</h2><ul>{''.join(f'<li>{h(r)}</li>' for r in s['x-regeln'])}</ul></section>
 <section><h2>Aufbau der Datei</h2>{huelle(s)}<h2 style="margin-top:32px">Aufbau eines Baums</h2>{huelle(baum)}<h2 style="margin-top:32px">Standort</h2>{huelle(baum['properties']['geometry'])}</section>
 <section><h2>{h(ang['title'])}</h2><p>{h(ang['description'])} Unter jedem Feld steht, was ihm in den Apps entspricht.</p>{''.join(feld(k, ang['properties'][k], k in pf) for k in keys)}</section>
 <section class="soft" id="obstarten"><h2>Obstarten</h2><table><thead><tr><th>Name</th><th>Botanisch</th><th>Weitere Namen</th><th>Kennungen</th></tr></thead><tbody>{art}</tbody></table>
 <p>Dazu kommen <code>Sonstige</code> für nicht aufgeführte Arten und <code>unbekannt</code>.</p></section>
-<section><h2>Vollständiges Beispiel</h2><p>Die Bäume sind erfunden.</p><pre>{h(bsp)}</pre></section>
 <section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema anzeigen</summary><pre>{h(json.dumps(s, ensure_ascii=False, indent=2))}</pre></details></section>
 </body></html>
 """

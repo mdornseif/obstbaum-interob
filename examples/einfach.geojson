@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "format_version": "0.1",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/def456/",
+      "geometry": { "type": "Point", "coordinates": [7.1418, 51.1129] },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/def456/",
+        "status": "stehend",
+        "geaendert": "2026-12-22T12:00:00Z",
+        "obstart": "Birne"
+      }
+    }
+  ]
+}

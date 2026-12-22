@@ -4,7 +4,8 @@ Webseite des Formats: <https://mdornseif.github.io/obstbaum-interob/>, wird bei 
 
 - `schema/obstbaum-kern.schema.json`: Beschreibung des Austauschformats, einzige Quelle für Felder, Werte und Regeln
 - `data/obstarten.json`: gemeinsame Liste der Obstarten mit Kennungen
-- `examples/beispiel.geojson`: gültige Beispieldatei
+- `examples/einfach.geojson`: einfaches Beispiel, nur Pflichtangaben
+- `examples/beispiel.geojson`: komplexes Beispiel mit allen Feldern
 - `docs/format.html`: Dokumentation, automatisch erzeugt, nicht von Hand ändern
 - `docs/uebersicht.html`: Vergleich von Mundraub, Baumbuch, SEPP und treedoc
 
