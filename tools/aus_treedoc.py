@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Wandelt treedoc-Bäume in unser Austauschpaket um.
+"""Wandelt Bäume aus dem Archivformat von treedoc in unser Austauschpaket um.
 
-  python3 tools/aus_treedoc.py BAEUME.json ORDNER
+  python3 tools/aus_treedoc.py ARCHIV ORDNER [--messwerte DATEI] [--fotos DATEI]
 
-BAEUME.json ist eine Liste von Antworten auf GET /api/tree/v1/tree/{id}.
+ARCHIV       Ordner mit {id}/tree.json, wie unter https://treedoc.foxel.org/store/
+--messwerte  Antwort auf GET /api/tree/v1/bongert/{id}/measurements, denn Messwerte
+             stehen nicht im Archiv
+--fotos      JSON-Liste mit Foto-IDs, wenn nicht alle Fotos übernommen werden sollen
+
 Liegt ein Bild als ORDNER/fotos/{id}.jpg vor, wird es verwendet, sonst seine Webadresse.
 """
+import argparse
 import hashlib
 import json
 import pathlib
-import sys
 import uuid
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -21,8 +25,11 @@ MOTIV |= {"Verletzung": "Schaden", "Schädling": "Schaden", "Ernte": "Sonstige",
 SKALA = {"vitalitaet": "Roloff", "fruchtbehang": "Behang TreePhoto"}
 
 
+ARCHIV = "https://treedoc.foxel.org/"
+
+
 def baum_uri(i):
-    return f"https://treedoc.foxel.org/store/{i}/"
+    return f"{ARCHIV}store/{i}/"
 
 
 def urn(baum, i):
@@ -52,43 +59,57 @@ def baum(t):
         sorte=sorte, sorte_ids=[f"https://treedoc.foxel.org/sorten/{t['obstdoc_id']}/"] if sorte and t.get("obstdoc_id") else None,
         pflanzjahr=t.get("pflanzjahr"), stammform=STAMMFORM.get(t.get("baumform")),
         treedoc_position=t.get("position"), treedoc_unterlage=t.get("unterlage"), treedoc_gerodet_am=t.get("gerodet_am"),
-        treedoc_pflanzungszeitpunkt=t.get("pflanzungszeitpunkt"), treedoc_baumschule=t.get("baumschule"), treedoc_herkunft=t.get("herkunft"),
-        treedoc_schlagwoerter=t.get("tags"))
+        treedoc_pflanzungszeitpunkt=t.get("pflanzungszeitpunkt"), treedoc_baumschule=t.get("baumschule"), treedoc_herkunft=t.get("herkunft"))
 
 
-def beobachtung(t, m):
+def beobachtung(m):
     z = m["measured_at"]
     return eintrag(
-        None, uri=urn(t["id"], m["id"]), baum=baum_uri(t["id"]),
+        None, uri=urn(m["tree_id"], m["id"]), baum=baum_uri(m["tree_id"]),
         zeitpunkt=z[:10] if z[11:19] == "00:00:00" else z,  # Mitternacht heißt in treedoc: nur der Tag ist bekannt
         merkmal=m["quantity"], wert=m["value"], einheit=m.get("unit"), skala=SKALA.get(m["quantity"]), methode=m.get("method"),
         messhoehe_m=1.3 if m["quantity"] in ("bhd", "stammumfang") else None,
-        fotos=[urn(t["id"], m["photo_id"])] if m.get("photo_id") else None, bemerkung=m.get("note"))
+        fotos=[urn(m["tree_id"], m["photo_id"])] if m.get("photo_id") else None, bemerkung=m.get("note"))
 
 
 def foto(t, p, ordner):
     lokal = ordner / f"fotos/{p['id']}.jpg"
     return eintrag(
         [round(p["lon"], 7), round(p["lat"], 7)] if p.get("lat") else None, uri=urn(t["id"], p["id"]), baum=baum_uri(t["id"]),
-        datei=f"fotos/{p['id']}.jpg" if lokal.exists() else p["full_url"].split("?")[0], geaendert=p["updated_at"],
-        aufgenommen=p.get("created_at"), motiv=MOTIV.get(p.get("topic"), "Sonstige" if p.get("topic") else None),
+        datei=f"fotos/{p['id']}.jpg" if lokal.exists() else ARCHIV + p["store_key"],
+        geaendert=max(t["saved_at"], p.get("timestamp") or ""),  # das Archiv nennt für Fotos keinen eigenen Änderungszeitpunkt
+        aufgenommen=p.get("timestamp"), motiv=MOTIV.get(p.get("topic"), "Sonstige" if p.get("topic") else None),
         lage_genauigkeit_m=round(p["gps_horiz_err_m"], 1) if p.get("gps_horiz_err_m") else None,
         richtung_grad=round(p["compass_deg"], 1) % 360 if p.get("compass_deg") is not None else None,
         sha1=hashlib.sha1(lokal.read_bytes()).hexdigest() if lokal.exists() else None, bemerkung=p.get("description"))
 
 
-def umwandeln(baeume, ordner):
+def umwandeln(baeume, ordner, messwerte=(), auswahl=None):
     s = lambda v, i, f: {"type": "FeatureCollection", "format_version": v, **({"inhalt": i} if i else {}), "features": f}
+    fotos = [foto(t, p, ordner) for t in baeume for p in t["photos"] if auswahl is None or p["id"] in auswahl]
+    platz = {t["id"]: n for n, t in enumerate(baeume)}
+    messwerte = sorted((m for m in messwerte if m["tree_id"] in platz), key=lambda m: (platz[m["tree_id"]], m["measured_at"], m["id"]))
     return {"baeume": s("0.1", None, [baum(t) for t in baeume]),
-            "beobachtungen": s("0.2", "beobachtungen", [beobachtung(t, m) for t in baeume for m in t.get("measurements", [])]),
-            "fotos": s("0.2", "fotos", [foto(t, p, ordner) for t in baeume for p in t["photos"]])}
+            "beobachtungen": s("0.2", "beobachtungen", [beobachtung(m) for m in messwerte]),
+            "fotos": s("0.2", "fotos", fotos)}
+
+
+def lies(datei):
+    return json.loads(pathlib.Path(datei).read_text("utf-8"))
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
-        sys.exit(__doc__)
-    ziel = pathlib.Path(sys.argv[2])
-    ziel.mkdir(parents=True, exist_ok=True)
-    for n, d in umwandeln(json.loads(pathlib.Path(sys.argv[1]).read_text("utf-8")), ziel).items():
-        (ziel / f"{n}.geojson").write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("archiv", type=pathlib.Path)
+    a.add_argument("ordner", type=pathlib.Path)
+    a.add_argument("--messwerte")
+    a.add_argument("--fotos")
+    a = a.parse_args()
+    baeume = sorted(map(lies, a.archiv.glob("*/tree.json")), key=lambda t: (t.get("loc_name") or "", t["id"]))
+    if not baeume:
+        raise SystemExit(f"keine tree.json unter {a.archiv}")
+    a.ordner.mkdir(parents=True, exist_ok=True)
+    paket = umwandeln(baeume, a.ordner, lies(a.messwerte) if a.messwerte else (), set(lies(a.fotos)) if a.fotos else None)
+    for n, d in paket.items():
+        (a.ordner / f"{n}.geojson").write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", "utf-8")
         print(n, len(d["features"]))

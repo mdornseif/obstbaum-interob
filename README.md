@@ -19,7 +19,7 @@ python3 tools/build_docs.py                      # Dokumentation erzeugen
 python3 tools/build_docs.py --site _site         # schlichte Webseite erzeugen
 uv run tools/validate.py examples/synthetisch/komplex-SYNTHETISCH.geojson   # Datei prüfen
 python3 tools/gpkg.py hin ORDNER                 # GeoPackage für QGIS erzeugen
-python3 tools/aus_treedoc.py DATEI ORDNER        # treedoc-Bäume umwandeln
+python3 tools/aus_treedoc.py ARCHIV ORDNER       # tree.json aus dem treedoc-Archiv umwandeln
 python3 tools/gpkg.py zurueck DATEI ORDNER       # GeoPackage zurück in GeoJSON
 uv run tools/test_format.py                      # Tests
 ```

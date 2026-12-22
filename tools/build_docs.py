@@ -126,7 +126,7 @@ def verlauf():
     t = f"""<section class="soft" id="verlauf"><h2>Verlauf</h2><p>Der Kern sagt, was ein Baum ist. Der Verlauf sagt, was an ihm wann beobachtet wurde.
 Er steht in eigenen Dateien neben den Bäumen: <code>baeume.geojson</code>, <code>beobachtungen.geojson</code>, <code>fotos.geojson</code> und der Ordner <code>fotos/</code>, zusammen als ZIP.
 Alle Dateien sind flache Tabellen und über URIs verbunden. Wer nur Bäume braucht, liest nur die erste.</p>
-<p>Ein Beispiel mit echten Daten ist die <a href="{REPO}/tree/detailfelder/examples/echt/aggerbogen">Streuobstwiese der Naturschule Aggerbogen</a>, auch als fertiges Projekt für QGIS und QField.</p></section>"""
+<p>Ein Beispiel mit echten Daten ist die <a href="{REPO}/tree/main/examples/echt/aggerbogen">Streuobstwiese der Naturschule Aggerbogen</a>, auch als fertiges Projekt für QGIS und QField.</p></section>"""
     for n in ("beobachtungen", "fotos"):
         s = load(f"schema/obstbaum-{n}.schema.json")
         a, bsp = s["$defs"]["angaben"], load(f"examples/synthetisch/verlauf-SYNTHETISCH/{n}.geojson")["features"][0]

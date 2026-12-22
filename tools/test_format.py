@@ -16,6 +16,7 @@ import zipfile
 
 from jsonschema import Draft202012Validator
 
+import aus_treedoc
 import build_docs
 import gpkg
 import validate as v
@@ -205,6 +206,18 @@ class GeoPackage(unittest.TestCase):
 
     def test_karte_ohne_ersetzte(self):
         self.assertEqual(self.db.execute("SELECT wert FROM verlauf_karte WHERE merkmal='stammumfang'").fetchall(), [(94,)])
+
+
+class Treedoc(unittest.TestCase):
+    def test_archivformat(self):
+        """aggerbogen/ entsteht genau so aus tree.json, Messwerten und Fotoauswahl."""
+        echt = v.ROOT / "examples/echt"
+        nativ = echt / "nativ/treedoc"
+        baeume = sorted(map(aus_treedoc.lies, (nativ / "store").glob("*/tree.json")), key=lambda t: (t.get("loc_name") or "", t["id"]))
+        neu = aus_treedoc.umwandeln(baeume, echt / "aggerbogen", aus_treedoc.lies(nativ / "aggerbogen-measurements.json"),
+                                    set(aus_treedoc.lies(nativ / "fotoauswahl.json")))
+        for n, d in neu.items():
+            self.assertEqual(d, aus_treedoc.lies(echt / f"aggerbogen/{n}.geojson"), n)
 
 
 if __name__ == "__main__":

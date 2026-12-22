@@ -13,7 +13,7 @@ Am besten mit Version 4.2 oder neuer, erst ab da gibt es die Fotogalerie. Die de
 
 1. Diese Adresse kopieren:
    ```
-   https://github.com/mdornseif/obstbaum-interob/raw/detailfelder/examples/echt/aggerbogen-qfield.zip
+   https://github.com/mdornseif/obstbaum-interob/raw/main/examples/echt/aggerbogen-qfield.zip
    ```
 2. In QField **Öffne lokale Daten** (*Open local file*) antippen.
 3. Über das Plus **Import von URL** (*Import URL*) wählen und die Adresse einfügen.
