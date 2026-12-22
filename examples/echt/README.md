@@ -10,6 +10,6 @@ So öffnet man sie in QField und QGIS: [Anleitung](../README.md).
 
 ## Ausgelassen oder verändert
 
-- Notizen fehlen ganz, weil darin Namen und Arbeitszeiten stehen.
-- Aus den Baumdaten sind Baumschule, Herkunft, Schlagwörter, Titelbilder und interne Dateinamen entfernt.
+- Die Baumdaten sind vollständig, bis auf die Auswahl der Fotos. Felder ohne Entsprechung im Austauschformat beginnen mit `treedoc_` oder stehen nur in den Rohdaten.
+- Notizen sind nicht dabei.
 - Von 608 Fotos sind höchstens zwei je Baum dabei (Gesamtbaum und Frucht), als Link auf das Original. Zwei Bilder mit einer Person fehlen.

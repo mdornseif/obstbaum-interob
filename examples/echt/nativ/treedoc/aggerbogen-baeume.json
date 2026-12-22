@@ -10,6 +10,7 @@
   "loc_name": "420",
   "pflanzjahr": 2026,
   "pflanzungszeitpunkt": "Herbst (Oktober-Dezember)",
+  "baumschule": "Aatree",
   "estimate": {
    "lat": 50.88925110838087,
    "lon": 7.2478596759283445,
@@ -29,6 +30,7 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
   "lage_ort": {
    "Bundesland": "Nordrhein-Westfalen",
    "Kreis": "Rhein-Sieg-Kreis",
@@ -54,6 +56,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 618 - Bohnapfel.md",
   "species": "Malus domestica",
   "osm": {
    "id": 13366604056,
@@ -136,6 +139,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "cwSJmRPesPze",
+    "score": 0.7851791316509465,
+    "pinned": false,
+    "reason": {
+     "tech": 0.546,
+     "match": 1,
+     "score": 0.785,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/byAofz9/treephoto-e35w022mws2s2et79kj3tzw3.jpeg?v=1783925748",
+    "thumb_url": "https://treedoc.foxel.org/store/byAofz9/thumb-treephoto-e35w022mws2s2et79kj3tzw3.webp?v=1783925748",
+    "photo_url": "/tree/byAofz9/photo/cwSJmRPesPze/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "Sf8Vl27Ejmch",
+    "score": 0.8228398441853114,
+    "pinned": false,
+    "reason": {
+     "tech": 0.614,
+     "match": 1,
+     "score": 0.823,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/byAofz9/treephoto-ybaia02bcrmit8bcmoh4pgbf.jpeg?v=1783925291",
+    "thumb_url": "https://treedoc.foxel.org/store/byAofz9/thumb-treephoto-ybaia02bcrmit8bcmoh4pgbf.webp?v=1783925291",
+    "photo_url": "/tree/byAofz9/photo/Sf8Vl27Ejmch/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1030",
@@ -241,6 +277,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 619 - Gewürzuiken.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -323,6 +360,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "JIXrVxvu9jZp",
+    "score": 0.7495532188999642,
+    "pinned": false,
+    "reason": {
+     "tech": 0.486,
+     "match": 1,
+     "score": 0.75,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/Npx3WqT/treephoto-gh2dib3xh3krdnkw9db353cp.jpeg?v=1783924632",
+    "thumb_url": "https://treedoc.foxel.org/store/Npx3WqT/thumb-treephoto-gh2dib3xh3krdnkw9db353cp.webp?v=1783924632",
+    "photo_url": "/tree/Npx3WqT/photo/JIXrVxvu9jZp/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "hQgdCy4hLmQO",
+    "score": 0.851325527777242,
+    "pinned": false,
+    "reason": {
+     "tech": 0.669,
+     "match": 1,
+     "score": 0.851,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/Npx3WqT/treephoto-g3gumtnfwv0sntqxfce8h47n.jpeg?v=1783925845",
+    "thumb_url": "https://treedoc.foxel.org/store/Npx3WqT/thumb-treephoto-g3gumtnfwv0sntqxfce8h47n.webp?v=1783925845",
+    "photo_url": "/tree/Npx3WqT/photo/hQgdCy4hLmQO/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1011",
@@ -427,6 +497,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 620 - Goldparmäne.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -497,6 +568,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "e7WixOA2JI5A",
+    "score": 0.7734337803014437,
+    "pinned": false,
+    "reason": {
+     "tech": 0.526,
+     "match": 1,
+     "score": 0.773,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/5Wockju/treephoto-bolckwk69w3fj0eng92k10u2.jpeg?v=1783925745",
+    "thumb_url": "https://treedoc.foxel.org/store/5Wockju/thumb-treephoto-bolckwk69w3fj0eng92k10u2.webp?v=1783925745",
+    "photo_url": "/tree/5Wockju/photo/e7WixOA2JI5A/"
+   }
+  ],
   "measurements": [
    {
     "id": "tbwuqgqyg8c6l2zcyw4ex8uw",
@@ -588,6 +677,7 @@
   "pflanzjahr": 1992,
   "baumform": "Busch",
   "unterlage": "Sämling",
+  "vault_file": "Baum 621 - Mispel.md",
   "species": "Mespilus Germanica",
   "species_de": "Mispel",
   "osm": {
@@ -646,6 +736,54 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "blatt",
+    "photo_id": "KbYbYYmMAEXQ",
+    "score": 0.7653467928137889,
+    "pinned": false,
+    "reason": {
+     "tech": 0.512,
+     "match": 1,
+     "score": 0.765,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/XtREhYw/treephoto-tnq77mjq3qwa9swk6o6wgxto.jpeg?v=1783924764",
+    "thumb_url": "https://treedoc.foxel.org/store/XtREhYw/thumb-treephoto-tnq77mjq3qwa9swk6o6wgxto.webp?v=1783924764",
+    "photo_url": "/tree/XtREhYw/photo/KbYbYYmMAEXQ/"
+   },
+   {
+    "role": "frucht",
+    "photo_id": "rIKqkfDEvWwT",
+    "score": 0.8061654666943974,
+    "pinned": false,
+    "reason": {
+     "tech": 0.584,
+     "match": 1,
+     "score": 0.806,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/XtREhYw/treephoto-j9g0ocl0lf2tyi6y9sztdqcf.jpeg?v=1783926347",
+    "thumb_url": "https://treedoc.foxel.org/store/XtREhYw/thumb-treephoto-j9g0ocl0lf2tyi6y9sztdqcf.webp?v=1783926347",
+    "photo_url": "/tree/XtREhYw/photo/rIKqkfDEvWwT/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "nDmG5ccZdNj2",
+    "score": 0.42946208105263034,
+    "pinned": false,
+    "reason": {
+     "tech": 0.684,
+     "match": 0.5,
+     "score": 0.429,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/XtREhYw/treephoto-d6dwp9thz3pepwhthq3c9lki.jpeg?v=1783926118",
+    "thumb_url": "https://treedoc.foxel.org/store/XtREhYw/thumb-treephoto-d6dwp9thz3pepwhthq3c9lki.webp?v=1783926118",
+    "photo_url": "/tree/XtREhYw/photo/nDmG5ccZdNj2/"
+   }
+  ],
   "gelaende": {
    "form": "eben",
    "stand": "2026-09-17",
@@ -681,6 +819,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 622 - Laxton.md",
   "species": "Malus domestica",
   "osm": {
    "id": 13366604057,
@@ -763,6 +902,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "pqcWxeM2MvUZ",
+    "score": 0.7610509986693104,
+    "pinned": false,
+    "reason": {
+     "tech": 0.505,
+     "match": 1,
+     "score": 0.761,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/UbYTxJl/treephoto-qk3t725dk7kdkb15wd6qw370.jpeg?v=1783926275",
+    "thumb_url": "https://treedoc.foxel.org/store/UbYTxJl/thumb-treephoto-qk3t725dk7kdkb15wd6qw370.webp?v=1783926275",
+    "photo_url": "/tree/UbYTxJl/photo/pqcWxeM2MvUZ/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "zfUjMKm1oWkP",
+    "score": 0.8493828647172748,
+    "pinned": false,
+    "reason": {
+     "tech": 0.665,
+     "match": 1,
+     "score": 0.849,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/UbYTxJl/treephoto-vik4jzdraua2uqw7wypkkcku.jpeg?v=1783926766",
+    "thumb_url": "https://treedoc.foxel.org/store/UbYTxJl/thumb-treephoto-vik4jzdraua2uqw7wypkkcku.webp?v=1783926766",
+    "photo_url": "/tree/UbYTxJl/photo/zfUjMKm1oWkP/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1018",
@@ -865,6 +1037,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 623 - Peter Broich.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -925,6 +1098,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "AXhnU13I2vgb",
+    "score": 0.30960751867083397,
+    "pinned": false,
+    "reason": {
+     "tech": 0.493,
+     "match": 0.411,
+     "score": 0.31,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/JzTQA5A/treephoto-li6vp5kg7w0haxg863mf0cvo.jpeg?v=1786017386",
+    "thumb_url": "https://treedoc.foxel.org/store/JzTQA5A/thumb-treephoto-li6vp5kg7w0haxg863mf0cvo.webp?v=1786017386",
+    "photo_url": "/tree/JzTQA5A/photo/AXhnU13I2vgb/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "e0SLmyF04Hmg",
+    "score": 0.43392742771713116,
+    "pinned": false,
+    "reason": {
+     "tech": 0.702,
+     "match": 0.5,
+     "score": 0.434,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/JzTQA5A/treephoto-m389upaf2cdfyjzhjk2t3tw4.jpeg?v=1783925733",
+    "thumb_url": "https://treedoc.foxel.org/store/JzTQA5A/thumb-treephoto-m389upaf2cdfyjzhjk2t3tw4.webp?v=1783925733",
+    "photo_url": "/tree/JzTQA5A/photo/e0SLmyF04Hmg/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:JzTQA5A:2025-06-19",
@@ -1006,6 +1212,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 624 - Peter Broich.md",
   "species": "Prunus avium",
   "species_de": "Süßkirsche",
   "osm": {
@@ -1065,6 +1272,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "RWwCPp0gpNwt",
+    "score": 0.8665806832390085,
+    "pinned": false,
+    "reason": {
+     "tech": 0.699,
+     "match": 1,
+     "score": 0.867,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/kn9mxvD/treephoto-pu3uwz5qqv2y2xcpso1dlxcq.jpeg?v=1783925222",
+    "thumb_url": "https://treedoc.foxel.org/store/kn9mxvD/thumb-treephoto-pu3uwz5qqv2y2xcpso1dlxcq.webp?v=1783925222",
+    "photo_url": "/tree/kn9mxvD/photo/RWwCPp0gpNwt/"
+   }
+  ],
   "measurements": [
    {
     "id": "d3mldathi86279mba22e4shr",
@@ -1137,6 +1362,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 625 - Goldparmäne.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -1195,6 +1421,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "oPJ5p9haUiid",
+    "score": 0.43040106988158167,
+    "pinned": false,
+    "reason": {
+     "tech": 0.687,
+     "match": 0.5,
+     "score": 0.43,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/treephoto-ogp95r3m08zrmlp63f3ohw2u.jpeg?v=1786017390",
+    "thumb_url": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/thumb-treephoto-ogp95r3m08zrmlp63f3ohw2u.webp?v=1786017390",
+    "photo_url": "/tree/rPsKzBsoL9WH/photo/oPJ5p9haUiid/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:rPsKzBsoL9WH:2025-06-19",
@@ -1255,6 +1499,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 626 - Winterrambur.md",
   "species": "Malus domestica",
   "osm": {
    "id": 13366604058,
@@ -1335,6 +1580,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "bluete",
+    "photo_id": "H1FMH8ABG40f",
+    "score": 0.7613503898306581,
+    "pinned": false,
+    "reason": {
+     "tech": 0.506,
+     "match": 1,
+     "score": 0.761,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/gOkIhiw/treephoto-gtvlee7tvj0j6li3jmak6xrz.jpeg?v=1783924512",
+    "thumb_url": "https://treedoc.foxel.org/store/gOkIhiw/thumb-treephoto-gtvlee7tvj0j6li3jmak6xrz.webp?v=1783924512",
+    "photo_url": "/tree/gOkIhiw/photo/H1FMH8ABG40f/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "IpqgAoM5en7t",
+    "score": 0.8606136461241901,
+    "pinned": false,
+    "reason": {
+     "tech": 0.687,
+     "match": 1,
+     "score": 0.861,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/gOkIhiw/treephoto-qhvyuu8s4suixg0exa327101.jpeg?v=1783924608",
+    "thumb_url": "https://treedoc.foxel.org/store/gOkIhiw/thumb-treephoto-qhvyuu8s4suixg0exa327101.webp?v=1783924608",
+    "photo_url": "/tree/gOkIhiw/photo/IpqgAoM5en7t/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:gOkIhiw:2025-06-19",
@@ -1423,6 +1701,7 @@
   "position": "F05",
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
+  "vault_file": "Baum 627 - Pflaume.md",
   "species": "Prunus Domestica",
   "species_de": "Pflaume",
   "osm": {
@@ -1459,6 +1738,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "t58EilNUcp",
+    "score": 0.434230699309437,
+    "pinned": false,
+    "reason": {
+     "tech": 0.703,
+     "match": 0.5,
+     "score": 0.434,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/qIVf9wf/treephoto-ze5iaswqoi5a3084s1czyog6.jpeg?v=1783926499",
+    "thumb_url": "https://treedoc.foxel.org/store/qIVf9wf/thumb-treephoto-ze5iaswqoi5a3084s1czyog6.webp?v=1783926499",
+    "photo_url": "/tree/qIVf9wf/photo/t58EilNUcp/"
+   }
+  ],
   "measurements": [
    {
     "id": "zspx0p4x48tk53s8k0vp3q74",
@@ -1562,6 +1859,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 628 - Kurzstiel.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -1644,6 +1942,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "ILmgIuD3El67",
+    "score": 0.7760924290592875,
+    "pinned": false,
+    "reason": {
+     "tech": 0.531,
+     "match": 1,
+     "score": 0.776,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/ShJ6geM/treephoto-y463fgaesjvk2vb8k7g8xeb1.jpeg?v=1783924561",
+    "thumb_url": "https://treedoc.foxel.org/store/ShJ6geM/thumb-treephoto-y463fgaesjvk2vb8k7g8xeb1.webp?v=1783924561",
+    "photo_url": "/tree/ShJ6geM/photo/ILmgIuD3El67/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "53FYM6DSScY8",
+    "score": 0.8625656971249653,
+    "pinned": false,
+    "reason": {
+     "tech": 0.691,
+     "match": 1,
+     "score": 0.863,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/ShJ6geM/treephoto-z0u76w6xhfia4te46fz1ftb9.jpeg?v=1783923848",
+    "thumb_url": "https://treedoc.foxel.org/store/ShJ6geM/thumb-treephoto-z0u76w6xhfia4te46fz1ftb9.webp?v=1783923848",
+    "photo_url": "/tree/ShJ6geM/photo/53FYM6DSScY8/"
+   }
+  ],
   "measurements": [
    {
     "id": "x4r1shk4p8zjotm0y0nag0ix",
@@ -1724,6 +2055,7 @@
   "position": "D05",
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
+  "vault_file": "Baum 629 - Pflaume.md",
   "species": "Prunus Domestica",
   "species_de": "Pflaume",
   "osm": {
@@ -1760,6 +2092,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "LqyctmDNRQBK",
+    "score": 0.4321036746890447,
+    "pinned": false,
+    "reason": {
+     "tech": 0.694,
+     "match": 0.5,
+     "score": 0.432,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/Zr6BjhG/treephoto-u80lj9vetplijeha2vpya742.jpeg?v=1783924906",
+    "thumb_url": "https://treedoc.foxel.org/store/Zr6BjhG/thumb-treephoto-u80lj9vetplijeha2vpya742.webp?v=1783924906",
+    "photo_url": "/tree/Zr6BjhG/photo/LqyctmDNRQBK/"
+   }
+  ],
   "measurements": [
    {
     "id": "wxuejh7d0509byw89x67ukrz",
@@ -1833,6 +2183,7 @@
   "obstdoc_id": "2g6j2e4b88",
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 630 - Jakob Fischer.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -1911,6 +2262,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "AtnHANZLzKih",
+    "score": 0.7204631875684266,
+    "pinned": false,
+    "reason": {
+     "tech": 0.441,
+     "match": 1,
+     "score": 0.72,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/treephoto-ikfxcbez6b7c33xielhuookq.jpeg?v=1783924243",
+    "thumb_url": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/thumb-treephoto-ikfxcbez6b7c33xielhuookq.webp?v=1783924243",
+    "photo_url": "/tree/NGlaxj7NJ3Va/photo/AtnHANZLzKih/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "qP5CKVGyoFBm",
+    "score": 0.8470547880952126,
+    "pinned": false,
+    "reason": {
+     "tech": 0.66,
+     "match": 1,
+     "score": 0.847,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/treephoto-o3htsx16h9yqrnf9jtr70cuf.jpeg?v=1783926306",
+    "thumb_url": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/thumb-treephoto-o3htsx16h9yqrnf9jtr70cuf.webp?v=1783926306",
+    "photo_url": "/tree/NGlaxj7NJ3Va/photo/qP5CKVGyoFBm/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:NGlaxj7NJ3Va:2025-06-19",
@@ -1971,6 +2355,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 631 - Riesenboiken.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -2049,6 +2434,54 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "blatt",
+    "photo_id": "34Y8NbLJvV1Y",
+    "score": 0.7443202107324567,
+    "pinned": false,
+    "reason": {
+     "tech": 0.478,
+     "match": 1,
+     "score": 0.744,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/iGIMnZa/treephoto-pvs0jyhl5024sz41egjivj22.jpeg?v=1783923745",
+    "thumb_url": "https://treedoc.foxel.org/store/iGIMnZa/thumb-treephoto-pvs0jyhl5024sz41egjivj22.webp?v=1783923745",
+    "photo_url": "/tree/iGIMnZa/photo/34Y8NbLJvV1Y/"
+   },
+   {
+    "role": "frucht",
+    "photo_id": "v2oSaHikfFfF",
+    "score": 0.741789164859727,
+    "pinned": false,
+    "reason": {
+     "tech": 0.474,
+     "match": 1,
+     "score": 0.742,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/iGIMnZa/treephoto-axliu1fs2a1dghsm2bnscu2q.jpeg?v=1783926595",
+    "thumb_url": "https://treedoc.foxel.org/store/iGIMnZa/thumb-treephoto-axliu1fs2a1dghsm2bnscu2q.webp?v=1783926595",
+    "photo_url": "/tree/iGIMnZa/photo/v2oSaHikfFfF/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "Gb7EMAGZm9Qb",
+    "score": 0.8544378458973577,
+    "pinned": false,
+    "reason": {
+     "tech": 0.675,
+     "match": 1,
+     "score": 0.854,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/iGIMnZa/treephoto-ku05s1edf7tnptcc9dklxkm6.jpeg?v=1783924490",
+    "thumb_url": "https://treedoc.foxel.org/store/iGIMnZa/thumb-treephoto-ku05s1edf7tnptcc9dklxkm6.webp?v=1783924490",
+    "photo_url": "/tree/iGIMnZa/photo/Gb7EMAGZm9Qb/"
+   }
+  ],
   "measurements": [
    {
     "id": "yhklmrxszj2t1aln5a0pyc1v",
@@ -2150,6 +2583,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 632 - Winterrambur.md",
   "species": "Malus domestica",
   "osm": {
    "id": 13366604059,
@@ -2230,6 +2664,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "Q4uOzMxbHjm0",
+    "score": 0.27827372663398026,
+    "pinned": false,
+    "reason": {
+     "tech": 0.606,
+     "match": 0.34,
+     "score": 0.278,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/EslXa3C/treephoto-gvcbm5b0ezrqrlb9a9gtdeqp.jpeg?v=1786017373",
+    "thumb_url": "https://treedoc.foxel.org/store/EslXa3C/thumb-treephoto-gvcbm5b0ezrqrlb9a9gtdeqp.webp?v=1786017373",
+    "photo_url": "/tree/EslXa3C/photo/Q4uOzMxbHjm0/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "xuOeueMwx80Z",
+    "score": 0.8156286921124908,
+    "pinned": false,
+    "reason": {
+     "tech": 0.601,
+     "match": 1,
+     "score": 0.816,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/EslXa3C/treephoto-n4kgjs4medk24zqbop37qgnc.jpeg?v=1783926671",
+    "thumb_url": "https://treedoc.foxel.org/store/EslXa3C/thumb-treephoto-n4kgjs4medk24zqbop37qgnc.webp?v=1783926671",
+    "photo_url": "/tree/EslXa3C/photo/xuOeueMwx80Z/"
+   }
+  ],
   "measurements": [
    {
     "id": "s2ghucl6ma1nac9mt5mbatjz",
@@ -2332,6 +2799,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 633 - Kurzstiel.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -2410,6 +2878,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "l9hocPIq1HjM",
+    "score": 0.7543830416041178,
+    "pinned": false,
+    "reason": {
+     "tech": 0.494,
+     "match": 1,
+     "score": 0.754,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/LZwIvSP/treephoto-r3z4xzzop5n8v8rcy9xns5mv.jpeg?v=1783926028",
+    "thumb_url": "https://treedoc.foxel.org/store/LZwIvSP/thumb-treephoto-r3z4xzzop5n8v8rcy9xns5mv.webp?v=1783926028",
+    "photo_url": "/tree/LZwIvSP/photo/l9hocPIq1HjM/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "pTwWWFOfFuPr",
+    "score": 0.8417489189440709,
+    "pinned": false,
+    "reason": {
+     "tech": 0.65,
+     "match": 1,
+     "score": 0.842,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/LZwIvSP/treephoto-l7kznw0puntzwu6lj6lgd5wd.jpeg?v=1783926227",
+    "thumb_url": "https://treedoc.foxel.org/store/LZwIvSP/thumb-treephoto-l7kznw0puntzwu6lj6lgd5wd.webp?v=1783926227",
+    "photo_url": "/tree/LZwIvSP/photo/pTwWWFOfFuPr/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:LZwIvSP:2025-06-19",
@@ -2482,6 +2983,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 634 - Laxton.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -2523,6 +3025,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "8WdEVExv1kKh",
+    "score": 0.4313856931944996,
+    "pinned": false,
+    "reason": {
+     "tech": 0.691,
+     "match": 0.5,
+     "score": 0.431,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/IBagH60/treephoto-zsgj5fdvhlamcsbsmjaiuzg1.jpeg?v=1783924021",
+    "thumb_url": "https://treedoc.foxel.org/store/IBagH60/thumb-treephoto-zsgj5fdvhlamcsbsmjaiuzg1.webp?v=1783924021",
+    "photo_url": "/tree/IBagH60/photo/8WdEVExv1kKh/"
+   }
+  ],
   "measurements": [
    {
     "id": "v22ymmae51rypi69rlx968fc",
@@ -2607,6 +3127,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 635 - Boskoop.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -2669,6 +3190,54 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "blatt",
+    "photo_id": "PhJ32xc0rCZg",
+    "score": 0.7819357881667357,
+    "pinned": false,
+    "reason": {
+     "tech": 0.541,
+     "match": 1,
+     "score": 0.782,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/KqFxomE/treephoto-qvkb9nrsx3njz979grq9bly2.jpeg?v=1791187091",
+    "thumb_url": "https://treedoc.foxel.org/store/KqFxomE/thumb-treephoto-qvkb9nrsx3njz979grq9bly2.webp?v=1791187091",
+    "photo_url": "/tree/KqFxomE/photo/PhJ32xc0rCZg/"
+   },
+   {
+    "role": "frucht",
+    "photo_id": "snFDjfsO700m",
+    "score": 0.7489648096944385,
+    "pinned": false,
+    "reason": {
+     "tech": 0.485,
+     "match": 1,
+     "score": 0.749,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/KqFxomE/treephoto-oq7lyvllq462csfmcn4oqatb.jpeg?v=1791187105",
+    "thumb_url": "https://treedoc.foxel.org/store/KqFxomE/thumb-treephoto-oq7lyvllq462csfmcn4oqatb.webp?v=1791187105",
+    "photo_url": "/tree/KqFxomE/photo/snFDjfsO700m/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "Q4LyBsQVXupu",
+    "score": 0.4321936900299319,
+    "pinned": false,
+    "reason": {
+     "tech": 0.695,
+     "match": 0.5,
+     "score": 0.432,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/KqFxomE/treephoto-z6y5ykebzvlac98m8k7z6ibd.jpeg?v=1783925128",
+    "thumb_url": "https://treedoc.foxel.org/store/KqFxomE/thumb-treephoto-z6y5ykebzvlac98m8k7z6ibd.webp?v=1783925128",
+    "photo_url": "/tree/KqFxomE/photo/Q4LyBsQVXupu/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1004",
@@ -2758,6 +3327,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 636 - Köstliche.md",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
   "osm": {
@@ -2794,6 +3364,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "8OggkBceB5YD",
+    "score": 0.43432900790436,
+    "pinned": false,
+    "reason": {
+     "tech": 0.703,
+     "match": 0.5,
+     "score": 0.434,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/KqFxomu/treephoto-py0889a4oadh4bmgow4gqi4v.jpeg?v=1783924010",
+    "thumb_url": "https://treedoc.foxel.org/store/KqFxomu/thumb-treephoto-py0889a4oadh4bmgow4gqi4v.webp?v=1783924010",
+    "photo_url": "/tree/KqFxomu/photo/8OggkBceB5YD/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:KqFxomu:2025-06-19",
@@ -2855,6 +3443,7 @@
   "pflanzjahr": 1992,
   "baumform": "sonstiges",
   "unterlage": "Sämling",
+  "vault_file": "Baum 637 - Zuccalmaglio.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -2935,6 +3524,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "blatt",
+    "photo_id": "qmD8mSjpjX8o",
+    "score": 0.8103221484178749,
+    "pinned": false,
+    "reason": {
+     "tech": 0.591,
+     "match": 1,
+     "score": 0.81,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/h8z4Odv/treephoto-cyycrswepf2da9w3u69ra1xx.jpeg?v=1791155435",
+    "thumb_url": "https://treedoc.foxel.org/store/h8z4Odv/thumb-treephoto-cyycrswepf2da9w3u69ra1xx.webp?v=1791155435",
+    "photo_url": "/tree/h8z4Odv/photo/qmD8mSjpjX8o/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "8aXCGBSyVek8",
+    "score": 0.429120966446289,
+    "pinned": false,
+    "reason": {
+     "tech": 0.682,
+     "match": 0.5,
+     "score": 0.429,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/h8z4Odv/treephoto-ti2vcxg3c1plgqn5qkbkeg9q.jpeg?v=1786017374",
+    "thumb_url": "https://treedoc.foxel.org/store/h8z4Odv/thumb-treephoto-ti2vcxg3c1plgqn5qkbkeg9q.webp?v=1786017374",
+    "photo_url": "/tree/h8z4Odv/photo/8aXCGBSyVek8/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1040",
@@ -3040,6 +3662,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 638 - Laxton.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -3118,6 +3741,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "ZvZoXdqItoAr",
+    "score": 0.8475663586964434,
+    "pinned": false,
+    "reason": {
+     "tech": 0.661,
+     "match": 1,
+     "score": 0.848,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/bSdnh1oInRKC/treephoto-zywsmvon0u23lrorcpmu105q.jpeg?v=1783925589",
+    "thumb_url": "https://treedoc.foxel.org/store/bSdnh1oInRKC/thumb-treephoto-zywsmvon0u23lrorcpmu105q.webp?v=1783925589",
+    "photo_url": "/tree/bSdnh1oInRKC/photo/ZvZoXdqItoAr/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "vKRw8EaMnddE",
+    "score": 0.43077340630369976,
+    "pinned": false,
+    "reason": {
+     "tech": 0.689,
+     "match": 0.5,
+     "score": 0.431,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/bSdnh1oInRKC/treephoto-e2k0d96kj40jn66tlghb6x42.jpeg?v=1786017389",
+    "thumb_url": "https://treedoc.foxel.org/store/bSdnh1oInRKC/thumb-treephoto-e2k0d96kj40jn66tlghb6x42.webp?v=1786017389",
+    "photo_url": "/tree/bSdnh1oInRKC/photo/vKRw8EaMnddE/"
+   }
+  ],
   "measurements": [
    {
     "id": "f308aswyutpbjsf5djvc4n3q",
@@ -3179,6 +3835,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 639 - Klarapfel.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -3237,6 +3894,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "YF60hTSRMi6N",
+    "score": 0.5200919165507447,
+    "pinned": false,
+    "reason": {
+     "tech": 0.534,
+     "match": 0.669,
+     "score": 0.52,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/rF4mbakPn8YK/treephoto-z5svpl2e3w5vy6cng91i702e.jpeg?v=1786017390",
+    "thumb_url": "https://treedoc.foxel.org/store/rF4mbakPn8YK/thumb-treephoto-z5svpl2e3w5vy6cng91i702e.webp?v=1786017390",
+    "photo_url": "/tree/rF4mbakPn8YK/photo/YF60hTSRMi6N/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "iYjBtsSEw95G",
+    "score": 0.8457375421684817,
+    "pinned": false,
+    "reason": {
+     "tech": 0.658,
+     "match": 1,
+     "score": 0.846,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/rF4mbakPn8YK/treephoto-d3zei4c7puua6wel54ehj6sm.jpeg?v=1783925894",
+    "thumb_url": "https://treedoc.foxel.org/store/rF4mbakPn8YK/thumb-treephoto-d3zei4c7puua6wel54ehj6sm.webp?v=1783925894",
+    "photo_url": "/tree/rF4mbakPn8YK/photo/iYjBtsSEw95G/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1050",
@@ -3338,6 +4028,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 640 - Köstliche.md",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
   "osm": {
@@ -3379,6 +4070,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "A3eVhrg72IIt",
+    "score": 0.42254376917025044,
+    "pinned": false,
+    "reason": {
+     "tech": 0.657,
+     "match": 0.5,
+     "score": 0.423,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/m4pdq/treephoto-l5wm1sshxppljbv7bs3rfxht.jpeg?v=1786017383",
+    "thumb_url": "https://treedoc.foxel.org/store/m4pdq/thumb-treephoto-l5wm1sshxppljbv7bs3rfxht.webp?v=1786017383",
+    "photo_url": "/tree/m4pdq/photo/A3eVhrg72IIt/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1063",
@@ -3481,6 +4190,7 @@
   "pflanzjahr": 1992,
   "baumform": "sonstiges",
   "unterlage": "Sämling",
+  "vault_file": "Baum 641 -Pomme d'Or.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "osm": {
@@ -3561,6 +4271,39 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "frucht",
+    "photo_id": "qzi7cbPhv7kR",
+    "score": 0.8349975541219506,
+    "pinned": false,
+    "reason": {
+     "tech": 0.637,
+     "match": 1,
+     "score": 0.835,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/treephoto-g2gjgfds6vfabfhu43jqmtpf.jpeg?v=1783926333",
+    "thumb_url": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/thumb-treephoto-g2gjgfds6vfabfhu43jqmtpf.webp?v=1783926333",
+    "photo_url": "/tree/YwzrJMGQlS5z/photo/qzi7cbPhv7kR/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "5VAHUgkbsVjC",
+    "score": 0.42829510085955463,
+    "pinned": false,
+    "reason": {
+     "tech": 0.679,
+     "match": 0.5,
+     "score": 0.428,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/treephoto-sb4ucvx3mr920n4fustkpklw.jpeg?v=1786017390",
+    "thumb_url": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/thumb-treephoto-sb4ucvx3mr920n4fustkpklw.webp?v=1786017390",
+    "photo_url": "/tree/YwzrJMGQlS5z/photo/5VAHUgkbsVjC/"
+   }
+  ],
   "measurements": [
    {
     "id": "notiz:1024",
@@ -3629,6 +4372,7 @@
   "pflanzjahr": 1992,
   "baumform": "Hochstamm",
   "unterlage": "Sämling",
+  "vault_file": "Baum 642 - Kirsche.md",
   "species": "Prunus avium",
   "species_de": "Süßkirsche",
   "osm": {
@@ -3665,6 +4409,24 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "9UeXEIwD5WQM",
+    "score": 0.4317506394223141,
+    "pinned": false,
+    "reason": {
+     "tech": 0.693,
+     "match": 0.5,
+     "score": 0.432,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/GRLzRDRH0K58/treephoto-acql4cxkiq00ha3ma4x1p34g.jpeg?v=1783924106",
+    "thumb_url": "https://treedoc.foxel.org/store/GRLzRDRH0K58/thumb-treephoto-acql4cxkiq00ha3ma4x1p34g.webp?v=1783924106",
+    "photo_url": "/tree/GRLzRDRH0K58/photo/9UeXEIwD5WQM/"
+   }
+  ],
   "measurements": [
    {
     "id": "bildflug:GRLzRDRH0K58:2025-06-19",
@@ -3723,6 +4485,7 @@
   "position": "E06",
   "pflanzjahr": 2023,
   "baumform": "Heister",
+  "vault_file": "Baum 643 - Pflaume.md",
   "species": "Prunus Domestica",
   "species_de": "Pflaume",
   "estimate": {
@@ -3749,6 +4512,24 @@
     "tree_id": "9y4tg",
     "name": "Sämling Gellerts Butterbirne #664",
     "loc_name": "664"
+   }
+  ],
+  "tags": [],
+  "heroes": [
+   {
+    "role": "uebersicht",
+    "photo_id": "psDjYU4jWYCT",
+    "score": 0.43360662645113646,
+    "pinned": false,
+    "reason": {
+     "tech": 0.7,
+     "match": 0.5,
+     "score": 0.434,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/odzzry4qL8K/treephoto-kk30s46b9qj3eg82tbc9yv9r.jpeg?v=1783926259",
+    "thumb_url": "https://treedoc.foxel.org/store/odzzry4qL8K/thumb-treephoto-kk30s46b9qj3eg82tbc9yv9r.webp?v=1783926259",
+    "photo_url": "/tree/odzzry4qL8K/photo/psDjYU4jWYCT/"
    }
   ],
   "standortgleiche": [
@@ -3798,6 +4579,8 @@
   "pflanzjahr": 2026,
   "pflanzungszeitpunkt": "Sommerhalbjahr",
   "baumform": "Sämling",
+  "baumschule": "Botanik in Weißenburg",
+  "herkunft": "Wurzel-AG",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
   "osm": {
@@ -3844,6 +4627,41 @@
    "loc_name": "643",
    "gerodet_am": "2026-08-02"
   },
+  "tags": [
+   "WurzelAg2026"
+  ],
+  "heroes": [
+   {
+    "role": "schild",
+    "photo_id": "X34wfwzyKYsu",
+    "score": 1.1201840400722807,
+    "pinned": false,
+    "reason": {
+     "tech": 0.482,
+     "match": 1,
+     "score": 1.12,
+     "operator": 1.5
+    },
+    "url": "https://treedoc.foxel.org/store/9y4tg/treephoto-ygf54hwsp24kxrf9lopwr8pb.jpeg?v=1786017389",
+    "thumb_url": "https://treedoc.foxel.org/store/9y4tg/thumb-treephoto-ygf54hwsp24kxrf9lopwr8pb.webp?v=1786017389",
+    "photo_url": "/tree/9y4tg/photo/X34wfwzyKYsu/"
+   },
+   {
+    "role": "uebersicht",
+    "photo_id": "3yy37IaR3Zl0",
+    "score": 0.42861735182381616,
+    "pinned": false,
+    "reason": {
+     "tech": 0.68,
+     "match": 0.5,
+     "score": 0.429,
+     "operator": 1
+    },
+    "url": "https://treedoc.foxel.org/store/9y4tg/treephoto-wmqmca5savtlce6m09wbm5bz.jpeg?v=1786017389",
+    "thumb_url": "https://treedoc.foxel.org/store/9y4tg/thumb-treephoto-wmqmca5savtlce6m09wbm5bz.webp?v=1786017389",
+    "photo_url": "/tree/9y4tg/photo/3yy37IaR3Zl0/"
+   }
+  ],
   "standortgleiche": [
    {
     "tree_id": "odzzry4qL8K",
@@ -3943,6 +4761,7 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
   "lage_ort": {
    "Bundesland": "Nordrhein-Westfalen",
    "Kreis": "Rhein-Sieg-Kreis",
@@ -4020,6 +4839,7 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
   "lage_ort": {
    "Bundesland": "Nordrhein-Westfalen",
    "Kreis": "Rhein-Sieg-Kreis",
@@ -4044,6 +4864,7 @@
   "pflanzjahr": 2026,
   "pflanzungszeitpunkt": "Herbst (Oktober-Dezember)",
   "baumform": "Hochstamm",
+  "baumschule": "C. Pfeffer",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
   "osm": {
@@ -4085,6 +4906,7 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
   "lage_ort": {
    "Bundesland": "Nordrhein-Westfalen",
    "Kreis": "Rhein-Sieg-Kreis",
@@ -4126,6 +4948,7 @@
    "id": "IiVfBD5",
    "name": "Streuobstwiese der Naturschule Aggerbogen"
   },
+  "tags": [],
   "lage_ort": {
    "Bundesland": "Nordrhein-Westfalen",
    "Kreis": "Rhein-Sieg-Kreis",

@@ -20,7 +20,9 @@
         "lage_genauigkeit_m": 14.0,
         "obstart": "unbekannt",
         "sorte": "Keulemann",
-        "pflanzjahr": 2026
+        "pflanzjahr": 2026,
+        "treedoc_pflanzungszeitpunkt": "Herbst (Oktober-Dezember)",
+        "treedoc_baumschule": "Aatree"
       }
     },
     {
@@ -854,7 +856,13 @@
         ],
         "sorte": "Sämling Gellerts Butterbirne",
         "pflanzjahr": 2026,
-        "treedoc_position": "E06"
+        "treedoc_position": "E06",
+        "treedoc_pflanzungszeitpunkt": "Sommerhalbjahr",
+        "treedoc_baumschule": "Botanik in Weißenburg",
+        "treedoc_herkunft": "Wurzel-AG",
+        "treedoc_schlagwoerter": [
+          "WurzelAg2026"
+        ]
       }
     },
     {
@@ -925,7 +933,9 @@
           "https://treedoc.foxel.org/sorten/herrenhaeuser-christbirne/"
         ],
         "pflanzjahr": 2026,
-        "stammform": "Hochstamm"
+        "stammform": "Hochstamm",
+        "treedoc_pflanzungszeitpunkt": "Herbst (Oktober-Dezember)",
+        "treedoc_baumschule": "C. Pfeffer"
       }
     },
     {
