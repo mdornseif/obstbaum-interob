@@ -2,6 +2,8 @@
 
 31 Bäume und ein gerodeter, 103 Messungen und 34 Fotos. Abgerufen aus treedoc am 22.12.2026 (Bongert `IiVfBD5`).
 
+So öffnet man sie in QField und QGIS: [Anleitung](../README.md).
+
 - `aggerbogen-qfield.zip`: fertiges Projekt für QField und QGIS, enthält alles aus `aggerbogen/`
 - `aggerbogen/`: Austauschformat (GeoJSON), GeoPackage und QGIS-Projekt. Die Fotos sind auf treedoc verlinkt und brauchen Internet.
 - `nativ/treedoc/`: Antworten der treedoc-Schnittstelle und das CSV der Oberfläche

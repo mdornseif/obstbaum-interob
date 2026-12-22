@@ -8,6 +8,7 @@ Webseite des Formats: <https://mdornseif.github.io/obstbaum-interob/>, wird bei 
 - `schema/obstbaum-kern.schema.json`: Beschreibung des Austauschformats, einzige Quelle für Felder, Werte und Regeln
 - `data/obstarten.json`: gemeinsame Liste der Obstarten mit Kennungen
 - `schema/obstbaum-beobachtungen.schema.json`, `schema/obstbaum-fotos.schema.json`: der Verlauf eines Baums
+- [`examples/README.md`](examples/README.md): Testdaten in QField und QGIS ausprobieren
 - `examples/echt/`: **echte Daten** der Streuobstwiese der Naturschule Aggerbogen, als Export aus treedoc, im Austauschformat und als Projekt für QGIS und QField
 - `examples/synthetisch/`: **erfundene Daten**, jede Datei oder ihr Ordner trägt `SYNTHETISCH` im Namen: einfaches und komplexes Beispiel, Verlauf, eigene Formate der Programme
 - `docs/format.html`: Dokumentation, automatisch erzeugt, nicht von Hand ändern
