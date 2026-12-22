@@ -157,7 +157,8 @@
             "Baumbuch": "ID als urn:uuid",
             "SEPP": "Baum-uuid als urn:uuid",
             "treedoc": "https://treedoc.foxel.org/store/{id}/",
-            "Mundraub": "https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen"
+            "Mundraub": "https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen",
+            "OpenStreetMap": "https://www.openstreetmap.org/node/{id}"
           },
           "maxLength": 2000
         },
@@ -179,7 +180,8 @@
             "Baumbuch": "–",
             "SEPP": "–",
             "treedoc": "osm.id als OSM-Adresse",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "website, wenn dort die Seite genau dieses Baums steht"
           },
           "maxItems": 100
         },
@@ -194,7 +196,8 @@
             "Baumbuch": "–",
             "SEPP": "–",
             "treedoc": "vorgaenger_tree_id",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "–"
           },
           "maxLength": 2000
         },
@@ -209,7 +212,8 @@
             "Baumbuch": "Baum-Nr.",
             "SEPP": "Baumnummer",
             "treedoc": "loc_name",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "ref, manchmal loc_name"
           },
           "maxLength": 200
         },
@@ -235,7 +239,8 @@
             "Baumbuch": "aus Vitalität „abgestorben“",
             "SEPP": "aus Vitalität „abgestorben“",
             "treedoc": "status: aktiv wird stehend",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "natural=tree wird stehend; gerodete Bäume werden meist gelöscht"
           }
         },
         "geaendert": {
@@ -249,7 +254,8 @@
             "Baumbuch": "Geändert am, nur Tagesdatum",
             "SEPP": "Geändert am",
             "treedoc": "letzte Änderung",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "Zeitstempel der letzten Version des Knotens"
           },
           "maxLength": 40
         },
@@ -264,7 +270,8 @@
             "Baumbuch": "Genauigkeit (m)",
             "SEPP": "nicht bekannt",
             "treedoc": "estimate.error_m, nur bei Quelle estimate",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "–"
           }
         },
         "obstart": {
@@ -311,7 +318,8 @@
             "Baumbuch": "Obstart",
             "SEPP": "Obstart",
             "treedoc": "aus species abgeleitet",
-            "Mundraub": "tid, Kategorie"
+            "Mundraub": "tid, Kategorie",
+            "OpenStreetMap": "aus species, genus oder taxon abgeleitet"
           }
         },
         "obstart_lat": {
@@ -325,7 +333,8 @@
             "Baumbuch": "–",
             "SEPP": "nicht bekannt",
             "treedoc": "species",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "species, sonst taxon oder genus"
           },
           "maxLength": 200
         },
@@ -348,7 +357,8 @@
             "Baumbuch": "–",
             "SEPP": "–",
             "treedoc": "–",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "species:wikidata mit Kürzel wikidata:"
           },
           "maxItems": 100
         },
@@ -363,7 +373,8 @@
             "Baumbuch": "Sorte",
             "SEPP": "Sorte",
             "treedoc": "sorte",
-            "Mundraub": "nur im Freitext"
+            "Mundraub": "nur im Freitext",
+            "OpenStreetMap": "taxon:cultivar"
           },
           "maxLength": 200
         },
@@ -387,7 +398,8 @@
             "Baumbuch": "Bestimmung: Vermutung wird vermutet",
             "SEPP": "Stand der Sortenbestimmung",
             "treedoc": "–",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "–"
           }
         },
         "sorte_ids": {
@@ -409,7 +421,8 @@
             "Baumbuch": "–",
             "SEPP": "–",
             "treedoc": "obstdoc_id mit Kürzel obstdoc:",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "cultivar:wikidata mit Kürzel wikidata:"
           },
           "maxItems": 100
         },
@@ -425,7 +438,8 @@
             "Baumbuch": "Pflanzjahr",
             "SEPP": "Pflanzjahr",
             "treedoc": "pflanzjahr",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "Jahr aus start_date"
           }
         },
         "stammform": {
@@ -457,7 +471,8 @@
             "Baumbuch": "Stammform",
             "SEPP": "Stammform",
             "treedoc": "baumform",
-            "Mundraub": "–"
+            "Mundraub": "–",
+            "OpenStreetMap": "–"
           }
         }
       },
