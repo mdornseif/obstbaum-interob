@@ -144,7 +144,7 @@ def schrift(farbe, saum):
     f = QgsTextFormat()
     f.setFont(QFont("Helvetica Neue"))
     f.setFamilies(["Helvetica Neue", "Noto Sans", "Roboto", "Arial"])
-    f.setForcedBold(True)
+    f.setForcedBold(saum)  # Ohne weißen Saum sind es die Nummern, die macht regel() kräftig.
     f.setSize(2)
     f.setSizeUnit(Qgis.RenderUnit.Millimeters)
     f.setColor(QColor(farbe))
@@ -166,6 +166,10 @@ def regel(ausdruck, massstab, format, groesse, unten=0, farbe=None):
     e.setProperty(QgsPalLayerSettings.Property.Size, QgsProperty.fromExpression(f"clamp(1.2, {mm(groesse)}, 3.4)"))
     if farbe:
         e.setProperty(QgsPalLayerSettings.Property.Color, QgsProperty.fromExpression(farbe))
+        # QField auf dem iPhone übergeht den Fettdruck. Ein Saum in Schriftfarbe macht die Ziffern kräftig, egal mit welcher Schrift.
+        e.setProperty(QgsPalLayerSettings.Property.BufferDraw, QgsProperty.fromValue(True))
+        e.setProperty(QgsPalLayerSettings.Property.BufferColor, QgsProperty.fromExpression(farbe))
+        e.setProperty(QgsPalLayerSettings.Property.BufferSize, QgsProperty.fromExpression(f"0.06*clamp(1.2, {mm(groesse)}, 3.4)"))
     s.setDataDefinedProperties(e)
     s.placement = Qgis.LabelPlacement.OverPoint
     s.multilineAlign = Qgis.LabelMultiLineAlignment.Center
