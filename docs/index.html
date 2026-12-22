@@ -25,18 +25,24 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 <p>Eine Fehlermeldung gibt es dafür nicht. So ergibt es sich aus dem Programmcode des Imports.</p>
 <p>Deshalb wird abgetippt, doppelt gepflegt oder gar nicht geteilt. Wer das Programm wechselt, verliert einen Teil der Geschichte seiner Bäume. Und wer eine seltene Sorte sucht, müsste in jedem Bestand einzeln nachsehen.</p></section>
 
-<section id="programme"><h2>Sechs Programme, sechs Zwecke</h2>
-<table><thead><tr><th scope="col">Programm</th><th scope="col">Wofür</th><th scope="col">Daten hinein</th><th scope="col">Daten heraus</th></tr></thead><tbody>
+<section id="programme"><h2>Sieben Systeme, sieben Zwecke</h2>
+<table><thead><tr><th scope="col">System</th><th scope="col">Wofür</th><th scope="col">Daten hinein</th><th scope="col">Daten heraus</th></tr></thead><tbody>
 <tr><th scope="row"><a href="https://mundraub.org/map">Mundraub</a></th><td data-l="Wofür">Öffentliche Karte erntbarer Fundorte, auch Sträucher und Kräuter. Eine App zur Baumerfassung ist geplant</td><td data-l="Daten hinein">Webformular mit Konto</td><td data-l="Daten heraus">Kein offizieller Export</td></tr>
 <tr><th scope="row"><a href="https://obstbaum.streuobst.bio/">Baumbuch</a></th><td data-l="Wofür">Notizbuch für Wiesen: Sorte, Pflege, Bonitur. Web, Android, iOS</td><td data-l="Daten hinein">CSV und GeoJSON</td><td data-l="Daten heraus">CSV und GeoJSON, aber nur Stammdaten und die letzte Pflege</td></tr>
 <tr><th scope="row"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th><td data-l="Wofür">Sortenerfassung und fachliche Pflege, Pomologen-Verein. Grundlage ist kvwmap</td><td data-l="Daten hinein">kvwmap kann u. a. Shape, CSV, GeoJSON, GPX</td><td data-l="Daten heraus">kvwmap kann viele Formate. Was normale Konten dürfen, ist offen</td></tr>
 <tr><th scope="row"><a href="https://obstsortenerhalt.de/">Erhalternetzwerk Obstsortenvielfalt</a></th><td data-l="Wofür">Register, wer welche Sorte erhält, Pomologen-Verein</td><td data-l="Daten hinein">Webformulare für Akzession, Pflanzung und Reiserabgabe, oder Excel-Vorlagen</td><td data-l="Daten heraus">Kein Export. Eigene Einträge als Liste, geprüfte Akzessionen auch öffentlich als Webseite</td></tr>
 <tr><th scope="row"><a href="https://treedoc.schnittsyndikat.de/">treedoc</a></th><td data-l="Wofür">Fotoarchiv und Messreihen einzelner Bäume, mit OpenStreetMap verknüpft</td><td data-l="Daten hinein">iPhone-App TreePhoto, Obsidian, OpenStreetMap</td><td data-l="Daten heraus">Archivformat: eine <code>tree.json</code> je Baum mit festem JSON-Schema. Dazu Programmierschnittstelle und CSV je Wiese</td></tr>
+<tr><th scope="row"><a href="https://wiki.openstreetmap.org/wiki/DE:Tag:natural%3Dtree">OpenStreetMap</a></th><td data-l="Wofür">Offene Weltkarte, keine Obstbaum-App. Jeder kann einzelne Bäume eintragen</td><td data-l="Daten hinein">Karteneditoren wie iD und JOSM, Programmierschnittstelle</td><td data-l="Daten heraus">Alles, für jeden: Programmierschnittstelle, Overpass und Gesamtabzüge</td></tr>
 <tr><th scope="row"><a href="https://qgis.org/">QGIS</a></th><td data-l="Wofür">Allgemeines Kartenprogramm, kein Obstbaumprogramm. Mit QField auch unterwegs</td><td data-l="Daten hinein">GeoPackage, Shape, GeoJSON, CSV und viele mehr</td><td data-l="Daten heraus">Dieselben Formate, aber ohne einheitliche Feldnamen: Vermutlich hat sich jeder sein eigenes Schema gebaut. Deshalb fehlt QGIS in der Feldtabelle</td></tr>
-</tbody></table></section>
+</tbody></table>
+<h3 id="archiv">Wo die Daten am längsten bleiben</h3>
+<p>Ein Obstbaum kann über hundert Jahre alt werden, kaum ein Programm wird so alt. Drei der Systeme sind für das Aufbewahren besonders wichtig:</p>
+<ul><li><b>OpenStreetMap:</b> Hier bleiben die Daten vermutlich am längsten öffentlich erhalten. Eine weltweite Gemeinschaft trägt das Projekt, und jeder darf den gesamten Bestand samt früheren Fassungen kopieren. Dafür passt nur wenig zu jedem Baum hinein.</li>
+<li><b>SEPP:</b> Die wissenschaftliche Archivierung ist ein Ziel, die Öffentlichkeit nicht.</li>
+<li><b>treedoc:</b> Öffentliche Langzeitarchivierung ist das Ziel, aber dahinter steht nur eine einzige Person.</li></ul></section>
 
 <section id="felder"><h2>Welche Felder sich entsprechen</h2>
-<p>Der gemeinsame Kern ist klein: Obstart, Sorte, Baumnummer, Pflanzjahr, Stammform und Lage. Mundraub, dem Erhalternetzwerk und OpenStreetMap fehlt selbst davon etwas. „–“ heißt: kein solches Feld bekannt. <a href="https://wiki.openstreetmap.org/wiki/DE:Tag:natural%3Dtree">OpenStreetMap</a> ist keine Obstbaum-App, sondern eine offene Karte, in der jeder einzelne Bäume eintragen kann.</p>
+<p>Der gemeinsame Kern ist klein: Obstart, Sorte, Baumnummer, Pflanzjahr, Stammform und Lage. Mundraub, dem Erhalternetzwerk und OpenStreetMap fehlt selbst davon etwas. „–“ heißt: kein solches Feld bekannt.</p>
 <p>Normale Schrift: Unser <a href="format.html">Formatentwurf</a> kann das Feld abbilden. <span class="fehlt">Bordeauxrot</span>: Dafür hat er noch keinen Platz.</p>
 <p><span class="grau">Grau darunter stehen Beispielwerte.</span> Sie sind echt und stammen aus verschiedenen Einträgen, bei SEPP aus Bildschirmfotos des Pomologen-Vereins. Nur die Bäume im Baumbuch sind erfunden.</p>
 <h3 id="kernfelder">Kernfelder: was den Baum ausmacht</h3>
