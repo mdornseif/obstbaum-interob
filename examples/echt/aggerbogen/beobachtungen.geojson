@@ -71,8 +71,7 @@
         "zeitpunkt": "2026-08-01",
         "merkmal": "stammumfang",
         "wert": 72,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -155,8 +154,7 @@
         "zeitpunkt": "2026-08-01",
         "merkmal": "stammumfang",
         "wert": 110,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -212,8 +210,7 @@
         "zeitpunkt": "2026-08-01",
         "merkmal": "stammumfang",
         "wert": 54,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -310,8 +307,7 @@
         "zeitpunkt": "2026-07-31",
         "merkmal": "stammumfang",
         "wert": 84,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -367,8 +363,7 @@
         "zeitpunkt": "2026-08-01",
         "merkmal": "stammumfang",
         "wert": 59,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -426,8 +421,7 @@
         "merkmal": "bhd",
         "wert": 13.9,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -456,8 +450,7 @@
         "merkmal": "stammumfang",
         "wert": 66,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -513,8 +506,7 @@
         "zeitpunkt": "2026-07-31",
         "merkmal": "stammumfang",
         "wert": 83,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -570,8 +562,7 @@
         "zeitpunkt": "2026-08-01",
         "merkmal": "stammumfang",
         "wert": 50,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -598,8 +589,7 @@
         "merkmal": "stammumfang",
         "wert": 51,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -613,8 +603,7 @@
         "merkmal": "bhd",
         "wert": 16.2,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -658,8 +647,7 @@
         "merkmal": "stammumfang",
         "wert": 49,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -673,8 +661,7 @@
         "merkmal": "bhd",
         "wert": 15.5,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -718,8 +705,7 @@
         "merkmal": "bhd",
         "wert": 14,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -748,8 +734,7 @@
         "merkmal": "stammumfang",
         "wert": 99,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -803,8 +788,7 @@
         "zeitpunkt": "2026-07-30",
         "merkmal": "stammumfang",
         "wert": 40,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -888,8 +872,7 @@
         "zeitpunkt": "2026-07-31",
         "merkmal": "stammumfang",
         "wert": 88,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -960,8 +943,7 @@
         "merkmal": "stammumfang",
         "wert": 50,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -1074,8 +1056,7 @@
         "zeitpunkt": "2026-07-30",
         "merkmal": "stammumfang",
         "wert": 81,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -1190,8 +1171,7 @@
         "merkmal": "stammumfang",
         "wert": 56,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -1205,8 +1185,7 @@
         "merkmal": "stammumfang",
         "wert": 68,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {
@@ -1305,8 +1284,7 @@
         "zeitpunkt": "2026-07-30",
         "merkmal": "stammumfang",
         "wert": 104,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -1389,8 +1367,7 @@
         "zeitpunkt": "2026-07-30",
         "merkmal": "stammumfang",
         "wert": 66,
-        "einheit": "cm",
-        "messhoehe_m": 1.3
+        "einheit": "cm"
       }
     },
     {
@@ -1445,8 +1422,7 @@
         "merkmal": "stammumfang",
         "wert": 68,
         "einheit": "cm",
-        "methode": "messband",
-        "messhoehe_m": 1.3
+        "methode": "messband"
       }
     },
     {

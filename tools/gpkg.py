@@ -55,7 +55,7 @@ INSERT INTO gpkg_extensions VALUES
  ('gpkg_data_column_constraints',NULL,'gpkg_schema','http://www.geopackage.org/spec/#extension_schema','read-write');
 """
 
-# Ein Baum oder Foto trägt den Zeitpunkt der letzten Änderung, eine Beobachtung ist unveränderlich.
+# Ein Baum oder Foto trägt den Zeitpunkt der letzten Änderung, eine Beobachtung den der Beobachtung.
 AUSLOESER = "".join(f"""
 CREATE TRIGGER {t}_neu AFTER INSERT ON {t} WHEN coalesce(NEW.uri,'')='' OR coalesce(NEW.geaendert,'')='' BEGIN
  UPDATE {t} SET uri=coalesce(nullif(NEW.uri,''),{UUID}), geaendert={JETZT} WHERE fid=NEW.fid; END;
@@ -65,12 +65,11 @@ CREATE TRIGGER {t}_geaendert AFTER UPDATE ON {t} WHEN NEW.geaendert IS OLD.geaen
 CREATE TRIGGER beobachtungen_neu AFTER INSERT ON beobachtungen WHEN NEW.zeit_utc IS NULL BEGIN
  UPDATE beobachtungen SET uri=coalesce(nullif(NEW.uri,''),{UUID}), zeitpunkt=coalesce(nullif(NEW.zeitpunkt,''),{JETZT}),
   zeit_utc={utc(f"coalesce(nullif(NEW.zeitpunkt,''),{JETZT})")} WHERE fid=NEW.fid; END;
-CREATE TRIGGER beobachtungen_fest BEFORE UPDATE ON beobachtungen WHEN OLD.zeit_utc IS NOT NULL BEGIN
- SELECT RAISE(ABORT,'Beobachtungen werden nicht geändert. Neue Zeile anlegen und in ersetzt die uri der alten eintragen.'); END;
+CREATE TRIGGER beobachtungen_geaendert AFTER UPDATE OF zeitpunkt ON beobachtungen BEGIN
+ UPDATE beobachtungen SET zeit_utc={utc('NEW.zeitpunkt')} WHERE fid=NEW.fid; END;
 CREATE VIEW verlauf_karte AS SELECT b.fid AS fid, t.geom AS geom, b.zeit_utc AS zeit_utc, b.zeitpunkt AS zeitpunkt, b.merkmal AS merkmal,
- b.wert AS wert, b.einheit AS einheit, b.stufe AS stufe, b.skala AS skala, t.obstart AS obstart, t.sorte AS sorte, b.baum AS baum, b.uri AS uri
- FROM beobachtungen b JOIN baeume t ON t.uri=b.baum
- WHERE b.uri NOT IN (SELECT ersetzt FROM beobachtungen WHERE ersetzt IS NOT NULL);
+ b.wert AS wert, b.einheit AS einheit, b.stufe AS stufe, t.obstart AS obstart, t.sorte AS sorte, b.baum AS baum, b.uri AS uri
+ FROM beobachtungen b JOIN baeume t ON t.uri=b.baum;
 """
 
 

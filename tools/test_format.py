@@ -132,12 +132,12 @@ class Verlauf(unittest.TestCase):
             self.assertEqual(v.pruefe_paket(p), ([], []))
 
     def test_beobachtungen(self):
-        for f in ({"merkmal": "fruchtbehang", "stufe": "viele", "skala": "Behang Baumbuch"},
+        for f in ({"merkmal": "jahresphase", "stufe": "Vollblüte"},
                   {"merkmal": "hoehe", "wert": 6.5, "einheit": "m"}, {"merkmal": "rindenfeuchte", "wert": 17},
                   {"merkmal": "hoehe", "wert": 6, "einheit": "m", "zeitpunkt": "2026-03-02"}):
             self.assertEqual(self.eintrag(**f), [], f)
-        for f in ({"merkmal": "fruchtbehang", "wert": 1}, {"merkmal": "hoehe"}, {"merkmal": "hoehe", "wert": 650, "einheit": "cm"},
-                  {"merkmal": "fruchtbehang", "wert": 1, "skala": "Roloff"}, {"merkmal": "jahresphase", "stufe": "krank"},
+        for f in ({"merkmal": "hoehe"}, {"merkmal": "hoehe", "wert": 650, "einheit": "cm"},
+                  {"merkmal": "jahresphase", "stufe": "krank"},
                   {"merkmal": "hoehe", "wert": 6, "einheit": "m", "zeitpunkt": "24.4.2026"}):
             self.assertTrue(self.eintrag(**f), f)
 
@@ -231,12 +231,10 @@ class GeoPackage(unittest.TestCase):
         self.assertEqual(self.stand()["beobachtungen"][-1]["wert"], 2.5)
         self.assertEqual(self.db.execute("SELECT count(*) FROM verlauf_karte WHERE baum=? AND zeit_utc IS NOT NULL", (b["uri"],)).fetchone(), (1,))
 
-    def test_beobachtung_bleibt_fest(self):
-        with self.assertRaises(sqlite3.IntegrityError):
-            self.db.execute("UPDATE beobachtungen SET wert=1 WHERE fid=4")
-
-    def test_karte_ohne_ersetzte(self):
-        self.assertEqual(self.db.execute("SELECT wert FROM verlauf_karte WHERE merkmal='stammumfang'").fetchall(), [(94,)])
+    def test_beobachtung_berichtigen(self):
+        self.db.execute("UPDATE beobachtungen SET wert=95, zeitpunkt='2025-03-02' WHERE merkmal='stammumfang'")
+        self.assertEqual(self.db.execute("SELECT wert, zeit_utc FROM verlauf_karte WHERE merkmal='stammumfang'").fetchall(), [(95, "2025-03-02T00:00:00Z")])
+        self.assertEqual([b["wert"] for b in self.stand()["beobachtungen"] if b["merkmal"] == "stammumfang"], [95])
 
 
 class Treedoc(unittest.TestCase):

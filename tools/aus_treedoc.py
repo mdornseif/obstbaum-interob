@@ -22,8 +22,7 @@ NACH_LAT = {n.lower(): a for a in ARTEN for n in [a["obstart_lat"], *a["lat_syno
 STAMMFORM = {k: k for k in ("Hochstamm", "Halbstamm", "Heister", "Busch", "Spindel", "Säule")} | {"sonstiges": "Sonstige"}
 MOTIV = {k: k for k in ("Gesamtbaum", "Krone", "Stamm", "Rinde", "Blatt", "Blüte", "Frucht", "Wurzel")}
 MOTIV |= {"Verletzung": "Schaden", "Schädling": "Schaden", "Ernte": "Sonstige", "Typenschild": "Sonstige"}
-SKALA = {"fruchtbehang": "Behang TreePhoto"}
-UNGEKLAERT = {"vitalitaet"}  # keine vereinbarte Skala, wird nicht übertragen
+UNGEKLAERT = {"vitalitaet", "fruchtbehang"}  # keine vereinbarte Skala, wird nicht übertragen
 
 
 ARCHIV = "https://treedoc.foxel.org/"
@@ -68,8 +67,7 @@ def beobachtung(m):
     return eintrag(
         None, uri=urn(m["tree_id"], m["id"]), baum=baum_uri(m["tree_id"]),
         zeitpunkt=z[:10] if z[11:19] == "00:00:00" else z,  # Mitternacht heißt in treedoc: nur der Tag ist bekannt
-        merkmal=m["quantity"], wert=m["value"], einheit=m.get("unit"), skala=SKALA.get(m["quantity"]), methode=m.get("method"),
-        messhoehe_m=1.3 if m["quantity"] in ("bhd", "stammumfang") else None,
+        merkmal=m["quantity"], wert=m["value"], einheit=m.get("unit"), methode=m.get("method"),
         fotos=[urn(m["tree_id"], m["photo_id"])] if m.get("photo_id") else None, bemerkung=m.get("note"))
 
 

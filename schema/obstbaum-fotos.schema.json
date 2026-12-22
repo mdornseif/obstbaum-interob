@@ -115,11 +115,6 @@
         "datei",
         "geaendert"
       ],
-      "dependentRequired": {
-        "richtung_genauigkeit_grad": [
-          "richtung_grad"
-        ]
-      },
       "properties": {
         "uri": {
           "type": "string",
@@ -251,21 +246,6 @@
             "Baumbuch": "–",
             "SEPP": "nicht bekannt",
             "treedoc": "compass_deg",
-            "Mundraub": "–"
-          }
-        },
-        "richtung_genauigkeit_grad": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 180,
-          "description": "Genauigkeit der Blickrichtung, Abweichung nach beiden Seiten in Grad.",
-          "examples": [
-            10
-          ],
-          "x-entsprechung": {
-            "Baumbuch": "–",
-            "SEPP": "nicht bekannt",
-            "treedoc": "–",
             "Mundraub": "–"
           }
         },

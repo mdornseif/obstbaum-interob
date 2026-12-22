@@ -42,8 +42,7 @@ Nicht direkt in `examples/` bearbeiten, sonst ändern sich die Testdaten im Repo
 
 ## Bearbeiten und zurückwandeln
 
-- Bäume und Fotos kann man ändern, `geaendert` setzt die Datei selbst.
-- Beobachtungen kann man nur ergänzen. Eine Berichtigung ist eine neue Beobachtung, die in `ersetzt` die URI der alten nennt.
+- Bäume, Beobachtungen und Fotos kann man ändern. Bei Bäumen und Fotos setzt die Datei `geaendert` selbst.
 - In QGIS ist das Bearbeiten per Skript geprüft, in QField noch nicht.
 
 Die geänderte `obstbaum.gpkg` wird so wieder zu GeoJSON und geprüft, aufgerufen im Hauptverzeichnis des Repositorys:

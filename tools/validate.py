@@ -46,8 +46,6 @@ def pruefe(d):
             fehler.append(f"{wo}: URI kommt mehrfach vor: {p['uri']}")
         gesehen.add(p["uri"])
         if schema is not SCHEMA:
-            if p["uri"] == p.get("ersetzt"):
-                fehler.append(f"{wo}: die Beobachtung ersetzt sich selbst")
             continue
         if p["uri"] in p.get("weitere_uris", []) or p["uri"] == p.get("vorgaenger"):
             fehler.append(f"{wo}: der Baum verweist auf sich selbst")
@@ -88,7 +86,6 @@ def pruefe_paket(ordner):
     for n in ("beobachtungen", "fotos"):
         for p in teile.get(n, []):
             ziele = [("baeume", p["baum"])] + [("fotos", u) for u in p.get("fotos", [])]
-            ziele += [("beobachtungen", p["ersetzt"])] if "ersetzt" in p else []
             lose.update(f"{n}: Verweis auf einen Eintrag, der in {z} fehlt" for z, u in ziele if u not in uris.get(z, ()))
     warn += gebuendelt(lose)
     for p in teile.get("fotos", []):

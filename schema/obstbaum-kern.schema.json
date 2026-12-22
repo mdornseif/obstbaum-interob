@@ -18,7 +18,7 @@
     "Zusätzliche Felder tragen den Namen ihres Systems voran, zum Beispiel treedoc_position.",
     "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs oder IDs stehen durch Leerzeichen getrennt in einer Zelle.",
     "Abgleich: Ist geaendert in der Datei später als im eigenen Bestand, wird der Baum oder das Foto übernommen, sonst nicht. Verglichen werden Zeitpunkte, nicht Texte.",
-    "Beobachtungen werden nur ergänzt. Ist die uri schon bekannt, ändert sich nichts. Berichtigt wird mit einer neuen Beobachtung, die in ersetzt auf die alte verweist.",
+    "Abgleich bei Beobachtungen: Eine neue uri wird ergänzt. Ist die uri schon bekannt, gilt der Eintrag aus der zuletzt gelesenen Datei. Wer etwas berichtigt, ändert also den Eintrag und behält die uri.",
     "Was in einer Datei fehlt, wird nicht gelöscht. Ein gefällter Baum bekommt den status gerodet."
   ],
   "x-verzeichnisse": {

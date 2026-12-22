@@ -132,13 +132,13 @@
         "merkmal": {
           "type": "string",
           "pattern": "^[a-z][a-z0-9_]*$",
-          "description": "Was beobachtet wurde. Vereinbart sind jahresphase, fruchtbehang, stammumfang und hoehe. Weitere Merkmale sind erlaubt. Ungeklärt ist die Vitalität: Die Programme bewerten sie nach verschiedenen Skalen, deshalb legt dieser Entwurf dafür noch nichts fest.",
+          "description": "Was beobachtet wurde. Vereinbart sind jahresphase, stammumfang und hoehe. Weitere Merkmale sind erlaubt. Ungeklärt sind Vitalität und Fruchtbehang: Die Programme bewerten sie nach verschiedenen Skalen, deshalb legt dieser Entwurf dafür noch nichts fest. Stammumfang und Brusthöhendurchmesser werden in 1,3 m Höhe gemessen.",
           "examples": [
             "jahresphase",
             "stammumfang"
           ],
           "x-entsprechung": {
-            "Baumbuch": "Feldname, etwa fruchtbehang",
+            "Baumbuch": "Feldname, etwa Stammumfang",
             "SEPP": "Beschriftung des Feldes",
             "treedoc": "quantity; beim Foto state für jahresphase",
             "Mundraub": "–"
@@ -147,10 +147,10 @@
         },
         "wert": {
           "type": "number",
-          "description": "Die Zahl der Beobachtung, bei Messungen in der angegebenen Einheit, bei Beurteilungen nach der Skala.",
+          "description": "Die Zahl der Beobachtung in der angegebenen Einheit.",
           "examples": [
             94,
-            3
+            6.5
           ],
           "x-entsprechung": {
             "Baumbuch": "Zahl",
@@ -162,10 +162,9 @@
         "stufe": {
           "type": "string",
           "minLength": 1,
-          "description": "Die Beurteilung in Worten. Nötig, wo es keine Zahl gibt.",
+          "description": "Die Beobachtung in Worten, wo es keine Zahl gibt.",
           "examples": [
-            "Vollblüte",
-            "viele"
+            "Vollblüte"
           ],
           "x-entsprechung": {
             "Baumbuch": "Text der Auswahl",
@@ -191,27 +190,6 @@
           },
           "maxLength": 200
         },
-        "skala": {
-          "type": "string",
-          "enum": [
-            "Behang Baumbuch",
-            "Behang TreePhoto"
-          ],
-          "description": "Nach welcher Skala beurteilt wurde. Pflicht bei fruchtbehang, denn dieselbe Angabe bedeutet je nach Skala Verschiedenes. Werte werden nicht zwischen Skalen umgerechnet.",
-          "examples": [
-            "Behang TreePhoto"
-          ],
-          "x-werte": {
-            "Behang Baumbuch": "Nur stufe: keine, Früchte vorhanden, wenig, mäßig, viele, sehr viele",
-            "Behang TreePhoto": "0 kein Behang, 1 schwach, 2 mittel, 3 stark, 4 Vollbehang"
-          },
-          "x-entsprechung": {
-            "Baumbuch": "immer Behang Baumbuch",
-            "SEPP": "nicht bekannt",
-            "treedoc": "immer Behang TreePhoto",
-            "Mundraub": "–"
-          }
-        },
         "methode": {
           "type": "string",
           "minLength": 1,
@@ -227,20 +205,6 @@
             "Mundraub": "–"
           },
           "maxLength": 200
-        },
-        "messhoehe_m": {
-          "type": "number",
-          "minimum": 0,
-          "description": "Höhe über dem Boden, in der gemessen wurde, in Metern.",
-          "examples": [
-            1.3
-          ],
-          "x-entsprechung": {
-            "Baumbuch": "Stammumfang immer 1,3",
-            "SEPP": "nicht bekannt",
-            "treedoc": "reference_height_m",
-            "Mundraub": "–"
-          }
         },
         "beobachter": {
           "type": "string",
@@ -280,21 +244,6 @@
           },
           "maxItems": 100
         },
-        "ersetzt": {
-          "type": "string",
-          "pattern": "^(https?://|urn:)[^\\s]+$",
-          "description": "URI der Beobachtung, die durch diese berichtigt wird. Die alte bleibt erhalten, gilt aber nicht mehr.",
-          "examples": [
-            "urn:uuid:c3a9e2b4-1f77-4e0c-b1de-90a7d2f35c21"
-          ],
-          "x-entsprechung": {
-            "Baumbuch": "–",
-            "SEPP": "–",
-            "treedoc": "–",
-            "Mundraub": "–"
-          },
-          "maxLength": 2000
-        },
         "bemerkung": {
           "type": "string",
           "minLength": 1,
@@ -312,31 +261,6 @@
         }
       },
       "allOf": [
-        {
-          "if": {
-            "required": [
-              "merkmal"
-            ],
-            "properties": {
-              "merkmal": {
-                "const": "fruchtbehang"
-              }
-            }
-          },
-          "then": {
-            "required": [
-              "skala"
-            ],
-            "properties": {
-              "skala": {
-                "enum": [
-                  "Behang Baumbuch",
-                  "Behang TreePhoto"
-                ]
-              }
-            }
-          }
-        },
         {
           "if": {
             "required": [
