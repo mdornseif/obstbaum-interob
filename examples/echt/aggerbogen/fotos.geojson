@@ -1,0 +1,755 @@
+{
+  "type": "FeatureCollection",
+  "format_version": "0.2",
+  "inhalt": "fotos",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "urn:uuid:7b5c5de4-9120-5db3-8cc9-4580c9cfddd5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2485252,
+          50.8891638
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:7b5c5de4-9120-5db3-8cc9-4580c9cfddd5",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "datei": "fotos/Sf8Vl27Ejmch.jpg",
+        "geaendert": "2026-07-13T06:48:11Z",
+        "aufgenommen": "2026-06-20T16:35:32Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 4.6,
+        "richtung_grad": 335.7,
+        "sha1": "cc05b7d2ca2a2e405febc4720a0a087fca5a0888"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:a1931c2f-ab83-5bc0-a2ed-01a9cab13000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2484326,
+          50.8892811
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:a1931c2f-ab83-5bc0-a2ed-01a9cab13000",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "datei": "fotos/cwSJmRPesPze.jpg",
+        "geaendert": "2026-07-13T06:55:48Z",
+        "aufgenommen": "2026-07-06T18:07:07Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 5.6,
+        "richtung_grad": 152.5,
+        "sha1": "bf6f995f2296762edc83a9618eafb59dc94871f2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9791b86e-a09a-5c82-bb6c-bf991b035a93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2485981,
+          50.8892918
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:9791b86e-a09a-5c82-bb6c-bf991b035a93",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "datei": "fotos/hQgdCy4hLmQO.jpg",
+        "geaendert": "2026-07-13T06:57:25Z",
+        "aufgenommen": "2026-06-20T16:34:04Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 4.6,
+        "richtung_grad": 341.2,
+        "sha1": "a9c162c74773cb8f1653ab9088aaf1d82b17412e"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9f03d7b2-f149-59fe-bce5-694616ea864a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2485087,
+          50.8893961
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:9f03d7b2-f149-59fe-bce5-694616ea864a",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "datei": "fotos/JIXrVxvu9jZp.jpg",
+        "geaendert": "2026-07-13T06:37:12Z",
+        "aufgenommen": "2026-07-06T17:55:16Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.9,
+        "richtung_grad": 160.5,
+        "sha1": "2917501d1bc60a2c0c0050094609a77eeb50c68e"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:fba46ed5-1f17-5b41-be4f-a11e79a33828",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483759,
+          50.8893957
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:fba46ed5-1f17-5b41-be4f-a11e79a33828",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "datei": "fotos/Q3B0i2xPcnto.jpg",
+        "geaendert": "2026-07-13T06:45:23Z",
+        "aufgenommen": "2026-05-25T13:49:15Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 2.5,
+        "richtung_grad": 143.6,
+        "sha1": "a12d66f9e7fac2f716d151d4c802ceba83fab354"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:0ef7c3de-186a-5b36-8623-17c107224e24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2484293,
+          50.8893161
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:0ef7c3de-186a-5b36-8623-17c107224e24",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "datei": "fotos/e7WixOA2JI5A.jpg",
+        "geaendert": "2026-07-13T06:55:45Z",
+        "aufgenommen": "2026-07-06T18:05:50Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 2.9,
+        "richtung_grad": 22.9,
+        "sha1": "6c5666197cfd1ede5f12c08d1adde9e04dbf86dc"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:71e9c68d-8112-5544-9b15-a1e9083eeb33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483962,
+          50.8894435
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:71e9c68d-8112-5544-9b15-a1e9083eeb33",
+        "baum": "https://treedoc.foxel.org/store/XtREhYw/",
+        "datei": "fotos/CBt7yrJAcCyZ.jpg",
+        "geaendert": "2026-07-13T06:31:14Z",
+        "aufgenommen": "2026-07-06T17:53:38Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.7,
+        "richtung_grad": 106.8,
+        "sha1": "f27cb5ed1e4c196de23d83d2256e6ff920840452"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:fc86da97-3b46-5265-83ca-d4ad4a1613f0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483882,
+          50.889345
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:fc86da97-3b46-5265-83ca-d4ad4a1613f0",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "datei": "fotos/YsYi6Infspx9.jpg",
+        "geaendert": "2026-07-13T06:52:12Z",
+        "aufgenommen": "2026-07-06T18:07:44Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 4.2,
+        "richtung_grad": 217.6,
+        "sha1": "27c9f386043dc2e6221647a758f8f026c329109f"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:17740924-7e59-5d02-96bb-09ddc5816ebc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2482681,
+          50.8892804
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:17740924-7e59-5d02-96bb-09ddc5816ebc",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "datei": "fotos/pqcWxeM2MvUZ.jpg",
+        "geaendert": "2026-07-13T07:04:35Z",
+        "aufgenommen": "2026-07-06T18:08:26Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.9,
+        "richtung_grad": 187.6,
+        "sha1": "c7e53aad24c372158d5f9d447df5cc27ce0cd839"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9baf2b3f-666a-500b-b474-90dfb542d110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483885,
+          50.8893722
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:9baf2b3f-666a-500b-b474-90dfb542d110",
+        "baum": "https://treedoc.foxel.org/store/JzTQA5A/",
+        "datei": "fotos/i0SYmrGgY1H.jpg",
+        "geaendert": "2026-10-04T19:37:50Z",
+        "aufgenommen": "2026-10-04T11:09:56Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 2.9,
+        "richtung_grad": 301.5,
+        "sha1": "7601a78c4d57621a9f44091a0c29efa653e64211"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:e84c8077-7df5-51b1-b9ae-3f4a40f669b8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483117,
+          50.8894141
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:e84c8077-7df5-51b1-b9ae-3f4a40f669b8",
+        "baum": "https://treedoc.foxel.org/store/kn9mxvD/",
+        "datei": "fotos/RWwCPp0gpNwt.jpg",
+        "geaendert": "2026-07-13T06:47:02Z",
+        "aufgenommen": "2026-05-25T13:50:45Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 4.7,
+        "richtung_grad": 39.0,
+        "sha1": "53a94f70bff62f6276f9ca2d8599b8ac1c82d3bf"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:05c9784d-c735-509a-b252-39abad6c2457",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481986,
+          50.8892338
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:05c9784d-c735-509a-b252-39abad6c2457",
+        "baum": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/",
+        "datei": "fotos/IFt7OGwtAUxb.jpg",
+        "geaendert": "2026-09-19T21:14:46Z",
+        "aufgenommen": "2026-09-19T09:05:45Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 4.8,
+        "richtung_grad": 234.6,
+        "sha1": "14bd3d4928810e8267eff4b338ab9f5dc3b4bc59"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:2fb355e4-e87b-5e8a-8f7d-40d496d04305",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481273,
+          50.8893733
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:2fb355e4-e87b-5e8a-8f7d-40d496d04305",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "datei": "fotos/3v9685sBrDtI.jpg",
+        "geaendert": "2026-07-13T06:22:48Z",
+        "aufgenommen": "2026-07-06T18:09:15Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 3.9,
+        "richtung_grad": 167.7,
+        "sha1": "4c72c4511c993757e18e1e8eeda8ecc457ff02f6"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:869ce228-9b03-5741-bca6-f2bd1a13db62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2482099,
+          50.8893
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:869ce228-9b03-5741-bca6-f2bd1a13db62",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "datei": "fotos/UKE2zQR44re7.jpg",
+        "geaendert": "2026-07-13T06:49:07Z",
+        "aufgenommen": "2026-07-06T18:08:53Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.6,
+        "richtung_grad": 294.3,
+        "sha1": "6efaa71cac0cdd6aa45279e58ad1bc674b9a7812"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:da6397ab-0c8a-5cff-8557-453b55ba244d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481569,
+          50.8894774
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:da6397ab-0c8a-5cff-8557-453b55ba244d",
+        "baum": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "datei": "fotos/ZrPKXtWYzaUi.jpg",
+        "geaendert": "2026-07-13T06:52:47Z",
+        "aufgenommen": "2026-07-06T17:58:08Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 5.2,
+        "richtung_grad": 209.7,
+        "sha1": "2c8e80f7ad65f711faa37ecb8c3438d9952ea047"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:ab544801-ed79-5d70-8431-19325cd307df",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481677,
+          50.8894124
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:ab544801-ed79-5d70-8431-19325cd307df",
+        "baum": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "datei": "fotos/ILmgIuD3El67.jpg",
+        "geaendert": "2026-07-13T06:36:01Z",
+        "aufgenommen": "2026-07-06T17:57:53Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 4.5,
+        "richtung_grad": 313.0,
+        "sha1": "62851b778da47e43c9c665c9a1d061378f824ed8"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:0b1c18f5-e03c-5332-942d-b4cc615768fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2482032,
+          50.8894325
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:0b1c18f5-e03c-5332-942d-b4cc615768fb",
+        "baum": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/",
+        "datei": "fotos/qP5CKVGyoFBm.jpg",
+        "geaendert": "2026-07-13T07:05:06Z",
+        "aufgenommen": "2026-07-06T17:50:29Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 4.0,
+        "richtung_grad": 302.0,
+        "sha1": "22137fb87ef683187f54ba98e6b30536a12d559e"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:2e4e9f3a-1f2b-501a-9b4f-f6fa56345c3e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479981,
+          50.8894896
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:2e4e9f3a-1f2b-501a-9b4f-f6fa56345c3e",
+        "baum": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/",
+        "datei": "fotos/AtnHANZLzKih.jpg",
+        "geaendert": "2026-07-13T06:30:43Z",
+        "aufgenommen": "2026-07-06T17:50:00Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 4.5,
+        "richtung_grad": 79.4,
+        "sha1": "e9c7f16f889ba225e6732d60973dec9ac144021e"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:1dd2d584-5822-5293-b288-9f77898a9e73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479393,
+          50.8892834
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:1dd2d584-5822-5293-b288-9f77898a9e73",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "datei": "fotos/56xGeJy2qTlU.jpg",
+        "geaendert": "2026-07-13T06:23:49Z",
+        "aufgenommen": "2026-07-06T18:11:39Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 2.9,
+        "richtung_grad": 78.2,
+        "sha1": "37bb626c557057a95885f93ef3106d839bf69c00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:cdbe7770-f869-5311-b5ba-3b43efd5acce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2480267,
+          50.8892837
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:cdbe7770-f869-5311-b5ba-3b43efd5acce",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "datei": "fotos/v2oSaHikfFfF.jpg",
+        "geaendert": "2026-07-13T07:09:55Z",
+        "aufgenommen": "2026-07-06T18:11:50Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.0,
+        "richtung_grad": 38.3,
+        "sha1": "f7d461da60f9655669f0dbae6dfa02839c110662"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:964aff05-ae2a-5f19-a85d-852ceec41c8f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481927,
+          50.8893288
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:964aff05-ae2a-5f19-a85d-852ceec41c8f",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "datei": "fotos/xuOeueMwx80Z.jpg",
+        "geaendert": "2026-07-13T07:11:11Z",
+        "aufgenommen": "2026-07-06T18:03:31Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 3.0,
+        "richtung_grad": 301.7,
+        "sha1": "cb7e7e7262d5df4690f88d189ae974eeb004fb20"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:628f2ebf-04a8-5efa-aeb2-f6022d61eaef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2480338,
+          50.8893363
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:628f2ebf-04a8-5efa-aeb2-f6022d61eaef",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "datei": "fotos/mlwBKF6fK0NX.jpg",
+        "geaendert": "2026-07-13T07:01:28Z",
+        "aufgenommen": "2026-07-06T18:03:13Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.1,
+        "richtung_grad": 54.7,
+        "sha1": "4b9cc1c4a5e3d402cb800d97b24b0d7ef5811d7f"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:311c5699-80bf-5e9a-a604-c09847cc10f1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479472,
+          50.8893729
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:311c5699-80bf-5e9a-a604-c09847cc10f1",
+        "baum": "https://treedoc.foxel.org/store/LZwIvSP/",
+        "datei": "fotos/sVpmP93f4KYL.jpg",
+        "geaendert": "2026-07-13T07:07:18Z",
+        "aufgenommen": "2026-07-06T17:58:57Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 3.0,
+        "richtung_grad": 23.6,
+        "sha1": "d3a1f9724a97a54b2676431c4b5e050dc7dce4f6"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:6a2822f7-8b94-5adb-ae69-c4071d945fba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479997,
+          50.8894231
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:6a2822f7-8b94-5adb-ae69-c4071d945fba",
+        "baum": "https://treedoc.foxel.org/store/LZwIvSP/",
+        "datei": "fotos/l9hocPIq1HjM.jpg",
+        "geaendert": "2026-07-13T07:00:28Z",
+        "aufgenommen": "2026-07-06T17:58:47Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.4,
+        "richtung_grad": 69.3,
+        "sha1": "452b0f2683dacc5e8f4ffd696068e9d9d3d82a0d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:d57319c7-105c-5253-bb8a-429e5177e7b6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478467,
+          50.8893075
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:d57319c7-105c-5253-bb8a-429e5177e7b6",
+        "baum": "https://treedoc.foxel.org/store/KqFxomE/",
+        "datei": "fotos/rwOU8HLmSMUb.jpg",
+        "geaendert": "2026-09-19T21:16:04Z",
+        "aufgenommen": "2026-09-19T09:24:50Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 2.7,
+        "richtung_grad": 70.7,
+        "sha1": "e1fba826af96772478840fbb51c49658d03439e1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:8b9f3817-9a57-57cb-8ea9-2055be5a17a5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478836,
+          50.8894432
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:8b9f3817-9a57-57cb-8ea9-2055be5a17a5",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "datei": "fotos/UHov9OYbf3i6.jpg",
+        "geaendert": "2026-07-13T06:48:58Z",
+        "aufgenommen": "2026-05-25T13:45:15Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 5.2,
+        "richtung_grad": 268.4,
+        "sha1": "c300552c9125d8c01000017e3061cdb6473ada4c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:970cc968-c5ef-5841-bc4c-74ad8e3e9963",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479555,
+          50.8894106
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:970cc968-c5ef-5841-bc4c-74ad8e3e9963",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "datei": "fotos/CDVZOt8sRkJN.jpg",
+        "geaendert": "2026-10-04T19:22:12Z",
+        "aufgenommen": "2026-10-04T12:11:31Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 10.4,
+        "richtung_grad": 300.6,
+        "sha1": "c28c27658e2571c9b16abe78e09e734ae0c4a67b"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:b7942734-9270-544a-8ace-7ed52f0c3d8a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478122,
+          50.8894802
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:b7942734-9270-544a-8ace-7ed52f0c3d8a",
+        "baum": "https://treedoc.foxel.org/store/bSdnh1oInRKC/",
+        "datei": "fotos/ZvZoXdqItoAr.jpg",
+        "geaendert": "2026-07-13T06:53:09Z",
+        "aufgenommen": "2026-07-06T17:49:21Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 5.3,
+        "richtung_grad": 345.9,
+        "sha1": "0f38ce8f92a0f928b5c8f53d8cd534297e6e924d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:92cbbad6-bc19-587d-bfeb-8f89c2421403",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478158,
+          50.8894679
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:92cbbad6-bc19-587d-bfeb-8f89c2421403",
+        "baum": "https://treedoc.foxel.org/store/bSdnh1oInRKC/",
+        "datei": "fotos/iGy3AUlg9vPO.jpg",
+        "geaendert": "2026-07-13T06:57:56Z",
+        "aufgenommen": "2026-07-06T17:49:12Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 4.6,
+        "richtung_grad": 357.7,
+        "sha1": "b4f29e78878c904f19fed4607f1a29506228efa1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:fe01b636-2d78-5b6c-af41-6585b6a07bbc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478837,
+          50.8894178
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:fe01b636-2d78-5b6c-af41-6585b6a07bbc",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "datei": "fotos/iYjBtsSEw95G.jpg",
+        "geaendert": "2026-07-13T06:58:14Z",
+        "aufgenommen": "2026-05-25T13:42:12Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 5.0,
+        "richtung_grad": 218.9,
+        "sha1": "1bbde6fec5ad8bc4adbd0bc109092c4013c23cb9"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:85297e06-ad94-5f7d-87a8-d1e1d73759c5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478573,
+          50.8894641
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:85297e06-ad94-5f7d-87a8-d1e1d73759c5",
+        "baum": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+        "datei": "fotos/HTSgXXPC5nk7.jpg",
+        "geaendert": "2026-07-13T06:35:31Z",
+        "aufgenommen": "2026-05-25T13:38:39Z",
+        "motiv": "Gesamtbaum",
+        "lage_genauigkeit_m": 5.1,
+        "richtung_grad": 267.6,
+        "sha1": "0f9b3bae6f3c1e97226e94483e87d3d34d61d398"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:bdf5c850-5897-516b-bce8-b6a14414de9c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2477553,
+          50.8895163
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:bdf5c850-5897-516b-bce8-b6a14414de9c",
+        "baum": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+        "datei": "fotos/qzi7cbPhv7kR.jpg",
+        "geaendert": "2026-07-13T07:05:33Z",
+        "aufgenommen": "2026-07-06T18:01:37Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 6.2,
+        "richtung_grad": 193.4,
+        "sha1": "664b0e838e075a14851e255b3cb80decc5500954"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:2395e5c3-27bb-5342-a0a0-9f91eabcb1eb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2484883,
+          50.8896728
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:2395e5c3-27bb-5342-a0a0-9f91eabcb1eb",
+        "baum": "https://treedoc.foxel.org/store/VtKeoSv/",
+        "datei": "fotos/5bAdflhnEoy0.jpg",
+        "geaendert": "2026-10-09T09:36:52Z",
+        "aufgenommen": "2026-10-07T12:13:38Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 3.6,
+        "richtung_grad": 46.6,
+        "sha1": "f97098072ef5e6a6e93f412e9301481541158958"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:96d97bd3-aaab-5590-bc45-6462d42dbe14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483607,
+          50.8896387
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:96d97bd3-aaab-5590-bc45-6462d42dbe14",
+        "baum": "https://treedoc.foxel.org/store/E8ocZgH/",
+        "datei": "fotos/alzcoYB2MXjX.jpg",
+        "geaendert": "2026-10-09T09:11:24Z",
+        "aufgenommen": "2026-10-07T12:15:15Z",
+        "motiv": "Frucht",
+        "lage_genauigkeit_m": 9.2,
+        "richtung_grad": 193.3,
+        "sha1": "822e401450e4d77bb4f136463affcd427d31aa1b"
+      }
+    }
+  ]
+}

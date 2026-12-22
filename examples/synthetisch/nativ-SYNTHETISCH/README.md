@@ -1,16 +1,16 @@
-# Beispiele in den eigenen Formaten der Programme
+# SYNTHETISCH: Beispiele in den eigenen Formaten der Programme
 
-Alle Bäume, Personen und Messwerte sind erfunden. Wo möglich, ist es dieselbe Wiese wie in `../verlauf/`.
+Alle Bäume, Personen und Messwerte sind erfunden. Wo möglich, ist es dieselbe Wiese wie in `../verlauf-SYNTHETISCH/`.
 
 | Datei | So entstanden | Verlässlichkeit |
 |---|---|---|
 | `baumbuch/*.csv`, `*.geojson` | Von der Exportfunktion der Web-App (Stand 22.12.2026) mit erfundenen Bäumen erzeugt | **echte Ausgabe** |
 | `treedoc/bongert-*.csv` | Von der CSV-Funktion der Oberfläche mit erfundenen Bäumen erzeugt | **echte Ausgabe** |
-| `treedoc/tree.json` | Von Hand geschrieben, gegen `tree.schema.json` und `photo.schema.json` geprüft | formatgerecht |
-| `treedoc/measurements.json`, `notes.json` | Von Hand geschrieben, gegen die OpenAPI-Beschreibung geprüft (Antworten für einen Bongert) | formatgerecht |
+| `treedoc/tree-SYNTHETISCH.json` | Von Hand geschrieben, gegen `tree.schema.json` und `photo.schema.json` geprüft | formatgerecht |
+| `treedoc/measurements-SYNTHETISCH.json`, `notes-SYNTHETISCH.json` | Von Hand geschrieben, gegen die OpenAPI-Beschreibung geprüft (Antworten für einen Bongert) | formatgerecht |
 | `treephoto/measurement-*.md` | Von Hand geschrieben, gegen `submission.schema.json` geprüft | formatgerecht |
-| `mundraub/cluster.json`, `teaser.json` | Einer echten Antwort der Karte nachgebildet. Mundraub hat keinen offiziellen Export | formatgerecht, undokumentiert |
-| `sepp/NACHGEBAUT-baeume.csv` | Aus Bildschirmfotos (Beschriftungen) und dem CSV-Export von kvwmap abgeleitet | **nur nachgebaut**, echte Datei fehlt |
+| `mundraub/cluster-SYNTHETISCH.json`, `teaser-SYNTHETISCH.json` | Einer echten Antwort der Karte nachgebildet. Mundraub hat keinen offiziellen Export | formatgerecht, undokumentiert |
+| `sepp/baeume-NACHGEBAUT-SYNTHETISCH.csv` | Aus Bildschirmfotos (Beschriftungen) und dem CSV-Export von kvwmap abgeleitet | **nur nachgebaut**, echte Datei fehlt |
 
 ## Was auffällt
 

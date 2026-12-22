@@ -105,8 +105,8 @@ DATEIEN = {"schema/obstbaum-kern.schema.json": "JSON-Schema",
            "schema/obstbaum-beobachtungen.schema.json": "Schema Beobachtungen",
            "schema/obstbaum-fotos.schema.json": "Schema Fotos",
            "data/obstarten.json": "Liste der Obstarten",
-           "examples/einfach.geojson": "einfaches Beispiel",
-           "examples/beispiel.geojson": "komplexes Beispiel"}
+           "examples/synthetisch/einfach-SYNTHETISCH.geojson": "einfaches Beispiel (synthetisch)",
+           "examples/synthetisch/komplex-SYNTHETISCH.geojson": "komplexes Beispiel (synthetisch)"}
 REPO = "https://github.com/mdornseif/obstbaum-interob"
 
 
@@ -123,15 +123,17 @@ def merkmale(regeln):
 
 
 def verlauf():
-    t = """<section class="soft" id="verlauf"><h2>Verlauf</h2><p>Der Kern sagt, was ein Baum ist. Der Verlauf sagt, was an ihm wann beobachtet wurde.
+    t = f"""<section class="soft" id="verlauf"><h2>Verlauf</h2><p>Der Kern sagt, was ein Baum ist. Der Verlauf sagt, was an ihm wann beobachtet wurde.
 Er steht in eigenen Dateien neben den Bäumen: <code>baeume.geojson</code>, <code>beobachtungen.geojson</code>, <code>fotos.geojson</code> und der Ordner <code>fotos/</code>, zusammen als ZIP.
-Alle Dateien sind flache Tabellen und über URIs verbunden. Wer nur Bäume braucht, liest nur die erste.</p></section>"""
+Alle Dateien sind flache Tabellen und über URIs verbunden. Wer nur Bäume braucht, liest nur die erste.</p>
+<p>Ein Beispiel mit echten Daten ist die <a href="{REPO}/tree/detailfelder/examples/echt/aggerbogen">Streuobstwiese der Naturschule Aggerbogen</a>, auch als fertiges Projekt für QGIS und QField.</p></section>"""
     for n in ("beobachtungen", "fotos"):
         s = load(f"schema/obstbaum-{n}.schema.json")
-        a, bsp = s["$defs"]["angaben"], load(f"examples/verlauf/{n}.geojson")["features"][0]
+        a, bsp = s["$defs"]["angaben"], load(f"examples/synthetisch/verlauf-SYNTHETISCH/{n}.geojson")["features"][0]
+        bsp["properties"].pop("synthetisch")
         pf = set(a["required"])
         t += f"<section id='{n}'><h2>{n.capitalize()}</h2><p>{h(s['description'])}</p><p>{h(a['description'])}</p>"
-        t += f"<p>Beispiel für einen Eintrag:</p><pre>{h(json.dumps(bsp, ensure_ascii=False, indent=2))}</pre>"
+        t += f"<p>Beispiel für einen Eintrag (synthetisch):</p><pre>{h(json.dumps(bsp, ensure_ascii=False, indent=2))}</pre>"
         if "allOf" in a:
             t += "<h3>Vereinbarte Merkmale</h3>" + merkmale(a["allOf"]) + "<p>Jede Beobachtung hat <code>wert</code> oder <code>stufe</code> oder beides.</p>"
         t += "".join(feld(k, f, k in pf, n + "-") for k, f in sorted(a["properties"].items(), key=lambda x: x[0] not in pf)) + "</section>"
@@ -141,8 +143,8 @@ Alle Dateien sind flache Tabellen und über URIs verbunden. Wer nur Bäume brauc
 def build(schlicht=False):
     s = load("schema/obstbaum-kern.schema.json")
     arten = load("data/obstarten.json")["obstarten"]
-    einfach = (ROOT / "examples/einfach.geojson").read_text("utf-8")
-    komplex = (ROOT / "examples/beispiel.geojson").read_text("utf-8")
+    einfach = (ROOT / "examples/synthetisch/einfach-SYNTHETISCH.geojson").read_text("utf-8")
+    komplex = (ROOT / "examples/synthetisch/komplex-SYNTHETISCH.geojson").read_text("utf-8")
     baum, ang = s["$defs"]["baum"], s["$defs"]["angaben"]
     pf = set(ang["required"])
     keys = sorted(ang["properties"], key=lambda k: k not in pf)
@@ -172,8 +174,8 @@ def build(schlicht=False):
 {kopf}</head><body>
 <div class="entwurf" role="note"><strong>ENTWURF</strong> {h(s['x-stand'])}</div>
 <header><h1>{h(s['title'])}</h1><p>{h(s['description'])}</p>{dateien}</header>
-<section><h2>Einfaches Beispiel</h2><p>Ein Baum, nur mit den Pflichtangaben. Die Bäume in beiden Beispielen sind erfunden.</p><pre>{h(einfach)}</pre></section>
-<section><h2>Komplexes Beispiel</h2><p>Drei Bäume: ein Apfelbaum mit allen Feldern, sein gerodeter Vorgänger und eine Zwetschge mit unbestimmter Sorte aus einer anderen App.</p><pre>{h(komplex)}</pre></section>
+<section><h2>Einfaches Beispiel (synthetisch)</h2><p>Ein Baum, nur mit den Pflichtangaben. Die Bäume in beiden Beispielen sind erfunden.</p><pre>{h(einfach)}</pre></section>
+<section><h2>Komplexes Beispiel (synthetisch)</h2><p>Drei Bäume: ein Apfelbaum mit allen Feldern, sein gerodeter Vorgänger und eine Zwetschge mit unbestimmter Sorte aus einer anderen App.</p><pre>{h(komplex)}</pre></section>
 <section class="soft"><h2>Felder im Überblick</h2><p><b>Pflicht:</b> {', '.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k in pf)}, dazu der Standort.</p>
 <p><b>Optional:</b></p><div class="liste">{'<br>'.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k not in pf)}</div></section>
 <section><h2>Regeln</h2><ul>{''.join(f'<li>{h(r)}</li>' for r in s['x-regeln'])}</ul></section>

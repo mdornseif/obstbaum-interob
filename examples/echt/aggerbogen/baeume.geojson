@@ -1,0 +1,958 @@
+{
+  "type": "FeatureCollection",
+  "format_version": "0.1",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/e99yd/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478596759283445,
+          50.88925110838087
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/e99yd/",
+        "baumnummer": "420",
+        "status": "stehend",
+        "geaendert": "2026-12-19T08:33:10.395058Z",
+        "lage_genauigkeit_m": 14.0,
+        "obstart": "unbekannt",
+        "sorte": "Keulemann",
+        "pflanzjahr": 2026
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/byAofz9/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2484753,
+          50.889237
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/byAofz9/",
+        "baumnummer": "618",
+        "status": "stehend",
+        "geaendert": "2026-05-25T17:37:46.836916Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Laxton Superb",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G08",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/Npx3WqT/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2485243,
+          50.889364
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "baumnummer": "619",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:51:18.785302Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Kardinal Bea",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/bb51trsgzm/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "E08",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/5Wockju/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2484233,
+          50.8893412
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/5Wockju/",
+        "baumnummer": "620",
+        "status": "stehend",
+        "geaendert": "2026-07-13T06:50:56.243013Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Cox Orange",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/q68t5d9dmm/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "F07",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/XtREhYw/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2484479,
+          50.8894393
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/XtREhYw/",
+        "baumnummer": "621",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:52:36.942411Z",
+        "obstart": "Mispel",
+        "obstart_lat": "Mespilus germanica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q146186",
+          "https://www.gbif.org/species/3031774",
+          "https://gd.eppo.int/taxon/MSPGE"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Busch",
+        "treedoc_position": "D07",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/UbYTxJl/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2482717,
+          50.8892596
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "baumnummer": "622",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:44:26.621712Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Laxton Superb",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G07",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/JzTQA5A/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483111,
+          50.8893505
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/JzTQA5A/",
+        "baumnummer": "623",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:53:56.957213Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Peter Broich (Kaiser Willhelm)",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/gy06fssrcm/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "F06",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/kn9mxvD/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2483741,
+          50.8894698
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/kn9mxvD/",
+        "baumnummer": "624",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:55:35.51923Z",
+        "obstart": "Süßkirsche",
+        "obstart_lat": "Prunus avium",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q165137",
+          "https://www.gbif.org/species/3020791",
+          "https://gd.eppo.int/taxon/PRNAV"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "D06",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248128,
+          50.8892098
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/",
+        "baumnummer": "625",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:06:45.388924Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Goldparmäne",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/h6xk2t3zy8/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "H06",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/gOkIhiw/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481739,
+          50.8892802
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "baumnummer": "626",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:40:20.670639Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Rheinischer Winterrambur",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/5tj8wy1270/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G06",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/qIVf9wf/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248185,
+          50.8893708
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "baumnummer": "627",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:41:02.646312Z",
+        "obstart": "Pflaume",
+        "obstart_lat": "Prunus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q44120",
+          "https://www.gbif.org/species/3021365",
+          "https://gd.eppo.int/taxon/PRNDO"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "F05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/ShJ6geM/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2481193,
+          50.8894156
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "baumnummer": "628",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:59:50.653304Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Roter Berlepsch",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/ab8d97sesr/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "E04",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/Zr6BjhG/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2482306,
+          50.8894503
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/Zr6BjhG/",
+        "baumnummer": "629",
+        "status": "stehend",
+        "geaendert": "2026-05-25T17:45:36.692841Z",
+        "obstart": "Pflaume",
+        "obstart_lat": "Prunus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q44120",
+          "https://www.gbif.org/species/3021365",
+          "https://gd.eppo.int/taxon/PRNDO"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "D05"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2480721,
+          50.8894794
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/",
+        "baumnummer": "630",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:45:52.27816Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Jakob Fischer",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/2g6j2e4b88/"
+        ],
+        "stammform": "Hochstamm",
+        "treedoc_position": "D03",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/iGIMnZa/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2480509,
+          50.889309
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "baumnummer": "631",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:42:28.128537Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Riesenboiken",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/dwcjfg99jr/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G04",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/EslXa3C/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2480556,
+          50.8893667
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/EslXa3C/",
+        "baumnummer": "632",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:00:08.55663Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Winterrambur",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/5tj8wy1270/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "F04",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/LZwIvSP/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479785,
+          50.8894317
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/LZwIvSP/",
+        "baumnummer": "633",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:46:33.740207Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Berlepsch",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/h5bfgvm9rm/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "E03",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/IBagH60/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479369,
+          50.8894909
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/IBagH60/",
+        "baumnummer": "634",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:47:42.430726Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Laxton Superb",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "D02",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/KqFxomE/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479114,
+          50.8893293
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/KqFxomE/",
+        "baumnummer": "635",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:48:51.470862Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Roter Boskoop",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/y3b3veqvt0/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G03",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/KqFxomu/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2479141,
+          50.8893936
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/KqFxomu/",
+        "baumnummer": "636",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:50:22.412778Z",
+        "obstart": "Birne",
+        "obstart_lat": "Pyrus communis",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q146281",
+          "https://www.gbif.org/species/5362573",
+          "https://gd.eppo.int/taxon/PYUCO"
+        ],
+        "sorte": "Köstliche von Charneux",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/wrcsy53j44/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "F03",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/h8z4Odv/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478672,
+          50.8894435
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "baumnummer": "637",
+        "status": "stehend",
+        "geaendert": "2026-05-25T17:52:23.947131Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Zuccalmaglios Renette",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/9h9jsean50/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Sonstige",
+        "treedoc_position": "E02",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/bSdnh1oInRKC/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2478356,
+          50.8895255
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/bSdnh1oInRKC/",
+        "baumnummer": "638",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:45:05.328877Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Laxton Superb",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "D01",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2477928,
+          50.8893182
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "baumnummer": "639",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:48:28.642082Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Klarapfel",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/b50pjgay9w/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G02",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/m4pdq/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2477535,
+          50.8894044
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/m4pdq/",
+        "baumnummer": "640",
+        "status": "stehend",
+        "geaendert": "2026-07-07T06:59:03.86283Z",
+        "obstart": "Birne",
+        "obstart_lat": "Pyrus communis",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q146281",
+          "https://www.gbif.org/species/5362573",
+          "https://gd.eppo.int/taxon/PYUCO"
+        ],
+        "sorte": "Köstliche von Charneux",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/wrcsy53j44/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "F01",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.247728,
+          50.8894606
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+        "baumnummer": "641",
+        "status": "stehend",
+        "geaendert": "2026-05-25T18:36:44.712397Z",
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Pome d'Or",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/w531ckxerw/"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Sonstige",
+        "treedoc_position": "E01",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/GRLzRDRH0K58/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2476427,
+          50.889343
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/GRLzRDRH0K58/",
+        "baumnummer": "642",
+        "status": "stehend",
+        "geaendert": "2026-05-25T17:51:57.162374Z",
+        "obstart": "Süßkirsche",
+        "obstart_lat": "Prunus avium",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q165137",
+          "https://www.gbif.org/species/3020791",
+          "https://gd.eppo.int/taxon/PRNAV"
+        ],
+        "pflanzjahr": 1992,
+        "stammform": "Hochstamm",
+        "treedoc_position": "G01",
+        "treedoc_unterlage": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/odzzry4qL8K/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248287444301986,
+          50.889413168284605
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/odzzry4qL8K/",
+        "baumnummer": "643",
+        "status": "gerodet",
+        "geaendert": "2026-05-25T17:38:57.648953Z",
+        "lage_genauigkeit_m": 0.7,
+        "obstart": "Pflaume",
+        "obstart_lat": "Prunus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q44120",
+          "https://www.gbif.org/species/3021365",
+          "https://gd.eppo.int/taxon/PRNDO"
+        ],
+        "pflanzjahr": 2023,
+        "stammform": "Heister",
+        "treedoc_position": "E06",
+        "treedoc_gerodet_am": "2026-08-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/9y4tg/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2482778,
+          50.8894119
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/9y4tg/",
+        "vorgaenger": "https://treedoc.foxel.org/store/odzzry4qL8K/",
+        "baumnummer": "664",
+        "status": "stehend",
+        "geaendert": "2026-08-03T06:08:33.814883Z",
+        "obstart": "Birne",
+        "obstart_lat": "Pyrus communis",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q146281",
+          "https://www.gbif.org/species/5362573",
+          "https://gd.eppo.int/taxon/PYUCO"
+        ],
+        "sorte": "Sämling Gellerts Butterbirne",
+        "pflanzjahr": 2026,
+        "treedoc_position": "E06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/VtKeoSv/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248480381042108,
+          50.88965964968497
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/VtKeoSv/",
+        "baumnummer": "695",
+        "status": "stehend",
+        "geaendert": "2026-10-05T06:43:47.941083Z",
+        "obstart": "unbekannt",
+        "sorte": "Sämling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/E8ocZgH/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248361031291065,
+          50.88961227422183
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/E8ocZgH/",
+        "baumnummer": "696",
+        "status": "stehend",
+        "geaendert": "2026-10-05T06:43:50.246757Z",
+        "obstart": "unbekannt",
+        "sorte": "Pomme d‘Or",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/w531ckxerw/"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/g2rg9/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248143237614491,
+          50.889133017943315
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/g2rg9/",
+        "baumnummer": "734",
+        "status": "stehend",
+        "geaendert": "2026-11-22T08:12:10.463886Z",
+        "obstart": "Birne",
+        "obstart_lat": "Pyrus communis",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q146281",
+          "https://www.gbif.org/species/5362573",
+          "https://gd.eppo.int/taxon/PYUCO"
+        ],
+        "sorte": "Herrenhäuser Christbirne",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/herrenhaeuser-christbirne/"
+        ],
+        "pflanzjahr": 2026,
+        "stammform": "Hochstamm"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/mf7ef/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.248034793841652,
+          50.889154709002135
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/mf7ef/",
+        "baumnummer": "751",
+        "status": "stehend",
+        "geaendert": "2026-12-20T11:26:42.184963Z",
+        "lage_genauigkeit_m": 1.2,
+        "obstart": "Birne",
+        "obstart_lat": "Pyrus communis",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q146281",
+          "https://www.gbif.org/species/5362573",
+          "https://gd.eppo.int/taxon/PYUCO"
+        ],
+        "sorte": "Nägelsche Birne"
+      }
+    }
+  ]
+}

@@ -55,15 +55,15 @@ INSERT INTO gpkg_extensions VALUES
 
 # Ein Baum oder Foto trägt den Zeitpunkt der letzten Änderung, eine Beobachtung ist unveränderlich.
 AUSLOESER = "".join(f"""
-CREATE TRIGGER {t}_neu AFTER INSERT ON {t} WHEN coalesce(NEW.uri,'')='' BEGIN
- UPDATE {t} SET uri={UUID}, geaendert={JETZT} WHERE fid=NEW.fid; END;
+CREATE TRIGGER {t}_neu AFTER INSERT ON {t} WHEN coalesce(NEW.uri,'')='' OR coalesce(NEW.geaendert,'')='' BEGIN
+ UPDATE {t} SET uri=coalesce(nullif(NEW.uri,''),{UUID}), geaendert={JETZT} WHERE fid=NEW.fid; END;
 CREATE TRIGGER {t}_geaendert AFTER UPDATE ON {t} WHEN NEW.geaendert IS OLD.geaendert BEGIN
  UPDATE {t} SET geaendert={JETZT} WHERE fid=NEW.fid; END;
 """ for t in ("baeume", "fotos")) + f"""
-CREATE TRIGGER beobachtungen_neu AFTER INSERT ON beobachtungen WHEN coalesce(NEW.uri,'')='' BEGIN
- UPDATE beobachtungen SET uri={UUID}, zeitpunkt=coalesce(nullif(NEW.zeitpunkt,''),{JETZT}),
+CREATE TRIGGER beobachtungen_neu AFTER INSERT ON beobachtungen WHEN NEW.zeit_utc IS NULL BEGIN
+ UPDATE beobachtungen SET uri=coalesce(nullif(NEW.uri,''),{UUID}), zeitpunkt=coalesce(nullif(NEW.zeitpunkt,''),{JETZT}),
   zeit_utc={utc(f"coalesce(nullif(NEW.zeitpunkt,''),{JETZT})")} WHERE fid=NEW.fid; END;
-CREATE TRIGGER beobachtungen_fest BEFORE UPDATE ON beobachtungen WHEN coalesce(OLD.uri,'')<>'' BEGIN
+CREATE TRIGGER beobachtungen_fest BEFORE UPDATE ON beobachtungen WHEN OLD.zeit_utc IS NOT NULL BEGIN
  SELECT RAISE(ABORT,'Beobachtungen werden nicht geändert. Neue Zeile anlegen und in ersetzt die uri der alten eintragen.'); END;
 CREATE VIEW verlauf_karte AS SELECT b.fid AS fid, t.geom AS geom, b.zeit_utc AS zeit_utc, b.zeitpunkt AS zeitpunkt, b.merkmal AS merkmal,
  b.wert AS wert, b.einheit AS einheit, b.stufe AS stufe, b.skala AS skala, t.obstart AS obstart, t.sorte AS sorte, b.baum AS baum, b.uri AS uri

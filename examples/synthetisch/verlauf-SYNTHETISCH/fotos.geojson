@@ -16,7 +16,7 @@
       "properties": {
         "uri": "urn:uuid:5b1f0c52-8a0e-4c39-9d5e-3f6f7a1c2b90",
         "baum": "https://treedoc.foxel.org/store/abc123/",
-        "datei": "fotos/5b1f0c52.jpg",
+        "datei": "fotos/5b1f0c52-SYNTHETISCH.jpg",
         "geaendert": "2026-04-24T16:00:00Z",
         "aufgenommen": "2026-04-24T15:20:00+02:00",
         "motiv": "Gesamtbaum",
@@ -24,7 +24,8 @@
         "richtung_grad": 313,
         "richtung_genauigkeit_grad": 10,
         "urheber": "M. Muster",
-        "sha1": "535d22ffe8f3296fc7c5fd51fd3eaf1e8900c9d3"
+        "sha1": "535d22ffe8f3296fc7c5fd51fd3eaf1e8900c9d3",
+        "synthetisch": true
       }
     },
     {
@@ -34,13 +35,14 @@
       "properties": {
         "uri": "urn:uuid:9a7e2d14-6b3f-4f58-8c21-d40b5e6f7a83",
         "baum": "https://treedoc.foxel.org/store/abc123/",
-        "datei": "fotos/9a7e2d14.jpg",
+        "datei": "fotos/9a7e2d14-SYNTHETISCH.jpg",
         "geaendert": "2026-04-24T16:00:00Z",
         "aufgenommen": "2026-04-24T15:22:00+02:00",
         "motiv": "Rinde",
         "urheber": "M. Muster",
         "sha1": "999719ab371f5a60216a7344485536bd5d71c8f8",
-        "bemerkung": "Alte Schnittwunde, überwallt"
+        "bemerkung": "Alte Schnittwunde, überwallt",
+        "synthetisch": true
       }
     }
   ]

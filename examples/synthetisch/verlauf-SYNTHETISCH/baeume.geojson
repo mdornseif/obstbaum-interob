@@ -32,7 +32,8 @@
         ],
         "pflanzjahr": 1998,
         "stammform": "Hochstamm",
-        "treedoc_position": "A02"
+        "treedoc_position": "A02",
+        "synthetisch": true
       }
     },
     {
@@ -49,7 +50,8 @@
         "uri": "https://treedoc.foxel.org/store/xyz789/",
         "status": "gerodet",
         "geaendert": "1998-03-01T00:00:00Z",
-        "obstart": "Apfel"
+        "obstart": "Apfel",
+        "synthetisch": true
       }
     },
     {
@@ -70,7 +72,8 @@
         "lage_genauigkeit_m": 4,
         "obstart": "Zwetschge",
         "sorte_bestimmung": "unbestimmt",
-        "stammform": "Halbstamm"
+        "stammform": "Halbstamm",
+        "synthetisch": true
       }
     },
     {
@@ -96,7 +99,8 @@
         "sorte": "Gute Graue",
         "sorte_bestimmung": "vermutet",
         "pflanzjahr": 2023,
-        "stammform": "Hochstamm"
+        "stammform": "Hochstamm",
+        "synthetisch": true
       }
     }
   ]

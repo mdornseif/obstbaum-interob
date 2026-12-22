@@ -1,0 +1,1483 @@
+{
+  "type": "FeatureCollection",
+  "format_version": "0.2",
+  "inhalt": "beobachtungen",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "urn:uuid:e449cf63-96c5-5a61-b631-767ce7d55445",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:e449cf63-96c5-5a61-b631-767ce7d55445",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "hoehe",
+        "wert": 7,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:443c9942-76a2-5101-b1b5-46fbfd03c9b6",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:443c9942-76a2-5101-b1b5-46fbfd03c9b6",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 8.33,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.0 m vom Stamm; an der Stammstelle selbst 7.7 m (92 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:5fc63ffe-1911-5a05-a7c8-42a9a90f165e",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:5fc63ffe-1911-5a05-a7c8-42a9a90f165e",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "kronendurchmesser",
+        "wert": 7,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:c826b4bf-c781-5a4f-918c-d899db0575e4",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:c826b4bf-c781-5a4f-918c-d899db0575e4",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 5.84,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 26.8 m² aus 107 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:55de1e82-631d-50a7-8956-55acb9452694",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:55de1e82-631d-50a7-8956-55acb9452694",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammlaenge",
+        "wert": 2,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:4d2eb6ac-9f84-5f36-af68-dc68639c73dd",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:4d2eb6ac-9f84-5f36-af68-dc68639c73dd",
+        "baum": "https://treedoc.foxel.org/store/byAofz9/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammumfang",
+        "wert": 72,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:496ab86b-a6d1-5854-85b3-c2ca736bfd45",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:496ab86b-a6d1-5854-85b3-c2ca736bfd45",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "hoehe",
+        "wert": 9,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9efd741d-8134-5c23-b2a0-c30947e4cf40",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:9efd741d-8134-5c23-b2a0-c30947e4cf40",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 8.17,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.5 m vom Stamm; an der Stammstelle selbst 8.0 m (98 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:fb5e6b52-ec09-5435-893f-c6770cea0f32",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:fb5e6b52-ec09-5435-893f-c6770cea0f32",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "kronendurchmesser",
+        "wert": 6,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:457b71c6-1d95-55ca-8410-c7e78431361c",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:457b71c6-1d95-55ca-8410-c7e78431361c",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 5.47,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 23.5 m² aus 94 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:be246154-94c3-5b44-9cab-0a003a30ecb2",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:be246154-94c3-5b44-9cab-0a003a30ecb2",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammlaenge",
+        "wert": 1.4,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:dc354d29-60b6-5459-a6e9-eb7cbd5fc1a5",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:dc354d29-60b6-5459-a6e9-eb7cbd5fc1a5",
+        "baum": "https://treedoc.foxel.org/store/Npx3WqT/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammumfang",
+        "wert": 110,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:cf8be9ba-313b-540b-a7a1-9b719d5dea8b",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:cf8be9ba-313b-540b-a7a1-9b719d5dea8b",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "zeitpunkt": "2026-10-07T13:16:05+02:00",
+        "merkmal": "ernte_liter",
+        "wert": 90,
+        "einheit": "L",
+        "methode": "gemessen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:f9ac8ec7-222f-5371-b268-a0821e8ec700",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:f9ac8ec7-222f-5371-b268-a0821e8ec700",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 5.74,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.4 m vom Stamm; an der Stammstelle selbst 4.8 m (83 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:673d64c6-6bd8-53d7-aef6-a095f2bb09fe",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:673d64c6-6bd8-53d7-aef6-a095f2bb09fe",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 4.3,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 14.5 m² aus 58 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:5775b697-af42-514e-acca-e23ca7b2b15f",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:5775b697-af42-514e-acca-e23ca7b2b15f",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammlaenge",
+        "wert": 1.6,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:880ef57d-6c46-5476-819b-20eeaf277001",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:880ef57d-6c46-5476-819b-20eeaf277001",
+        "baum": "https://treedoc.foxel.org/store/5Wockju/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammumfang",
+        "wert": 54,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:7adffbc2-5897-55ec-bb39-7a88c63b9c6f",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:7adffbc2-5897-55ec-bb39-7a88c63b9c6f",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "hoehe",
+        "wert": 5.5,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9140a148-5ffb-5c82-a97d-6ab816fa2ea5",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:9140a148-5ffb-5c82-a97d-6ab816fa2ea5",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 8.26,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.7 m vom Stamm; an der Stammstelle selbst 7.8 m (95 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:eb670f82-3d9c-535e-b1d7-c828fb7da812",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:eb670f82-3d9c-535e-b1d7-c828fb7da812",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "kronendurchmesser",
+        "wert": 6,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:bc8c6512-449b-5bb3-9f11-4f49b7fad154",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:bc8c6512-449b-5bb3-9f11-4f49b7fad154",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 5.75,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 26.0 m² aus 104 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:35ad4d01-2810-569f-be1a-9eabe9cba9d0",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:35ad4d01-2810-569f-be1a-9eabe9cba9d0",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "stammlaenge",
+        "wert": 1.9,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:ba4c0ee8-874e-5c5b-99cc-68b57edd59f9",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:ba4c0ee8-874e-5c5b-99cc-68b57edd59f9",
+        "baum": "https://treedoc.foxel.org/store/UbYTxJl/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "stammumfang",
+        "wert": 84,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9c242664-5166-5acc-9212-8f7397b1691a",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:9c242664-5166-5acc-9212-8f7397b1691a",
+        "baum": "https://treedoc.foxel.org/store/JzTQA5A/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.14,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.5 m vom Stamm; an der Stammstelle selbst 6.0 m (98 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9874bc06-75ad-552b-ada4-eeb8482ad012",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:9874bc06-75ad-552b-ada4-eeb8482ad012",
+        "baum": "https://treedoc.foxel.org/store/JzTQA5A/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 5.08,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 20.2 m² aus 81 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:58df27c5-287c-573f-9fbc-e18f5a71070b",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:58df27c5-287c-573f-9fbc-e18f5a71070b",
+        "baum": "https://treedoc.foxel.org/store/JzTQA5A/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammlaenge",
+        "wert": 1.8,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:e2e1e44b-89af-5064-a0c4-c605443b33f7",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:e2e1e44b-89af-5064-a0c4-c605443b33f7",
+        "baum": "https://treedoc.foxel.org/store/JzTQA5A/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammumfang",
+        "wert": 59,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:f709c331-2511-5c2e-a7b2-46e1509d2545",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:f709c331-2511-5c2e-a7b2-46e1509d2545",
+        "baum": "https://treedoc.foxel.org/store/kn9mxvD/",
+        "zeitpunkt": "2026-12-19T15:34:19+01:00",
+        "merkmal": "bhd",
+        "wert": 13.9,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:468bff3e-8534-5d21-9157-201218bc75db",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:468bff3e-8534-5d21-9157-201218bc75db",
+        "baum": "https://treedoc.foxel.org/store/kn9mxvD/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 5.99,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.0 m vom Stamm; an der Stammstelle selbst 5.5 m (92 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:22461a01-82be-5e57-a5cb-d735bc8852d8",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:22461a01-82be-5e57-a5cb-d735bc8852d8",
+        "baum": "https://treedoc.foxel.org/store/kn9mxvD/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 3.78,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 11.2 m² aus 45 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:891c87df-27dd-56d7-966e-3fbe01bd70d9",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:891c87df-27dd-56d7-966e-3fbe01bd70d9",
+        "baum": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 7.08,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 2.1 m vom Stamm; an der Stammstelle selbst 5.2 m (74 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:c4e87d35-33f6-5437-a6f5-9507f14e361e",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:c4e87d35-33f6-5437-a6f5-9507f14e361e",
+        "baum": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/",
+        "zeitpunkt": "2026-09-19T11:05:08+02:00",
+        "merkmal": "stammumfang",
+        "wert": 66,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9a013a3f-b5cf-5433-ac9a-f79be168facc",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:9a013a3f-b5cf-5433-ac9a-f79be168facc",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.74,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.0 m vom Stamm; an der Stammstelle selbst 6.1 m (90 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:79057845-5b22-5e22-8742-d4e0885dacab",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:79057845-5b22-5e22-8742-d4e0885dacab",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "kronendurchmesser",
+        "wert": 6,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:8eb45b5f-f693-5b8c-bcc2-4cb3196a62c9",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:8eb45b5f-f693-5b8c-bcc2-4cb3196a62c9",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 6.51,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 33.2 m² aus 133 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:5e5e5e85-6a68-57cf-8126-8d57a183bb35",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:5e5e5e85-6a68-57cf-8126-8d57a183bb35",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "stammlaenge",
+        "wert": 1.75,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:7576ff77-14bc-5059-96dc-f5023b87810a",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:7576ff77-14bc-5059-96dc-f5023b87810a",
+        "baum": "https://treedoc.foxel.org/store/gOkIhiw/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "stammumfang",
+        "wert": 83,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:c3769aef-360b-5971-b8fc-745f0b9fc36b",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:c3769aef-360b-5971-b8fc-745f0b9fc36b",
+        "baum": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "zeitpunkt": "2026-12-19T15:30:58+01:00",
+        "merkmal": "bhd",
+        "wert": 16.2,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:e79fee41-9bec-51c7-b91a-b1e44f187ead",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:e79fee41-9bec-51c7-b91a-b1e44f187ead",
+        "baum": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 7.34,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.8 m vom Stamm; an der Stammstelle selbst 5.9 m (80 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:b41e57ed-2322-5397-8228-ce4381af7f49",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:b41e57ed-2322-5397-8228-ce4381af7f49",
+        "baum": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 4.11,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 13.2 m² aus 53 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:1120bd2d-0446-58e8-bd60-f6387e274298",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:1120bd2d-0446-58e8-bd60-f6387e274298",
+        "baum": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammlaenge",
+        "wert": 1.8,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:ca29f06c-4d84-5b3e-837e-9f1c3640bed4",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:ca29f06c-4d84-5b3e-837e-9f1c3640bed4",
+        "baum": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "zeitpunkt": "2026-09-19T11:10:03+02:00",
+        "merkmal": "stammumfang",
+        "wert": 51,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:d00a3129-0d40-5cd5-b8f3-0e553403dab0",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:d00a3129-0d40-5cd5-b8f3-0e553403dab0",
+        "baum": "https://treedoc.foxel.org/store/qIVf9wf/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "stammumfang",
+        "wert": 50,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:a2393b2e-d623-53c9-8761-274c451738f0",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:a2393b2e-d623-53c9-8761-274c451738f0",
+        "baum": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "zeitpunkt": "2026-12-19T15:32:03+01:00",
+        "merkmal": "bhd",
+        "wert": 15.5,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:80c055ce-573d-5a88-bd6e-6417b37f5a4a",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:80c055ce-573d-5a88-bd6e-6417b37f5a4a",
+        "baum": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.8,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.5 m vom Stamm; an der Stammstelle selbst 6.7 m (99 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:bb8150b4-7298-54c0-9e54-b1487e48d4ee",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:bb8150b4-7298-54c0-9e54-b1487e48d4ee",
+        "baum": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 5.61,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 24.8 m² aus 99 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:97f69bf0-39ac-592b-a801-5bd2a67d7516",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:97f69bf0-39ac-592b-a801-5bd2a67d7516",
+        "baum": "https://treedoc.foxel.org/store/ShJ6geM/",
+        "zeitpunkt": "2026-09-19T11:11:25+02:00",
+        "merkmal": "stammumfang",
+        "wert": 49,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:7414a239-bf17-55a8-8955-1ce2b7711cc3",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:7414a239-bf17-55a8-8955-1ce2b7711cc3",
+        "baum": "https://treedoc.foxel.org/store/Zr6BjhG/",
+        "zeitpunkt": "2026-12-19T15:32:59+01:00",
+        "merkmal": "bhd",
+        "wert": 14,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:f6e55842-43c7-5ad3-b649-38b78438d7e8",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:f6e55842-43c7-5ad3-b649-38b78438d7e8",
+        "baum": "https://treedoc.foxel.org/store/Zr6BjhG/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.5,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.7 m vom Stamm; an der Stammstelle selbst 5.9 m (90 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:09a7253c-9bcd-509d-9999-0cf7208e97d4",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:09a7253c-9bcd-509d-9999-0cf7208e97d4",
+        "baum": "https://treedoc.foxel.org/store/Zr6BjhG/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 3.61,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 10.2 m² aus 41 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:82d738a5-a7cc-5263-b48a-ea8ad37359ec",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:82d738a5-a7cc-5263-b48a-ea8ad37359ec",
+        "baum": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 9.75,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 2.8 m vom Stamm; an der Stammstelle selbst 5.7 m (58 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:251c21c9-0537-5a0f-a5c6-66be7f421b37",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:251c21c9-0537-5a0f-a5c6-66be7f421b37",
+        "baum": "https://treedoc.foxel.org/store/NGlaxj7NJ3Va/",
+        "zeitpunkt": "2026-09-19T11:15:35+02:00",
+        "merkmal": "stammumfang",
+        "wert": 99,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:e185d426-e482-5c58-9cc1-df40c831a551",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:e185d426-e482-5c58-9cc1-df40c831a551",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "zeitpunkt": "2026-10-04T14:14:19+02:00",
+        "merkmal": "ernte_liter",
+        "wert": 2,
+        "einheit": "l",
+        "methode": "gemessen",
+        "bemerkung": "Vier Wochen früher wär man wahrscheinlich auf über 25 l gekommen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:f2f398fc-b3c9-539e-89bd-6f88ba59925c",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:f2f398fc-b3c9-539e-89bd-6f88ba59925c",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "hoehe",
+        "wert": 5,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:1451ee4b-29c3-53b2-ae78-3e0de294f358",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:1451ee4b-29c3-53b2-ae78-3e0de294f358",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 5.04,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 2.1 m vom Stamm; an der Stammstelle selbst 3.0 m (59 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:8436f8a4-d057-56e4-882d-070fe9a7f05e",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:8436f8a4-d057-56e4-882d-070fe9a7f05e",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "kronendurchmesser",
+        "wert": 4,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:48814596-f7f0-5b6e-b0e4-8a9f9e81ebd2",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:48814596-f7f0-5b6e-b0e4-8a9f9e81ebd2",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammlaenge",
+        "wert": 1.7,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:5773c9f5-9981-5eee-9aed-8d944dab59ec",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:5773c9f5-9981-5eee-9aed-8d944dab59ec",
+        "baum": "https://treedoc.foxel.org/store/iGIMnZa/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammumfang",
+        "wert": 40,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:dba6210f-e0bf-5aa9-88a5-3721f04061f6",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:dba6210f-e0bf-5aa9-88a5-3721f04061f6",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "zeitpunkt": "2026-10-04T14:39:37+02:00",
+        "merkmal": "ernte_liter",
+        "wert": 40,
+        "einheit": "l",
+        "methode": "gemessen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:b1a0e28b-eb33-5d07-9e7d-8c6feea60881",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:b1a0e28b-eb33-5d07-9e7d-8c6feea60881",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "hoehe",
+        "wert": 7.5,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:6a858c69-6900-51a8-b471-fa1199334520",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:6a858c69-6900-51a8-b471-fa1199334520",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.9,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.8 m vom Stamm; an der Stammstelle selbst 6.2 m (90 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:5b42f15c-628c-5f8b-85e2-5b43381ae930",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:5b42f15c-628c-5f8b-85e2-5b43381ae930",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 6.41,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 32.2 m² aus 129 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:6c8f6aa9-685f-580d-9b2c-9a75736f49d5",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:6c8f6aa9-685f-580d-9b2c-9a75736f49d5",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "stammlaenge",
+        "wert": 1.8,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:ede061a7-6688-51d3-aa2a-78e6e29d95bb",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:ede061a7-6688-51d3-aa2a-78e6e29d95bb",
+        "baum": "https://treedoc.foxel.org/store/EslXa3C/",
+        "zeitpunkt": "2026-07-31",
+        "merkmal": "stammumfang",
+        "wert": 88,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:15b54052-0134-5d2b-9360-99ccba37d786",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:15b54052-0134-5d2b-9360-99ccba37d786",
+        "baum": "https://treedoc.foxel.org/store/LZwIvSP/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 5.69,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.0 m vom Stamm; an der Stammstelle selbst 5.4 m (94 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:e0d0e22e-2a6b-5dc1-8968-eb5a2edb6743",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:e0d0e22e-2a6b-5dc1-8968-eb5a2edb6743",
+        "baum": "https://treedoc.foxel.org/store/LZwIvSP/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 6.13,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 29.5 m² aus 118 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:cf422da3-ab04-5327-98a7-9a235b48f422",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:cf422da3-ab04-5327-98a7-9a235b48f422",
+        "baum": "https://treedoc.foxel.org/store/LZwIvSP/",
+        "zeitpunkt": "2026-09-19T11:16:35+02:00",
+        "merkmal": "stammumfang",
+        "wert": 50,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:d85591e8-e61b-5b4f-bf40-e98a7bf3834a",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:d85591e8-e61b-5b4f-bf40-e98a7bf3834a",
+        "baum": "https://treedoc.foxel.org/store/IBagH60/",
+        "zeitpunkt": "2026-10-07T13:38:25+02:00",
+        "merkmal": "ernte_liter",
+        "wert": 120,
+        "einheit": "L",
+        "methode": "gemessen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:a4b63303-6209-5b98-a0cf-4c343be238e4",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:a4b63303-6209-5b98-a0cf-4c343be238e4",
+        "baum": "https://treedoc.foxel.org/store/IBagH60/",
+        "zeitpunkt": "2025-06-19T12:00:00+02:00",
+        "merkmal": "hoehe",
+        "wert": 8.4,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "Korrektur zum Wert 12,51 m aus demselben Bildflug: Der höchste Wert im Suchkreis gehört vermutlich zur Krone eines höheren Nachbarn. Dieser Wert ist die Höhe nahe am Stamm aus dem nDOM50 (Geobasis NRW, dl-de/zero-2.0), keine Messung vor Ort. Einschätzung des Betreuers vom 2026-11-30, ohne Messung: deutlich unter 10 m. Flug am 2025-06-19; die Uhrzeit 12:00 ist nicht gemessen, sie reiht die Korrektur nur hinter den alten Wert."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:ae24a36a-4868-5493-9ea4-c3069b580bb9",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:ae24a36a-4868-5493-9ea4-c3069b580bb9",
+        "baum": "https://treedoc.foxel.org/store/IBagH60/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 12.51,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 3.0 m vom Stamm; an der Stammstelle selbst 8.6 m (69 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:994c9e76-c95f-5082-bab7-80b31e1a3d37",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:994c9e76-c95f-5082-bab7-80b31e1a3d37",
+        "baum": "https://treedoc.foxel.org/store/IBagH60/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 8.39,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 55.2 m² aus 221 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:d2d50cba-057e-5560-aae5-c08b81b2162e",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:d2d50cba-057e-5560-aae5-c08b81b2162e",
+        "baum": "https://treedoc.foxel.org/store/KqFxomE/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "hoehe",
+        "wert": 9,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:53f60f83-b42b-5425-abaf-9116b3cc8f43",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:53f60f83-b42b-5425-abaf-9116b3cc8f43",
+        "baum": "https://treedoc.foxel.org/store/KqFxomE/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 8.82,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 2.2 m vom Stamm; an der Stammstelle selbst 6.1 m (70 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:3e74c954-7651-5df7-ba2f-c9f4a7dcfe1e",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:3e74c954-7651-5df7-ba2f-c9f4a7dcfe1e",
+        "baum": "https://treedoc.foxel.org/store/KqFxomE/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "kronendurchmesser",
+        "wert": 7,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:987434f9-af7a-523c-aef4-38977e9b8ebe",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:987434f9-af7a-523c-aef4-38977e9b8ebe",
+        "baum": "https://treedoc.foxel.org/store/KqFxomE/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammlaenge",
+        "wert": 1.7,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:dd242b73-505e-55a5-9eef-76d4d388da3a",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:dd242b73-505e-55a5-9eef-76d4d388da3a",
+        "baum": "https://treedoc.foxel.org/store/KqFxomE/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammumfang",
+        "wert": 81,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:c1a33bbd-a884-543c-aea4-3c369c24f4af",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:c1a33bbd-a884-543c-aea4-3c369c24f4af",
+        "baum": "https://treedoc.foxel.org/store/KqFxomu/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 5.98,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.1 m vom Stamm; an der Stammstelle selbst 5.5 m (92 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:3697a758-99a1-5b58-a264-2596aa1d618f",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:3697a758-99a1-5b58-a264-2596aa1d618f",
+        "baum": "https://treedoc.foxel.org/store/KqFxomu/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 2.33,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 4.2 m² aus 17 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:cf445406-53bf-5a9f-9b31-a94fb5e80b8a",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:cf445406-53bf-5a9f-9b31-a94fb5e80b8a",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "hoehe",
+        "wert": 2.5,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:57380ecc-f900-542b-9a7d-4c9a708a1866",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:57380ecc-f900-542b-9a7d-4c9a708a1866",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.97,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.5 m vom Stamm; an der Stammstelle selbst 6.7 m (97 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:1b8e854a-f828-5494-8437-3719f4bbe6ec",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:1b8e854a-f828-5494-8437-3719f4bbe6ec",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "kronendurchmesser",
+        "wert": 2.5,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:b5c6047c-9d72-5ca3-afee-de541cfa074b",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:b5c6047c-9d72-5ca3-afee-de541cfa074b",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 4.22,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 14.0 m² aus 56 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:ee3869f2-e7bb-55e4-9d92-4a65f59a0625",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:ee3869f2-e7bb-55e4-9d92-4a65f59a0625",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "zeitpunkt": "2026-09-19T11:20:43+02:00",
+        "merkmal": "stammumfang",
+        "wert": 68,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:033fcbff-3e5a-5ee4-aa38-e0291ea719ae",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:033fcbff-3e5a-5ee4-aa38-e0291ea719ae",
+        "baum": "https://treedoc.foxel.org/store/h8z4Odv/",
+        "zeitpunkt": "2026-09-19T11:18:42+02:00",
+        "merkmal": "stammumfang",
+        "wert": 56,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:668c7189-1294-5f44-9d54-75c7032d77aa",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:668c7189-1294-5f44-9d54-75c7032d77aa",
+        "baum": "https://treedoc.foxel.org/store/bSdnh1oInRKC/",
+        "zeitpunkt": "2025-06-19T12:00:00+02:00",
+        "merkmal": "hoehe",
+        "wert": 7.5,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "Korrektur zum Wert 13,62 m aus demselben Bildflug: Der höchste Wert im Suchkreis gehört vermutlich zur Krone eines höheren Nachbarn. Dieser Wert ist die Höhe nahe am Stamm aus dem nDOM50 (Geobasis NRW, dl-de/zero-2.0), keine Messung vor Ort. Einschätzung des Betreuers vom 2026-11-30, ohne Messung: deutlich unter 10 m. Flug am 2025-06-19; die Uhrzeit 12:00 ist nicht gemessen, sie reiht die Korrektur nur hinter den alten Wert."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:bc75ba80-f674-5c31-bcea-6de0c50853f5",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:bc75ba80-f674-5c31-bcea-6de0c50853f5",
+        "baum": "https://treedoc.foxel.org/store/bSdnh1oInRKC/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 13.62,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5639, höchster Wert im 3-m-Umkreis, 2.9 m vom Stamm; an der Stammstelle selbst 6.8 m (50 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:98d5c62c-f886-53c9-8dee-f44a488f988c",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:98d5c62c-f886-53c9-8dee-f44a488f988c",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "hoehe",
+        "wert": 11,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:6d056b3a-c568-5810-bd5d-98d3d0b82563",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:6d056b3a-c568-5810-bd5d-98d3d0b82563",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 10.42,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.5 m vom Stamm; an der Stammstelle selbst 8.3 m (79 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:423cdf38-c66d-5704-98cf-0a561ff7ad97",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:423cdf38-c66d-5704-98cf-0a561ff7ad97",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "kronendurchmesser",
+        "wert": 9,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:521379af-d0a2-519f-91ca-13b8ff10734f",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:521379af-d0a2-519f-91ca-13b8ff10734f",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 9.27,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 67.5 m² aus 270 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:32f4f125-ca56-5bfa-92e7-7559255c7784",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:32f4f125-ca56-5bfa-92e7-7559255c7784",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammlaenge",
+        "wert": 1.8,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:bd291d41-7be4-539e-b05c-f63d31ac2cef",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:bd291d41-7be4-539e-b05c-f63d31ac2cef",
+        "baum": "https://treedoc.foxel.org/store/rF4mbakPn8YK/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammumfang",
+        "wert": 104,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:83d21e9b-dae6-5945-8531-adceb4d513a3",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:83d21e9b-dae6-5945-8531-adceb4d513a3",
+        "baum": "https://treedoc.foxel.org/store/m4pdq/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "hoehe",
+        "wert": 12.5,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:9e921112-b3de-59ae-8b16-3c16841f98c5",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:9e921112-b3de-59ae-8b16-3c16841f98c5",
+        "baum": "https://treedoc.foxel.org/store/m4pdq/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 8.37,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 1.1 m vom Stamm; an der Stammstelle selbst 7.3 m (87 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:99f07e31-984e-503d-b1ec-a2dd3c412681",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:99f07e31-984e-503d-b1ec-a2dd3c412681",
+        "baum": "https://treedoc.foxel.org/store/m4pdq/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "kronendurchmesser",
+        "wert": 4.5,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:c625e64b-d6f3-550e-a786-cb1611913376",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:c625e64b-d6f3-550e-a786-cb1611913376",
+        "baum": "https://treedoc.foxel.org/store/m4pdq/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 2.52,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 5.0 m² aus 20 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:3dff7dbb-1b23-50a8-81a0-19aebd25eece",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:3dff7dbb-1b23-50a8-81a0-19aebd25eece",
+        "baum": "https://treedoc.foxel.org/store/m4pdq/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammlaenge",
+        "wert": 1.8,
+        "einheit": "m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:bc8fdcad-212b-5c8c-86a2-da2031077e58",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:bc8fdcad-212b-5c8c-86a2-da2031077e58",
+        "baum": "https://treedoc.foxel.org/store/m4pdq/",
+        "zeitpunkt": "2026-07-30",
+        "merkmal": "stammumfang",
+        "wert": 66,
+        "einheit": "cm",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:616bfbc4-a6ba-55c3-8206-e99a5dc55010",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:616bfbc4-a6ba-55c3-8206-e99a5dc55010",
+        "baum": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "hoehe",
+        "wert": 3,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:83483608-b23b-508b-94e0-c522438af0ae",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:83483608-b23b-508b-94e0-c522438af0ae",
+        "baum": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+        "zeitpunkt": "2026-08-01",
+        "merkmal": "kronendurchmesser",
+        "wert": 3,
+        "einheit": "m",
+        "methode": "geschaetzt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:855da552-fed1-5ea0-90b0-0007887d3ca2",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:855da552-fed1-5ea0-90b0-0007887d3ca2",
+        "baum": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/",
+        "zeitpunkt": "2026-09-19T11:21:18+02:00",
+        "merkmal": "stammumfang",
+        "wert": 68,
+        "einheit": "cm",
+        "methode": "messband",
+        "messhoehe_m": 1.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:152ccf12-e17a-5d80-8544-c5ff0b3ad4c6",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:152ccf12-e17a-5d80-8544-c5ff0b3ad4c6",
+        "baum": "https://treedoc.foxel.org/store/GRLzRDRH0K58/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "hoehe",
+        "wert": 6.16,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638, höchster Wert im 3-m-Umkreis, 0.7 m vom Stamm; an der Stammstelle selbst 5.8 m (94 %). Die Photogrammetrie rundet den Wipfel schmaler Kronen ab; der Wert ist eher zu klein als zu groß."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:0a3b5476-a876-524b-ae48-428aea164bd5",
+      "geometry": null,
+      "properties": {
+        "uri": "urn:uuid:0a3b5476-a876-524b-ae48-428aea164bd5",
+        "baum": "https://treedoc.foxel.org/store/GRLzRDRH0K58/",
+        "zeitpunkt": "2025-06-19",
+        "merkmal": "kronendurchmesser",
+        "wert": 4.51,
+        "einheit": "m",
+        "methode": "Bildflug",
+        "bemerkung": "nDOM50 (Geobasis NRW, dl-de/zero-2.0), Kachel 32376_5638: zusammenhängende Fläche über 65 % der Wipfelhöhe, begrenzt an der Mitte zum nächsten erfassten Stamm — 16.0 m² aus 64 Feldern, angegeben als Durchmesser des flächengleichen Kreises."
+      }
+    }
+  ]
+}
