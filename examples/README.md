@@ -38,7 +38,7 @@ Nicht direkt in `examples/` bearbeiten, sonst ändern sich die Testdaten im Repo
 - **Karte:** farbige Kreise je Obstart mit der Baumnummer, weiter weg ohne Nummer, ganz nah auch mit Sorte. Gerodete Bäume sind ein graues Kreuz.
 - **Ansichten:** Über die Kartenthemen (in QField im Seitenmenü bei der Legende) wechselt man zwischen „Bäume“, „Bäume und Fotos“ (Pfeile zeigen die Blickrichtung) und „Verlauf“.
 - **Formular:** Ein Baum hat die Reiter Baum, Verlauf, Fotos und Technik. Baum 626 hat Messungen und zwei Fotos.
-- **Links:** Im Reiter Technik steht je Zeile eine Adresse, jede ist in QField einzeln antippbar.
+- **Links:** Im Reiter Technik stehen unter „Links zu den IDs“ die Adressen bei obstdoc, Wikidata, GBIF und EPPO, eine je Zeile. In QField ist jede einzeln antippbar.
 
 ## Bearbeiten und zurückwandeln
 

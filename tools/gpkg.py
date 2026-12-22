@@ -5,7 +5,7 @@
   python3 tools/gpkg.py zurueck DATEI ORDNER   schreibt die GeoJSON-Dateien nach ORDNER
 
 Vorhandene Dateien werden nie überschrieben. Die Tabellen folgen den Schemas.
-Listen von URIs stehen als Text im Feld, eine je Zeile. So sind sie in QField einzeln antippbar.
+Listen von URIs und IDs stehen als Text im Feld, ein Eintrag je Zeile. So sind sie in QField einzeln antippbar.
 Auslöser in der Datei vergeben uri und geaendert selbst, egal womit bearbeitet wird.
 """
 import json
@@ -18,6 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEILE = {"baeume": "kern", "beobachtungen": "beobachtungen", "fotos": "fotos"}
 SCHEMA = {t: json.loads((ROOT / f"schema/obstbaum-{s}.schema.json").read_text("utf-8")) for t, s in TEILE.items()}
 FELDER = {t: s["$defs"]["angaben"]["properties"] for t, s in SCHEMA.items()}
+URI_LISTEN = ("weitere_uris", "fotos")
 TYP = {"number": "REAL", "integer": "INTEGER"}
 VORGABE = {("baeume", "status"): "stehend", ("baeume", "obstart"): "unbekannt"}
 JETZT = "strftime('%Y-%m-%dT%H:%M:%SZ','now')"
@@ -118,7 +119,7 @@ def hin(ordner):
             karte = rand
         for k, f in felder.items():
             db.execute("INSERT INTO gpkg_data_columns VALUES(?,?,?,?,?,?,?)", (t, k, f"{t}_{k}", None, f["description"],
-                       "text/uri-list" if f["type"] == "array" else None, f"{t}_{k}" if "enum" in f else None))
+                       "text/uri-list" if k in URI_LISTEN else None, f"{t}_{k}" if "enum" in f else None))
         for f in daten[t]:
             p = f["properties"]
             z = {k: "\n".join(v) if isinstance(v, list) else v for k, v in p.items() if k in felder}

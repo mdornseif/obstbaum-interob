@@ -9,6 +9,7 @@ Bei einem Ordner werden baeume, beobachtungen und fotos samt Verweisen geprüft.
 
 Fehler verletzen das Format (Rückgabewert 1), Warnungen sind Auffälligkeiten.
 """
+import collections
 import hashlib
 import json
 import pathlib
@@ -22,6 +23,11 @@ VERLAUF = {n: json.loads((ROOT / f"schema/obstbaum-{n}.schema.json").read_text("
 ARTEN = {a["obstart"]: a for a in json.loads((ROOT / "data/obstarten.json").read_text("utf-8"))["obstarten"]}
 
 
+def gebuendelt(zaehler):
+    """Gleiche Auffälligkeiten nur einmal, mit Anzahl."""
+    return [f"{x} ({n}-mal)" for x, n in zaehler.most_common()]
+
+
 def pruefe(d):
     """Rückgabe (fehler, warnungen) als Listen von Texten."""
     inhalt = d.get("inhalt") if isinstance(d, dict) else None
@@ -29,7 +35,7 @@ def pruefe(d):
     fehler = [f"{e.json_path}: {e.message}" for e in Draft202012Validator(schema).iter_errors(d)]
     if fehler:
         return fehler, []
-    warn, gesehen = [], set()
+    warn, gesehen = collections.Counter(), set()
     for i, f in enumerate(d["features"]):
         p, wo = f["properties"], f"features[{i}]"
         if f["id"] != p["uri"]:
@@ -46,13 +52,15 @@ def pruefe(d):
         a = ARTEN.get(p["obstart"])
         if a:
             if "obstart_lat" in p and p["obstart_lat"] not in [a["obstart_lat"], *a["lat_synonyme"]]:
-                warn.append(f"{wo}: obstart_lat „{p['obstart_lat']}“ passt nicht zu {p['obstart']}")
+                warn[f"obstart {p['obstart']} gilt, obstart_lat „{p['obstart_lat']}“ passt nicht dazu"] += 1
             fremd = {u for n, b in ARTEN.items() if n != p["obstart"] for u in b["obstart_ids"]}
             for u in p.get("obstart_ids", []):
                 if u in fremd:
-                    warn.append(f"{wo}: {u} gehört zu einer anderen Obstart als {p['obstart']}")
-    return fehler, warn
-
+                    warn[f"obstart {p['obstart']} gilt, {u} gehört zu einer anderen Obstart"] += 1
+        for u in (*p.get("obstart_ids", []), *p.get("sorte_ids", [])):
+            if u.split(":")[0] not in SCHEMA["x-verzeichnisse"]:
+                warn[f"unbekanntes Verzeichnis {u.split(':')[0]}"] += 1
+    return fehler, gebuendelt(warn)
 
 
 def pruefe_paket(ordner):
@@ -70,11 +78,13 @@ def pruefe_paket(ordner):
     if fehler or "baeume" not in teile:
         return fehler or ["baeume.geojson fehlt"], warn
     uris = {n: {p["uri"] for p in ps} for n, ps in teile.items()}
+    lose = collections.Counter()
     for n in ("beobachtungen", "fotos"):
         for p in teile.get(n, []):
             ziele = [("baeume", p["baum"])] + [("fotos", u) for u in p.get("fotos", [])]
             ziele += [("beobachtungen", p["ersetzt"])] if "ersetzt" in p else []
-            warn += [f"{n}: {p['uri']} verweist auf {u}, nicht in {z} enthalten" for z, u in ziele if u not in uris.get(z, ())]
+            lose.update(f"{n}: Verweis auf einen Eintrag, der in {z} fehlt" for z, u in ziele if u not in uris.get(z, ()))
+    warn += gebuendelt(lose)
     for p in teile.get("fotos", []):
         if not p["datei"].startswith(("http://", "https://")):
             bild = ordner / p["datei"]

@@ -13,18 +13,19 @@ import sys
 
 from qgis.core import (Qgis, QgsApplication, QgsAttributeEditorContainer, QgsAttributeEditorField, QgsAttributeEditorRelation,
                        QgsCategorizedSymbolRenderer, QgsCoordinateReferenceSystem, QgsCoordinateTransform, QgsDefaultValue,
-                       QgsEditFormConfig, QgsEditorWidgetSetup, QgsMapLayer, QgsMapRendererParallelJob, QgsMapSettings,
+                       QgsEditFormConfig, QgsEditorWidgetSetup, QgsField, QgsMapLayer, QgsMapRendererParallelJob, QgsMapSettings,
                        QgsMapThemeCollection, QgsMapUnitScale, QgsMarkerSymbol, QgsPalLayerSettings, QgsProject, QgsProperty,
                        QgsRasterLayer,
                        QgsReferencedRectangle, QgsRelation, QgsRendererCategory, QgsRuleBasedLabeling, QgsSingleSymbolRenderer, QgsSymbolLayer,
                        QgsTextBufferSettings, QgsTextFormat, QgsUnitTypes, QgsVectorLayer,
                        QgsVectorLayerTemporalProperties)
-from qgis.PyQt.QtCore import QSize
+from qgis.PyQt.QtCore import QMetaType, QSize
 from qgis.PyQt.QtGui import QColor, QFont
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SCHEMA = {t: json.loads((ROOT / f"schema/obstbaum-{s}.schema.json").read_text("utf-8"))["$defs"]["angaben"]["properties"]
           for t, s in {"baeume": "kern", "beobachtungen": "beobachtungen", "fotos": "fotos"}.items()}
+VERZEICHNISSE = json.loads((ROOT / "schema/obstbaum-kern.schema.json").read_text("utf-8"))["x-verzeichnisse"]
 FARBEN = {"Apfel": "#d7301f", "Birne": "#9dbb2f", "Quitte": "#e6c700", "Mispel": "#a6611a", "Walnuss": "#6b4a2b",
           "Süßkirsche": "#7a0032", "Sauerkirsche": "#b3003c", "Kirsche": "#96002c", "Pflaume": "#5b3a9b", "Zwetschge": "#3c3c96",
           "Mirabelle": "#f2a900", "Reneklode": "#7fae7f", "Speierling": "#c77c48", "Eberesche": "#f0592a"}
@@ -38,17 +39,17 @@ EINHEITEN = {"stammumfang": "cm", "hoehe": "m", "bhd": "cm", "kronendurchmesser"
              "jahrestrieb": "cm", "ernte_liter": "l", "ernte_kilo": "kg", "totholzanteil": "%"}
 NAMEN = {"uri": "Kennung (URI)", "weitere_uris": "Weitere Kennungen dieses Baums (eine je Zeile)", "vorgaenger": "Vorgänger", "baumnummer": "Baumnummer",
          "status": "Status", "geaendert": "Zuletzt geändert", "lage_genauigkeit_m": "Genauigkeit der Lage (m)", "obstart": "Obstart",
-         "obstart_lat": "Botanischer Name", "obstart_ids": "Kennungen der Obstart (eine je Zeile)", "sorte": "Sorte", "sorte_bestimmung": "Bestimmung der Sorte",
-         "sorte_ids": "Kennungen der Sorte (eine je Zeile)", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "weitere_felder": "Weitere Felder",
+         "obstart_lat": "Botanischer Name", "obstart_ids": "IDs der Obstart (eine je Zeile)", "sorte": "Sorte", "sorte_bestimmung": "Bestimmung der Sorte",
+         "sorte_ids": "IDs der Sorte (eine je Zeile)", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "weitere_felder": "Weitere Felder",
          "baum": "Baum", "zeitpunkt": "Zeitpunkt (leer = jetzt)", "merkmal": "Merkmal", "wert": "Wert", "stufe": "Stufe in Worten",
          "einheit": "Einheit", "skala": "Skala", "methode": "Methode", "messhoehe_m": "Messhöhe (m)", "beobachter": "Beobachtet von",
          "fotos": "Belegfotos (eine URI je Zeile)", "ersetzt": "Ersetzt Beobachtung (URI)", "bemerkung": "Bemerkung", "datei": "Bild",
          "aufgenommen": "Aufgenommen", "motiv": "Motiv", "richtung_grad": "Blickrichtung (Grad)",
-         "richtung_genauigkeit_grad": "Genauigkeit der Richtung (Grad)", "urheber": "Fotografiert von", "sha1": "SHA-1", "zeit_utc": "Zeit (UTC)"}
+         "richtung_genauigkeit_grad": "Genauigkeit der Richtung (Grad)", "urheber": "Fotografiert von", "sha1": "SHA-1", "zeit_utc": "Zeit (UTC)", "links": "Links zu den IDs"}
 VERSTECKT = {"fid", "weitere_felder", "zeit_utc", "sha1"}
-FEST = {"uri", "geaendert"}
+FEST = {"uri", "geaendert", "links"}
 FORM = {"baeume": [("Baum", ["baumnummer", "obstart", "sorte", "sorte_bestimmung", "pflanzjahr", "stammform", "status"]), ("Verlauf", "beobachtungen"),
-                   ("Fotos", "fotos"), ("Technik", ["lage_genauigkeit_m", "obstart_lat", "geaendert", "uri", "vorgaenger", "weitere_uris", "obstart_ids", "sorte_ids"])],
+                   ("Fotos", "fotos"), ("Technik", ["lage_genauigkeit_m", "obstart_lat", "geaendert", "uri", "vorgaenger", "weitere_uris", "obstart_ids", "sorte_ids", "links"])],
         "beobachtungen": [("Beobachtung", ["baum", "merkmal", "wert", "einheit", "skala", "stufe", "zeitpunkt", "bemerkung"]),
                           ("Technik", ["methode", "messhoehe_m", "beobachter", "ersetzt", "fotos", "uri"])],
         "fotos": [("Foto", ["datei", "motiv", "baum", "bemerkung"]),
@@ -68,6 +69,14 @@ BEOBACHTUNG = f"{MERKMAL} || ': ' || concat(replace(to_string(wert),'.',','), if
 TITEL = {"baeume": "concat(baumnummer||' · ', coalesce(sorte,obstart), if(status='gerodet',' (gerodet)',''))",
          "beobachtungen": f"{BEOBACHTUNG} || ' · ' || coalesce({tag('zeitpunkt')},'')",
          "fotos": f"concat(coalesce(motiv,'Foto'), ' · '||{tag('aufgenommen')})"}
+
+
+def links():
+    """Ausdruck: Webadressen zu den IDs. Nur im Projekt berechnet, nicht im GeoPackage gespeichert."""
+    a = "concat(sorte_ids, if(sorte_ids is null or obstart_ids is null,'','\\n'), obstart_ids)"
+    for k, x in VERZEICHNISSE.items():
+        a = f"regexp_replace({a},'\\\\b{k}:(\\\\S+)','{x['adresse'].replace('{id}', chr(92) * 2 + '1')}')"
+    return a
 
 
 def formular(l, t, rel):
@@ -90,7 +99,7 @@ def formular(l, t, rel):
         elif name in VERSTECKT:
             w = QgsEditorWidgetSetup("Hidden", {})
         else:
-            w = QgsEditorWidgetSetup("TextEdit", {"IsMultiline": name == "bemerkung" or s.get("type") == "array"})
+            w = QgsEditorWidgetSetup("TextEdit", {"IsMultiline": name in ("bemerkung", "links") or s.get("type") == "array"})
         l.setEditorWidgetSetup(i, w)
         c.setReadOnly(i, name in FEST)
     l.setDefaultValueDefinition(felder.indexOf("uri"), QgsDefaultValue("'urn:uuid:' || uuid('WithoutBraces')"))
@@ -210,6 +219,8 @@ def main(ordner, bild=None):
     w = p.layerTreeRoot()
     for l in (lay["baeume"], lay["fotos"], lay["verlauf_karte"], lay["beobachtungen"], osm):
         w.addLayer(l)
+
+    lay["baeume"].addExpressionField(links(), QgsField("links", QMetaType.Type.QString))
 
     rel = {}
     for t, n in (("beobachtungen", "Verlauf"), ("fotos", "Fotos")):

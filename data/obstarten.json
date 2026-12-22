@@ -12,9 +12,9 @@
       "obstart_lat": "Malus domestica",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q18674606",
-        "https://www.gbif.org/species/3001244",
-        "https://gd.eppo.int/taxon/MABSD"
+        "wikidata:Q18674606",
+        "gbif:3001244",
+        "eppo:MABSD"
       ]
     },
     {
@@ -27,9 +27,9 @@
       "obstart_lat": "Pyrus communis",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q146281",
-        "https://www.gbif.org/species/5362573",
-        "https://gd.eppo.int/taxon/PYUCO"
+        "wikidata:Q146281",
+        "gbif:5362573",
+        "eppo:PYUCO"
       ]
     },
     {
@@ -38,9 +38,9 @@
       "obstart_lat": "Prunus",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q190545",
-        "https://www.gbif.org/species/3020559",
-        "https://gd.eppo.int/taxon/1PRNG"
+        "wikidata:Q190545",
+        "gbif:3020559",
+        "eppo:1PRNG"
       ]
     },
     {
@@ -51,9 +51,9 @@
       "obstart_lat": "Prunus avium",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q165137",
-        "https://www.gbif.org/species/3020791",
-        "https://gd.eppo.int/taxon/PRNAV"
+        "wikidata:Q165137",
+        "gbif:3020791",
+        "eppo:PRNAV"
       ]
     },
     {
@@ -64,9 +64,9 @@
       "obstart_lat": "Prunus cerasus",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q131517",
-        "https://www.gbif.org/species/3021922",
-        "https://gd.eppo.int/taxon/PRNCE"
+        "wikidata:Q131517",
+        "gbif:3021922",
+        "eppo:PRNCE"
       ]
     },
     {
@@ -77,9 +77,9 @@
         "Prunus × gondouinii"
       ],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q3408659",
-        "https://www.gbif.org/species/3023096",
-        "https://gd.eppo.int/taxon/PRNGO"
+        "wikidata:Q3408659",
+        "gbif:3023096",
+        "eppo:PRNGO"
       ]
     },
     {
@@ -88,9 +88,9 @@
       "obstart_lat": "Prunus domestica",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q44120",
-        "https://www.gbif.org/species/3021365",
-        "https://gd.eppo.int/taxon/PRNDO"
+        "wikidata:Q44120",
+        "gbif:3021365",
+        "eppo:PRNDO"
       ]
     },
     {
@@ -103,8 +103,8 @@
       "obstart_lat": "Prunus domestica subsp. domestica",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q13223298",
-        "https://www.gbif.org/species/6369140"
+        "wikidata:Q13223298",
+        "gbif:6369140"
       ]
     },
     {
@@ -113,9 +113,9 @@
       "obstart_lat": "Prunus domestica subsp. syriaca",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q149741",
-        "https://www.gbif.org/species/3023671",
-        "https://gd.eppo.int/taxon/PRNDS"
+        "wikidata:Q149741",
+        "gbif:3023671",
+        "eppo:PRNDS"
       ]
     },
     {
@@ -128,8 +128,8 @@
       "obstart_lat": "Prunus domestica subsp. italica",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q1283218",
-        "https://www.gbif.org/species/3023669"
+        "wikidata:Q1283218",
+        "gbif:3023669"
       ]
     },
     {
@@ -141,9 +141,9 @@
       "obstart_lat": "Prunus cerasifera",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q146951",
-        "https://www.gbif.org/species/3021730",
-        "https://gd.eppo.int/taxon/PRNCF"
+        "wikidata:Q146951",
+        "gbif:3021730",
+        "eppo:PRNCF"
       ]
     },
     {
@@ -154,9 +154,9 @@
       "obstart_lat": "Juglans regia",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q46871",
-        "https://www.gbif.org/species/3054368",
-        "https://gd.eppo.int/taxon/IUGRE"
+        "wikidata:Q46871",
+        "gbif:3054368",
+        "eppo:IUGRE"
       ]
     },
     {
@@ -165,9 +165,9 @@
       "obstart_lat": "Cydonia oblonga",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q43300",
-        "https://www.gbif.org/species/5362215",
-        "https://gd.eppo.int/taxon/CYDOB"
+        "wikidata:Q43300",
+        "gbif:5362215",
+        "eppo:CYDOB"
       ]
     },
     {
@@ -176,9 +176,9 @@
       "obstart_lat": "Prunus persica",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q13189",
-        "https://www.gbif.org/species/3022511",
-        "https://gd.eppo.int/taxon/PRNPS"
+        "wikidata:Q13189",
+        "gbif:3022511",
+        "eppo:PRNPS"
       ]
     },
     {
@@ -189,9 +189,9 @@
       "obstart_lat": "Prunus armeniaca",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q37453",
-        "https://www.gbif.org/species/3021245",
-        "https://gd.eppo.int/taxon/PRNAR"
+        "wikidata:Q37453",
+        "gbif:3021245",
+        "eppo:PRNAR"
       ]
     },
     {
@@ -202,9 +202,9 @@
         "Prunus amygdalus"
       ],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q39918",
-        "https://www.gbif.org/species/3022502",
-        "https://gd.eppo.int/taxon/PRNDU"
+        "wikidata:Q39918",
+        "gbif:3022502",
+        "eppo:PRNDU"
       ]
     },
     {
@@ -215,9 +215,9 @@
         "Cormus domestica"
       ],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q159558",
-        "https://www.gbif.org/species/3013206",
-        "https://gd.eppo.int/taxon/SOUDO"
+        "wikidata:Q159558",
+        "gbif:3013206",
+        "eppo:SOUDO"
       ]
     },
     {
@@ -228,9 +228,9 @@
         "Torminalis glaberrima"
       ],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q147459",
-        "https://www.gbif.org/species/3012567",
-        "https://gd.eppo.int/taxon/SOUTO"
+        "wikidata:Q147459",
+        "gbif:3012567",
+        "eppo:SOUTO"
       ]
     },
     {
@@ -241,9 +241,9 @@
       "obstart_lat": "Sorbus aucuparia",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q146198",
-        "https://www.gbif.org/species/3012167",
-        "https://gd.eppo.int/taxon/SOUAU"
+        "wikidata:Q146198",
+        "gbif:3012167",
+        "eppo:SOUAU"
       ]
     },
     {
@@ -255,9 +255,9 @@
       "obstart_lat": "Castanea sativa",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q22699",
-        "https://www.gbif.org/species/5333294",
-        "https://gd.eppo.int/taxon/CSNSA"
+        "wikidata:Q22699",
+        "gbif:5333294",
+        "eppo:CSNSA"
       ]
     },
     {
@@ -269,9 +269,9 @@
       "obstart_lat": "Corylus avellana",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q124969",
-        "https://www.gbif.org/species/2875979",
-        "https://gd.eppo.int/taxon/CYLAV"
+        "wikidata:Q124969",
+        "gbif:2875979",
+        "eppo:CYLAV"
       ]
     },
     {
@@ -282,9 +282,9 @@
         "Crataegus germanica"
       ],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q146186",
-        "https://www.gbif.org/species/3031774",
-        "https://gd.eppo.int/taxon/MSPGE"
+        "wikidata:Q146186",
+        "gbif:3031774",
+        "eppo:MSPGE"
       ]
     },
     {
@@ -295,9 +295,9 @@
       "obstart_lat": "Cornus mas",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q158642",
-        "https://www.gbif.org/species/3082263",
-        "https://gd.eppo.int/taxon/CRWMS"
+        "wikidata:Q158642",
+        "gbif:3082263",
+        "eppo:CRWMS"
       ]
     },
     {
@@ -306,8 +306,8 @@
       "obstart_lat": "Morus",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q44789",
-        "https://www.gbif.org/species/2984545"
+        "wikidata:Q44789",
+        "gbif:2984545"
       ]
     },
     {
@@ -318,9 +318,9 @@
       "obstart_lat": "Sambucus nigra",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q22701",
-        "https://www.gbif.org/species/2888728",
-        "https://gd.eppo.int/taxon/SAMNI"
+        "wikidata:Q22701",
+        "gbif:2888728",
+        "eppo:SAMNI"
       ]
     },
     {
@@ -329,9 +329,9 @@
       "obstart_lat": "Crataegus",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q132557",
-        "https://www.gbif.org/species/3013395",
-        "https://gd.eppo.int/taxon/1CSCG"
+        "wikidata:Q132557",
+        "gbif:3013395",
+        "eppo:1CSCG"
       ]
     },
     {
@@ -340,9 +340,9 @@
       "obstart_lat": "Ribes",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q22691",
-        "https://www.gbif.org/species/2986095",
-        "https://gd.eppo.int/taxon/1RIBG"
+        "wikidata:Q22691",
+        "gbif:2986095",
+        "eppo:1RIBG"
       ]
     },
     {
@@ -351,9 +351,9 @@
       "obstart_lat": "Ribes uva-crispa",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q41503",
-        "https://www.gbif.org/species/2986185",
-        "https://gd.eppo.int/taxon/RIBUC"
+        "wikidata:Q41503",
+        "gbif:2986185",
+        "eppo:RIBUC"
       ]
     },
     {
@@ -362,9 +362,9 @@
       "obstart_lat": "Aesculus hippocastanum",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q26899",
-        "https://www.gbif.org/species/3189815",
-        "https://gd.eppo.int/taxon/AECHI"
+        "wikidata:Q26899",
+        "gbif:3189815",
+        "eppo:AECHI"
       ]
     },
     {
@@ -373,9 +373,9 @@
       "obstart_lat": "Acer",
       "lat_synonyme": [],
       "obstart_ids": [
-        "http://www.wikidata.org/entity/Q42292",
-        "https://www.gbif.org/species/3189834",
-        "https://gd.eppo.int/taxon/1ACRG"
+        "wikidata:Q42292",
+        "gbif:3189834",
+        "eppo:1ACRG"
       ]
     }
   ]

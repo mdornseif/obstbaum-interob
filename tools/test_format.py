@@ -50,6 +50,24 @@ class Format(unittest.TestCase):
         ids = [u for a in v.ARTEN.values() for u in a["obstart_ids"]]
         self.assertEqual(len(ids), len(set(ids)))
 
+    def test_ids_kuerzel_und_nummer(self):
+        for u in ("wikidata:Q504565", "obstdoc:479w7hfsm8", "obstdoc:herrenhaeuser-christbirne", "neu:abc-1"):
+            self.assertFalse(self.mit(sorte_ids=[u])[0], u)
+        for u in ("http://www.wikidata.org/entity/Q504565", "wikidata:504565", "Q504565", "obstdoc:", "urn:uuid:1"):
+            self.assertTrue(self.mit(sorte_ids=[u])[0], u)
+
+    def test_widerspruch_wird_gebuendelt(self):
+        d = copy.deepcopy(BSP)
+        f = d["features"][0]
+        f["properties"].update(obstart="Apfel", obstart_lat="Pyrus communis")
+        f["properties"].pop("obstart_ids", None)
+        d["features"] = [copy.deepcopy(f) for _ in range(300)]
+        for n, x in enumerate(d["features"]):
+            x["id"] = x["properties"]["uri"] = f"https://example.org/{n}"
+        fehler, warn = v.pruefe(d)
+        self.assertEqual((fehler, len(warn)), ([], 1))
+        self.assertIn("300-mal", warn[0])
+
     def test_feldbeispiele_gueltig(self):
         for k, f in v.SCHEMA["$defs"]["angaben"]["properties"].items():
             for e in f["examples"]:
@@ -173,10 +191,10 @@ class GeoPackage(unittest.TestCase):
     def test_uri_listen(self):
         a, b = "https://example.org/a#b", "urn:uuid:00000000-0000-4000-8000-000000000002"
         for text in (f"{a}\n{b}", f" {a}\r\n\n{b}\n", f'["{a}", "{b}"]'):
-            self.db.execute("UPDATE baeume SET sorte_ids=? WHERE fid=1", (text,))
-            self.assertEqual(self.stand()["baeume"][0]["sorte_ids"], [a, b])
-        self.db.execute("UPDATE baeume SET sorte_ids=' ' WHERE fid=1")
-        self.assertNotIn("sorte_ids", self.stand()["baeume"][0])
+            self.db.execute("UPDATE baeume SET weitere_uris=? WHERE fid=1", (text,))
+            self.assertEqual(self.stand()["baeume"][0]["weitere_uris"], [a, b])
+        self.db.execute("UPDATE baeume SET weitere_uris=' ' WHERE fid=1")
+        self.assertNotIn("weitere_uris", self.stand()["baeume"][0])
 
     def test_fehlende_angaben_werden_ergaenzt(self):
         self.db.execute("INSERT INTO baeume(uri,status,obstart) VALUES('urn:uuid:00000000-0000-4000-8000-000000000001','stehend','Apfel')")

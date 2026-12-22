@@ -43,13 +43,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Laxton Superb",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+          "obstdoc:a0h3wf4d6m"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -75,13 +75,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Kardinal Bea",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/bb51trsgzm/"
+          "obstdoc:bb51trsgzm"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -107,13 +107,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Cox Orange",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/q68t5d9dmm/"
+          "obstdoc:q68t5d9dmm"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -139,9 +139,9 @@
         "obstart": "Mispel",
         "obstart_lat": "Mespilus germanica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q146186",
-          "https://www.gbif.org/species/3031774",
-          "https://gd.eppo.int/taxon/MSPGE"
+          "wikidata:Q146186",
+          "gbif:3031774",
+          "eppo:MSPGE"
         ],
         "pflanzjahr": 1992,
         "stammform": "Busch",
@@ -167,13 +167,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Laxton Superb",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+          "obstdoc:a0h3wf4d6m"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -199,13 +199,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Peter Broich (Kaiser Willhelm)",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/gy06fssrcm/"
+          "obstdoc:gy06fssrcm"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -231,9 +231,9 @@
         "obstart": "Süßkirsche",
         "obstart_lat": "Prunus avium",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q165137",
-          "https://www.gbif.org/species/3020791",
-          "https://gd.eppo.int/taxon/PRNAV"
+          "wikidata:Q165137",
+          "gbif:3020791",
+          "eppo:PRNAV"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -259,13 +259,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Goldparmäne",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/h6xk2t3zy8/"
+          "obstdoc:h6xk2t3zy8"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -291,13 +291,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Rheinischer Winterrambur",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/5tj8wy1270/"
+          "obstdoc:5tj8wy1270"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -323,9 +323,9 @@
         "obstart": "Pflaume",
         "obstart_lat": "Prunus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q44120",
-          "https://www.gbif.org/species/3021365",
-          "https://gd.eppo.int/taxon/PRNDO"
+          "wikidata:Q44120",
+          "gbif:3021365",
+          "eppo:PRNDO"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -350,13 +350,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Roter Berlepsch",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/ab8d97sesr/"
+          "obstdoc:ab8d97sesr"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -382,9 +382,9 @@
         "obstart": "Pflaume",
         "obstart_lat": "Prunus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q44120",
-          "https://www.gbif.org/species/3021365",
-          "https://gd.eppo.int/taxon/PRNDO"
+          "wikidata:Q44120",
+          "gbif:3021365",
+          "eppo:PRNDO"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -409,13 +409,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Jakob Fischer",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/2g6j2e4b88/"
+          "obstdoc:2g6j2e4b88"
         ],
         "stammform": "Hochstamm",
         "treedoc_position": "D03",
@@ -440,13 +440,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Riesenboiken",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/dwcjfg99jr/"
+          "obstdoc:dwcjfg99jr"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -472,13 +472,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Winterrambur",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/5tj8wy1270/"
+          "obstdoc:5tj8wy1270"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -504,13 +504,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Berlepsch",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/h5bfgvm9rm/"
+          "obstdoc:h5bfgvm9rm"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -536,13 +536,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Laxton Superb",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+          "obstdoc:a0h3wf4d6m"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -568,13 +568,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Roter Boskoop",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/y3b3veqvt0/"
+          "obstdoc:y3b3veqvt0"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -600,13 +600,13 @@
         "obstart": "Birne",
         "obstart_lat": "Pyrus communis",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q146281",
-          "https://www.gbif.org/species/5362573",
-          "https://gd.eppo.int/taxon/PYUCO"
+          "wikidata:Q146281",
+          "gbif:5362573",
+          "eppo:PYUCO"
         ],
         "sorte": "Köstliche von Charneux",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/wrcsy53j44/"
+          "obstdoc:wrcsy53j44"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -632,13 +632,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Zuccalmaglios Renette",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/9h9jsean50/"
+          "obstdoc:9h9jsean50"
         ],
         "pflanzjahr": 1992,
         "stammform": "Sonstige",
@@ -664,13 +664,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Laxton Superb",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/a0h3wf4d6m/"
+          "obstdoc:a0h3wf4d6m"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -696,13 +696,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Klarapfel",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/b50pjgay9w/"
+          "obstdoc:b50pjgay9w"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -728,13 +728,13 @@
         "obstart": "Birne",
         "obstart_lat": "Pyrus communis",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q146281",
-          "https://www.gbif.org/species/5362573",
-          "https://gd.eppo.int/taxon/PYUCO"
+          "wikidata:Q146281",
+          "gbif:5362573",
+          "eppo:PYUCO"
         ],
         "sorte": "Köstliche von Charneux",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/wrcsy53j44/"
+          "obstdoc:wrcsy53j44"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -760,13 +760,13 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Pome d'Or",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/w531ckxerw/"
+          "obstdoc:w531ckxerw"
         ],
         "pflanzjahr": 1992,
         "stammform": "Sonstige",
@@ -792,9 +792,9 @@
         "obstart": "Süßkirsche",
         "obstart_lat": "Prunus avium",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q165137",
-          "https://www.gbif.org/species/3020791",
-          "https://gd.eppo.int/taxon/PRNAV"
+          "wikidata:Q165137",
+          "gbif:3020791",
+          "eppo:PRNAV"
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
@@ -821,9 +821,9 @@
         "obstart": "Pflaume",
         "obstart_lat": "Prunus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q44120",
-          "https://www.gbif.org/species/3021365",
-          "https://gd.eppo.int/taxon/PRNDO"
+          "wikidata:Q44120",
+          "gbif:3021365",
+          "eppo:PRNDO"
         ],
         "pflanzjahr": 2023,
         "stammform": "Heister",
@@ -850,9 +850,9 @@
         "obstart": "Birne",
         "obstart_lat": "Pyrus communis",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q146281",
-          "https://www.gbif.org/species/5362573",
-          "https://gd.eppo.int/taxon/PYUCO"
+          "wikidata:Q146281",
+          "gbif:5362573",
+          "eppo:PYUCO"
         ],
         "sorte": "Sämling Gellerts Butterbirne",
         "pflanzjahr": 2026,
@@ -899,7 +899,7 @@
         "obstart": "unbekannt",
         "sorte": "Pomme d‘Or",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/w531ckxerw/"
+          "obstdoc:w531ckxerw"
         ]
       }
     },
@@ -921,13 +921,13 @@
         "obstart": "Birne",
         "obstart_lat": "Pyrus communis",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q146281",
-          "https://www.gbif.org/species/5362573",
-          "https://gd.eppo.int/taxon/PYUCO"
+          "wikidata:Q146281",
+          "gbif:5362573",
+          "eppo:PYUCO"
         ],
         "sorte": "Herrenhäuser Christbirne",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/herrenhaeuser-christbirne/"
+          "obstdoc:herrenhaeuser-christbirne"
         ],
         "pflanzjahr": 2026,
         "stammform": "Hochstamm",
@@ -954,9 +954,9 @@
         "obstart": "Birne",
         "obstart_lat": "Pyrus communis",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q146281",
-          "https://www.gbif.org/species/5362573",
-          "https://gd.eppo.int/taxon/PYUCO"
+          "wikidata:Q146281",
+          "gbif:5362573",
+          "eppo:PYUCO"
         ],
         "sorte": "Nägelsche Birne"
       }

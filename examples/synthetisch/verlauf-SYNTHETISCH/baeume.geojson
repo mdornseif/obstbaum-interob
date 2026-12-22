@@ -27,8 +27,8 @@
         "sorte": "Schöner aus Boskoop",
         "sorte_bestimmung": "gesichert",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/479w7hfsm8/",
-          "http://www.wikidata.org/entity/Q504565"
+          "obstdoc:479w7hfsm8",
+          "wikidata:Q504565"
         ],
         "pflanzjahr": 1998,
         "stammform": "Hochstamm",

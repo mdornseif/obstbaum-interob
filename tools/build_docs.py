@@ -30,7 +30,8 @@ def typ(f):
     if "enum" in f:
         return "Text, Auswahl"
     if f.get("type") == "array":
-        return "Liste von URIs" if "pattern" in (f.get("items") or {}) else "Liste"
+        m = (f.get("items") or {}).get("pattern", "")
+        return "Liste von URIs" if m.startswith("^(https?") else "Liste von IDs" if m else "Liste"
     if f.get("pattern", "").startswith("^(https?"):
         return "URI"
     if f.get("pattern", "").startswith(r"^\d{4}"):
@@ -153,8 +154,11 @@ def build(schlicht=False):
         sys.exit(f"Ohne Beschreibung im Schema: {fehlt}")
 
     def link(u):
-        n = "Wikidata" if "wikidata" in u else "GBIF" if "gbif" in u else "EPPO" if "eppo" in u else "Link"
-        return f"<a href='{h(u, True)}'>{n} {h(u.rstrip('/').rsplit('/', 1)[-1])}</a>"
+        k, i = u.split(":", 1)
+        return f"<a href='{h(s['x-verzeichnisse'][k]['adresse'].format(id=i), True)}'>{h(u)}</a>"
+
+    verz = "".join(f"<tr><th><code>{h(k)}:</code></th><td>{h(x['name'])}</td><td>{h(x['beschreibung'])}</td><td><code>{h(x['adresse'])}</code></td></tr>"
+                   for k, x in s["x-verzeichnisse"].items())
 
     art = "".join(
         f"<tr><th>{h(a['obstart'])}</th><td><i>{h(a['obstart_lat'])}</i>"
@@ -184,6 +188,8 @@ def build(schlicht=False):
 <section class="soft" id="obstarten"><h2>Obstarten</h2><table><thead><tr><th>Name</th><th>Botanisch</th><th>Weitere Namen</th><th>Kennungen</th></tr></thead><tbody>{art}</tbody></table>
 <p>Dazu kommen <code>Sonstige</code> für nicht aufgeführte Arten und <code>unbekannt</code>.</p></section>
 {verlauf()}
+<section class="soft" id="verzeichnisse"><h2>Verzeichnisse</h2><p>Eine ID besteht aus Kürzel und Nummer. Setzt man die Nummer in die Adresse ein, entsteht ein Link. Weitere Kürzel sind erlaubt und sollten hier ergänzt werden.</p>
+<table><thead><tr><th>Kürzel</th><th>Verzeichnis</th><th>Wofür</th><th>Adresse</th></tr></thead><tbody>{verz}</tbody></table></section>
 <section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema des Kerns anzeigen</summary><pre>{h(json.dumps(s, ensure_ascii=False, indent=2))}</pre></details></section>
 </body></html>
 """

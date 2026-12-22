@@ -25,15 +25,15 @@
         "obstart": "Apfel",
         "obstart_lat": "Malus domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q18674606",
-          "https://www.gbif.org/species/3001244",
-          "https://gd.eppo.int/taxon/MABSD"
+          "wikidata:Q18674606",
+          "gbif:3001244",
+          "eppo:MABSD"
         ],
         "sorte": "Boskoop",
         "sorte_bestimmung": "vermutet",
         "sorte_ids": [
-          "https://treedoc.foxel.org/sorten/479w7hfsm8/",
-          "http://www.wikidata.org/entity/Q504565"
+          "obstdoc:479w7hfsm8",
+          "wikidata:Q504565"
         ],
         "pflanzjahr": 1998,
         "stammform": "Hochstamm"
@@ -73,8 +73,8 @@
         "obstart": "Zwetschge",
         "obstart_lat": "Prunus domestica subsp. domestica",
         "obstart_ids": [
-          "http://www.wikidata.org/entity/Q13223298",
-          "https://www.gbif.org/species/6369140"
+          "wikidata:Q13223298",
+          "gbif:6369140"
         ],
         "sorte_bestimmung": "unbestimmt",
         "stammform": "Halbstamm"

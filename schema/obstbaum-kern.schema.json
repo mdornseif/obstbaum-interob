@@ -9,13 +9,38 @@
     "Eine URI muss nicht erreichbar sein. Ein Import darf nicht davon abhängen, dass sie sich öffnen lässt.",
     "Eine URI macht Daten nicht öffentlich. Die Seite dahinter darf eine Anmeldung verlangen.",
     "Fehlende Angaben werden weggelassen, nicht als null, 0 oder leerer Text geschrieben.",
-    "Widersprechen sich obstart, obstart_lat und obstart_ids, wird das gemeldet und nicht stillschweigend korrigiert.",
+    "obstart gilt immer. Passt obstart_lat oder obstart_ids nicht dazu, werden sie beim Import nicht übernommen. Nur bei Sonstige bestimmt zuerst obstart_ids, dann obstart_lat die Art. unbekannt bleibt unbekannt.",
+    "Ebenso gilt sorte vor sorte_ids.",
+    "Solche Widersprüche muss ein Import nicht melden. Tut er es doch, dann zusammengefasst und nicht je Baum.",
+    "IDs aus Verzeichnissen bestehen aus Kürzel und Nummer, zum Beispiel wikidata:Q18674606. Die Webadresse steht nicht in der Datei, sie ergibt sich aus der Liste der Verzeichnisse. Bäume, Beobachtungen und Fotos haben dagegen immer eine vollständige URI.",
     "Zusätzliche Felder tragen den Namen ihres Systems voran, zum Beispiel treedoc_position.",
-    "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs stehen durch Leerzeichen getrennt in einer Zelle.",
+    "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs oder IDs stehen durch Leerzeichen getrennt in einer Zelle.",
     "Abgleich: Ist geaendert in der Datei später als im eigenen Bestand, wird der Baum oder das Foto übernommen, sonst nicht. Verglichen werden Zeitpunkte, nicht Texte.",
     "Beobachtungen werden nur ergänzt. Ist die uri schon bekannt, ändert sich nichts. Berichtigt wird mit einer neuen Beobachtung, die in ersetzt auf die alte verweist.",
     "Was in einer Datei fehlt, wird nicht gelöscht. Ein gefällter Baum bekommt den status gerodet."
   ],
+  "x-verzeichnisse": {
+    "wikidata": {
+      "name": "Wikidata",
+      "adresse": "https://www.wikidata.org/wiki/{id}",
+      "beschreibung": "Obstarten und Sorten"
+    },
+    "gbif": {
+      "name": "GBIF",
+      "adresse": "https://www.gbif.org/species/{id}",
+      "beschreibung": "Obstarten"
+    },
+    "eppo": {
+      "name": "EPPO",
+      "adresse": "https://gd.eppo.int/taxon/{id}",
+      "beschreibung": "Obstarten"
+    },
+    "obstdoc": {
+      "name": "obstdoc",
+      "adresse": "https://treedoc.foxel.org/sorten/{id}/",
+      "beschreibung": "Sorten"
+    }
+  },
   "type": "object",
   "required": [
     "type",
@@ -282,7 +307,7 @@
         },
         "obstart_lat": {
           "type": "string",
-          "description": "Botanischer Name ohne Autorenangabe, bei Bedarf mit Unterart.",
+          "description": "Botanischer Name ohne Autorenangabe, bei Bedarf mit Unterart. Bei Widerspruch gilt obstart.",
           "examples": [
             "Prunus domestica subsp. domestica"
           ],
@@ -298,14 +323,14 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^(https?://|urn:)[^\\s]+$"
+            "pattern": "^(wikidata:Q[1-9]\\d*|gbif:\\d+|eppo:[0-9A-Z]{5,7}|obstdoc:[0-9a-z-]+|(?!(wikidata|gbif|eppo|obstdoc|https?|urn):)[a-z][a-z0-9_]*:[^\\s]+)$"
           },
           "uniqueItems": true,
-          "description": "URIs der Obstart in Verzeichnissen. Bevorzugt Wikidata, dazu GBIF und EPPO. Alle bezeichnen dieselbe Obstart. Werte aus der gemeinsamen Liste übernehmen, nicht über den Namen suchen.",
+          "description": "IDs der Obstart in Verzeichnissen, als Kürzel und Nummer. Bevorzugt Wikidata, dazu GBIF und EPPO. Alle bezeichnen dieselbe Obstart. Werte aus der gemeinsamen Liste übernehmen, nicht über den Namen suchen. Bei Widerspruch gilt obstart.",
           "examples": [
             [
-              "http://www.wikidata.org/entity/Q13223298",
-              "https://www.gbif.org/species/6369140"
+              "wikidata:Q13223298",
+              "gbif:6369140"
             ]
           ],
           "x-entsprechung": {
@@ -356,20 +381,20 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^(https?://|urn:)[^\\s]+$"
+            "pattern": "^(wikidata:Q[1-9]\\d*|gbif:\\d+|eppo:[0-9A-Z]{5,7}|obstdoc:[0-9a-z-]+|(?!(wikidata|gbif|eppo|obstdoc|https?|urn):)[a-z][a-z0-9_]*:[^\\s]+)$"
           },
           "uniqueItems": true,
-          "description": "URIs der Sorte in Verzeichnissen, etwa obstdoc oder Wikidata. Alle bezeichnen dieselbe Sorte, nur exakte Treffer. Eine ID macht die Bestimmung nicht sicherer.",
+          "description": "IDs der Sorte in Verzeichnissen, als Kürzel und Nummer, etwa obstdoc oder Wikidata. Alle bezeichnen dieselbe Sorte, nur exakte Treffer. Eine ID macht die Bestimmung nicht sicherer. Bei Widerspruch gilt sorte.",
           "examples": [
             [
-              "https://treedoc.foxel.org/sorten/479w7hfsm8/",
-              "http://www.wikidata.org/entity/Q504565"
+              "obstdoc:479w7hfsm8",
+              "wikidata:Q504565"
             ]
           ],
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "–",
-            "treedoc": "obstdoc_id als URI",
+            "treedoc": "obstdoc_id mit Kürzel obstdoc:",
             "Mundraub": "–"
           }
         },
