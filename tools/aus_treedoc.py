@@ -22,7 +22,8 @@ NACH_LAT = {n.lower(): a for a in ARTEN for n in [a["obstart_lat"], *a["lat_syno
 STAMMFORM = {k: k for k in ("Hochstamm", "Halbstamm", "Heister", "Busch", "Spindel", "Säule")} | {"sonstiges": "Sonstige"}
 MOTIV = {k: k for k in ("Gesamtbaum", "Krone", "Stamm", "Rinde", "Blatt", "Blüte", "Frucht", "Wurzel")}
 MOTIV |= {"Verletzung": "Schaden", "Schädling": "Schaden", "Ernte": "Sonstige", "Typenschild": "Sonstige"}
-SKALA = {"vitalitaet": "Roloff", "fruchtbehang": "Behang TreePhoto"}
+SKALA = {"fruchtbehang": "Behang TreePhoto"}
+UNGEKLAERT = {"vitalitaet"}  # keine vereinbarte Skala, wird nicht übertragen
 
 
 ARCHIV = "https://treedoc.foxel.org/"
@@ -88,7 +89,7 @@ def umwandeln(baeume, ordner, messwerte=(), auswahl=None):
     s = lambda v, i, f: {"type": "FeatureCollection", "format_version": v, **({"inhalt": i} if i else {}), "features": f}
     fotos = [foto(t, p, ordner) for t in baeume for p in t["photos"] if auswahl is None or p["id"] in auswahl]
     platz = {t["id"]: n for n, t in enumerate(baeume)}
-    messwerte = sorted((m for m in messwerte if m["tree_id"] in platz), key=lambda m: (platz[m["tree_id"]], m["measured_at"], m["id"]))
+    messwerte = sorted((m for m in messwerte if m["tree_id"] in platz and m["quantity"] not in UNGEKLAERT), key=lambda m: (platz[m["tree_id"]], m["measured_at"], m["id"]))
     return {"baeume": s("0.1", None, [baum(t) for t in baeume]),
             "beobachtungen": s("0.2", "beobachtungen", [beobachtung(m) for m in messwerte]),
             "fotos": s("0.2", "fotos", fotos)}

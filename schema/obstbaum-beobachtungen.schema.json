@@ -132,14 +132,14 @@
         "merkmal": {
           "type": "string",
           "pattern": "^[a-z][a-z0-9_]*$",
-          "description": "Was beobachtet wurde. Vereinbart sind vitalitaet, jahresphase, fruchtbehang, stammumfang und hoehe. Weitere Merkmale sind erlaubt.",
+          "description": "Was beobachtet wurde. Vereinbart sind jahresphase, fruchtbehang, stammumfang und hoehe. Weitere Merkmale sind erlaubt. Ungeklärt ist die Vitalität: Die Programme bewerten sie nach verschiedenen Skalen, deshalb legt dieser Entwurf dafür noch nichts fest.",
           "examples": [
-            "vitalitaet",
+            "jahresphase",
             "stammumfang"
           ],
           "x-entsprechung": {
-            "Baumbuch": "Feldname, etwa vitalitaet, fruchtbehang",
-            "SEPP": "Beschriftung, etwa RS/Vitalität",
+            "Baumbuch": "Feldname, etwa fruchtbehang",
+            "SEPP": "Beschriftung des Feldes",
             "treedoc": "quantity; beim Foto state für jahresphase",
             "Mundraub": "–"
           },
@@ -150,11 +150,11 @@
           "description": "Die Zahl der Beobachtung, bei Messungen in der angegebenen Einheit, bei Beurteilungen nach der Skala.",
           "examples": [
             94,
-            1
+            3
           ],
           "x-entsprechung": {
-            "Baumbuch": "Zahl oder Ziffer hinter RS",
-            "SEPP": "Ziffer hinter RS",
+            "Baumbuch": "Zahl",
+            "SEPP": "Zahl",
             "treedoc": "value",
             "Mundraub": "–"
           }
@@ -162,10 +162,10 @@
         "stufe": {
           "type": "string",
           "minLength": 1,
-          "description": "Die Beurteilung in Worten. Nötig, wo es keine Zahl gibt (abgestorben) oder die Zahl nicht reicht (−2).",
+          "description": "Die Beurteilung in Worten. Nötig, wo es keine Zahl gibt.",
           "examples": [
-            "nicht beeinträchtigt (vital)",
-            "Vollblüte"
+            "Vollblüte",
+            "viele"
           ],
           "x-entsprechung": {
             "Baumbuch": "Text der Auswahl",
@@ -194,27 +194,21 @@
         "skala": {
           "type": "string",
           "enum": [
-            "RS Jugendphase",
-            "RS ab Ertragsphase",
-            "Roloff",
             "Behang Baumbuch",
             "Behang TreePhoto"
           ],
-          "description": "Nach welcher Skala beurteilt wurde. Pflicht bei vitalitaet und fruchtbehang, denn dieselbe Zahl bedeutet je nach Skala Verschiedenes. Für neue Vitalitätsangaben gelten die RS-Skalen von SEPP. Werte werden nicht zwischen Skalen umgerechnet.",
+          "description": "Nach welcher Skala beurteilt wurde. Pflicht bei fruchtbehang, denn dieselbe Angabe bedeutet je nach Skala Verschiedenes. Werte werden nicht zwischen Skalen umgerechnet.",
           "examples": [
-            "RS ab Ertragsphase"
+            "Behang TreePhoto"
           ],
           "x-werte": {
-            "RS Jugendphase": "2 nicht beeinträchtigt (vital), 1 gering, 0 deutlich, −1 erheblich beeinträchtigt (vergreist), −2 erheblich beeinträchtigt. Hoch ist gut",
-            "RS ab Ertragsphase": "2 sehr vital, 1 nicht beeinträchtigt (vital), 0 gering, −1 deutlich, −2 erheblich beeinträchtigt. Bei −2 sagt stufe, ob abbauend oder mit Sekundärkronenbildung. Hoch ist gut",
-            "Roloff": "0 Exploration (vital), 1 Degeneration, 2 Stagnation, 3 Resignation. Niedrig ist gut",
             "Behang Baumbuch": "Nur stufe: keine, Früchte vorhanden, wenig, mäßig, viele, sehr viele",
             "Behang TreePhoto": "0 kein Behang, 1 schwach, 2 mittel, 3 stark, 4 Vollbehang"
           },
           "x-entsprechung": {
-            "Baumbuch": "variante jugend oder ertrag",
-            "SEPP": "Abschnitt Jugendphase oder ab Ertragsphase",
-            "treedoc": "bisher Roloff, Umstellung auf RS geplant",
+            "Baumbuch": "immer Behang Baumbuch",
+            "SEPP": "nicht bekannt",
+            "treedoc": "immer Behang TreePhoto",
             "Mundraub": "–"
           }
         },
@@ -318,32 +312,6 @@
         }
       },
       "allOf": [
-        {
-          "if": {
-            "required": [
-              "merkmal"
-            ],
-            "properties": {
-              "merkmal": {
-                "const": "vitalitaet"
-              }
-            }
-          },
-          "then": {
-            "required": [
-              "skala"
-            ],
-            "properties": {
-              "skala": {
-                "enum": [
-                  "RS Jugendphase",
-                  "RS ab Ertragsphase",
-                  "Roloff"
-                ]
-              }
-            }
-          }
-        },
         {
           "if": {
             "required": [

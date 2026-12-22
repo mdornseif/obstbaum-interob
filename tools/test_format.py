@@ -132,12 +132,12 @@ class Verlauf(unittest.TestCase):
             self.assertEqual(v.pruefe_paket(p), ([], []))
 
     def test_beobachtungen(self):
-        for f in ({"merkmal": "vitalitaet", "stufe": "abgestorben", "skala": "RS ab Ertragsphase"},
+        for f in ({"merkmal": "fruchtbehang", "stufe": "viele", "skala": "Behang Baumbuch"},
                   {"merkmal": "hoehe", "wert": 6.5, "einheit": "m"}, {"merkmal": "rindenfeuchte", "wert": 17},
                   {"merkmal": "hoehe", "wert": 6, "einheit": "m", "zeitpunkt": "2026-03-02"}):
             self.assertEqual(self.eintrag(**f), [], f)
-        for f in ({"merkmal": "vitalitaet", "wert": 1}, {"merkmal": "hoehe"}, {"merkmal": "hoehe", "wert": 650, "einheit": "cm"},
-                  {"merkmal": "vitalitaet", "wert": 1, "skala": "Behang TreePhoto"}, {"merkmal": "jahresphase", "stufe": "krank"},
+        for f in ({"merkmal": "fruchtbehang", "wert": 1}, {"merkmal": "hoehe"}, {"merkmal": "hoehe", "wert": 650, "einheit": "cm"},
+                  {"merkmal": "fruchtbehang", "wert": 1, "skala": "Roloff"}, {"merkmal": "jahresphase", "stufe": "krank"},
                   {"merkmal": "hoehe", "wert": 6, "einheit": "m", "zeitpunkt": "24.4.2026"}):
             self.assertTrue(self.eintrag(**f), f)
 

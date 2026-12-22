@@ -31,7 +31,7 @@ FARBEN = {"Apfel": "#d7301f", "Birne": "#9dbb2f", "Quitte": "#e6c700", "Mispel":
           "Mirabelle": "#f2a900", "Reneklode": "#7fae7f", "Speierling": "#c77c48", "Eberesche": "#f0592a"}
 # Auf diesen Farben ist weiße Schrift schlecht lesbar.
 HELL = ("Birne", "Quitte", "Mirabelle", "Reneklode")
-MERKMALE = {"vitalitaet": "Vitalität", "jahresphase": "Jahresphase", "fruchtbehang": "Fruchtbehang", "stammumfang": "Stammumfang",
+MERKMALE = {"jahresphase": "Jahresphase", "fruchtbehang": "Fruchtbehang", "stammumfang": "Stammumfang",
             "hoehe": "Höhe", "bhd": "Brusthöhendurchmesser", "kronendurchmesser": "Kronendurchmesser", "stammlaenge": "Stammlänge",
             "kronenansatz": "Kronenansatz", "jahrestrieb": "Jahrestrieb", "ernte_liter": "Ernte (Liter)", "ernte_kilo": "Ernte (kg)",
             "totholzanteil": "Totholzanteil"}
