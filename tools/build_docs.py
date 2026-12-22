@@ -87,6 +87,8 @@ pre{overflow-x:auto;background:var(--soft);padding:16px;font-size:14px;line-heig
 @media(max-width:600px){table,tbody{display:block}thead{display:none}tr{display:block;padding-block:10px;border-bottom:1px solid var(--line)}th,td{display:block;border:0;padding:2px 0}}"""
 
 
+CSS_ENTWURF = """.entwurf{background:#ffd400;color:#000;border:4px solid #b00000;padding:1rem;font:600 1.1rem/1.4 system-ui,sans-serif}.entwurf strong{display:block;font-size:2rem;letter-spacing:.12em;color:#b00000}"""
+
 KOPF = """<meta name="claude:search" content="Technische Dokumentation eines Austauschformats für Obstbäume auf Basis von GeoJSON. Man schlägt Felder, erlaubte Werte, Obstarten mit Kennungen und ein vollständiges Beispiel nach. Schema-Referenz in Grün, aus einem JSON-Schema erzeugt.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">"""
 
@@ -127,18 +129,19 @@ def build(schlicht=False):
         + (f"<br><span class='mut'>auch {h(', '.join(a['lat_synonyme']))}</span>" if a["lat_synonyme"] else "")
         + f"</td><td>{h(', '.join(a['weitere_namen']))}</td><td>{'<br>'.join(map(link, a['obstart_ids']))}</td></tr>" for a in arten)
     if schlicht:
-        kopf = f"<style>{CSS_SCHLICHT}</style>"
+        kopf = f"<style>{CSS_SCHLICHT}{CSS_ENTWURF}</style>"
         dateien = "<p>Dateien: " + ", ".join(
             f"<a href='{p.rsplit('/', 1)[-1]}'>{n}</a>" for p, n in DATEIEN.items()
         ) + f". <a href='{REPO}'>Quellen auf GitHub</a>.</p>"
     else:
-        kopf, dateien = KOPF + f"\n<style>{CSS}</style>", ""
+        kopf, dateien = KOPF + f"\n<style>{CSS}{CSS_ENTWURF}</style>", ""
     return f"""<!DOCTYPE html>
 <!-- Automatisch erzeugt von tools/build_docs.py. Nicht von Hand ändern. -->
 <html lang="de"><head><meta charset="utf-8"><title>{h(s['title'])}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {kopf}</head><body>
-<header><h1>{h(s['title'])}</h1><p>{h(s['description'])}</p><p>{h(s['x-stand'])}</p>{dateien}</header>
+<div class="entwurf" role="note"><strong>ENTWURF</strong> {h(s['x-stand'])}</div>
+<header><h1>{h(s['title'])}</h1><p>{h(s['description'])}</p>{dateien}</header>
 <section><h2>Einfaches Beispiel</h2><p>Ein Baum, nur mit den Pflichtangaben. Die Bäume in beiden Beispielen sind erfunden.</p><pre>{h(einfach)}</pre></section>
 <section><h2>Komplexes Beispiel</h2><p>Drei Bäume: ein Apfelbaum mit allen Feldern, sein gerodeter Vorgänger und eine Zwetschge mit unbestimmter Sorte aus einer anderen App.</p><pre>{h(komplex)}</pre></section>
 <section class="soft"><h2>Felder im Überblick</h2><p><b>Pflicht:</b> {', '.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k in pf)}, dazu der Standort.</p>

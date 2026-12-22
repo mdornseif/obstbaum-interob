@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Obstbaum-Austauschformat, Kern",
+  "title": "ENTWURF: Obstbaum-Austauschformat, Kern",
   "description": "Ein Profil von GeoJSON (RFC 7946) für den Austausch von Obstbäumen zwischen Apps. Es überträgt den aktuellen Stand der Stammdaten. Pflege, Bonituren, Messungen, Fotos und Flächen gehören nicht zum Kern.",
-  "x-stand": "Entwurf 0.1",
+  "x-stand": "Entwurf 0.1. Noch nicht stabil: Felder, Werte und Regeln können sich jederzeit ändern. Bitte noch nicht in Apps einbauen.",
   "x-regeln": [
     "id und properties.uri sind zeichengenau gleich. Jede URI kommt in einer Datei nur einmal vor.",
     "Fremde URIs und unbekannte zusätzliche Felder werden beim Import bewahrt und wieder ausgegeben. Geht das nicht, meldet die App den Verlust.",

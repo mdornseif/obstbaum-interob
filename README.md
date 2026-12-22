@@ -1,4 +1,7 @@
-# Interoperabilität von Obstbaum-Apps
+# ⚠️ ENTWURF: Interoperabilität von Obstbaum-Apps
+
+> [!CAUTION]
+> **Dies ist ein ENTWURF (0.1).** Noch nicht stabil: Felder, Werte und Regeln können sich jederzeit ändern. Bitte noch nicht in Apps einbauen.
 
 Webseite des Formats: <https://mdornseif.github.io/obstbaum-interob/>, wird bei jedem Push auf `main` neu erzeugt.
 

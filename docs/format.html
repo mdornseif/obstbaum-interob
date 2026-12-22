@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- Automatisch erzeugt von tools/build_docs.py. Nicht von Hand ändern. -->
-<html lang="de"><head><meta charset="utf-8"><title>Obstbaum-Austauschformat, Kern</title>
+<html lang="de"><head><meta charset="utf-8"><title>ENTWURF: Obstbaum-Austauschformat, Kern</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="claude:search" content="Technische Dokumentation eines Austauschformats für Obstbäume auf Basis von GeoJSON. Man schlägt Felder, erlaubte Werte, Obstarten mit Kennungen und ein vollständiges Beispiel nach. Schema-Referenz in Grün, aus einem JSON-Schema erzeugt.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -14,8 +14,9 @@ a{color:inherit}code{font-size:.9em;overflow-wrap:anywhere}article{padding-block
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:10px 0}dd{margin:0}
 table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
 pre{overflow-x:auto;background:var(--soft);padding:16px;font-size:14px;line-height:1.45}.liste{columns:2 240px}.liste a{display:inline-block;padding-block:5px}
-@media(max-width:600px){table,tbody{display:block}thead{display:none}tr{display:block;padding-block:10px;border-bottom:1px solid var(--line)}th,td{display:block;border:0;padding:2px 0}}</style></head><body>
-<header><h1>Obstbaum-Austauschformat, Kern</h1><p>Ein Profil von GeoJSON (RFC 7946) für den Austausch von Obstbäumen zwischen Apps. Es überträgt den aktuellen Stand der Stammdaten. Pflege, Bonituren, Messungen, Fotos und Flächen gehören nicht zum Kern.</p><p>Entwurf 0.1</p></header>
+@media(max-width:600px){table,tbody{display:block}thead{display:none}tr{display:block;padding-block:10px;border-bottom:1px solid var(--line)}th,td{display:block;border:0;padding:2px 0}}.entwurf{background:#ffd400;color:#000;border:4px solid #b00000;padding:1rem;font:600 1.1rem/1.4 system-ui,sans-serif}.entwurf strong{display:block;font-size:2rem;letter-spacing:.12em;color:#b00000}</style></head><body>
+<div class="entwurf" role="note"><strong>ENTWURF</strong> Entwurf 0.1. Noch nicht stabil: Felder, Werte und Regeln können sich jederzeit ändern. Bitte noch nicht in Apps einbauen.</div>
+<header><h1>ENTWURF: Obstbaum-Austauschformat, Kern</h1><p>Ein Profil von GeoJSON (RFC 7946) für den Austausch von Obstbäumen zwischen Apps. Es überträgt den aktuellen Stand der Stammdaten. Pflege, Bonituren, Messungen, Fotos und Flächen gehören nicht zum Kern.</p></header>
 <section><h2>Einfaches Beispiel</h2><p>Ein Baum, nur mit den Pflichtangaben. Die Bäume in beiden Beispielen sind erfunden.</p><pre>{
   &quot;type&quot;: &quot;FeatureCollection&quot;,
   &quot;format_version&quot;: &quot;0.1&quot;,
@@ -128,9 +129,9 @@ pre{overflow-x:auto;background:var(--soft);padding:16px;font-size:14px;line-heig
 <p>Dazu kommen <code>Sonstige</code> für nicht aufgeführte Arten und <code>unbekannt</code>.</p></section>
 <section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema anzeigen</summary><pre>{
   &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
-  &quot;title&quot;: &quot;Obstbaum-Austauschformat, Kern&quot;,
+  &quot;title&quot;: &quot;ENTWURF: Obstbaum-Austauschformat, Kern&quot;,
   &quot;description&quot;: &quot;Ein Profil von GeoJSON (RFC 7946) für den Austausch von Obstbäumen zwischen Apps. Es überträgt den aktuellen Stand der Stammdaten. Pflege, Bonituren, Messungen, Fotos und Flächen gehören nicht zum Kern.&quot;,
-  &quot;x-stand&quot;: &quot;Entwurf 0.1&quot;,
+  &quot;x-stand&quot;: &quot;Entwurf 0.1. Noch nicht stabil: Felder, Werte und Regeln können sich jederzeit ändern. Bitte noch nicht in Apps einbauen.&quot;,
   &quot;x-regeln&quot;: [
     &quot;id und properties.uri sind zeichengenau gleich. Jede URI kommt in einer Datei nur einmal vor.&quot;,
     &quot;Fremde URIs und unbekannte zusätzliche Felder werden beim Import bewahrt und wieder ausgegeben. Geht das nicht, meldet die App den Verlust.&quot;,
