@@ -1,0 +1,68 @@
+{
+  "id": "abc123",
+  "saved_at": "2026-04-24T16:00:00Z",
+  "session_id": "treephoto/20260424152000/",
+  "cluster_id": 0,
+  "cluster_type": "treephoto.app",
+  "confidence": "green",
+  "sorte": "Schöner aus Boskoop",
+  "standort": "Beispielwiese",
+  "loc_name": "017",
+  "position": "A02",
+  "obstdoc_id": "479w7hfsm8",
+  "pflanzjahr": 1998,
+  "baumform": "Hochstamm",
+  "unterlage": "Sämling",
+  "species": "Malus domestica",
+  "species_de": "Kultur-Apfel",
+  "vorgaenger_tree_id": "xyz789",
+  "estimate": {
+    "lat": 51.1131,
+    "lon": 7.1415,
+    "error_m": 2.5,
+    "rays": 2,
+    "altitude": 212.0
+  },
+  "location": {
+    "lat": 51.1131,
+    "lon": 7.1415,
+    "source": "estimate"
+  },
+  "photos": [
+    {
+      "id": "f1a001",
+      "key": "treephoto/20260424152000/f1a001.jpg",
+      "store_key": "store/abc123/f1a001.jpg",
+      "lat": 51.11303,
+      "lon": 7.14162,
+      "compass_deg": 212.0,
+      "timestamp": "2026-04-24T15:20:00+02:00",
+      "gps_horiz_err_m": 4.7,
+      "source": "treephoto",
+      "topic": "Gesamtbaum",
+      "width": 640,
+      "height": 480,
+      "creator": "muster",
+      "generator": "TreePhoto/1.7.1",
+      "state": "Vollblüte",
+      "quality": 3
+    },
+    {
+      "id": "f1a002",
+      "key": "treephoto/20260424152000/f1a002.jpg",
+      "store_key": "store/abc123/f1a002.jpg",
+      "lat": 51.11303,
+      "lon": 7.14162,
+      "compass_deg": 212.0,
+      "timestamp": "2026-04-24T15:22:00+02:00",
+      "gps_horiz_err_m": 4.7,
+      "source": "treephoto",
+      "topic": "Rinde",
+      "width": 640,
+      "height": 480,
+      "creator": "muster",
+      "generator": "TreePhoto/1.7.1",
+      "description": "Alte Schnittwunde, überwallt"
+    }
+  ]
+}

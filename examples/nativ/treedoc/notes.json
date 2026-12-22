@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "topic": "Schnitt",
+    "description": "Krone ausgelichtet, Fruchtholz verjüngt.",
+    "observed_at": "2026-03-02T00:00:00+01:00",
+    "status": "done",
+    "created_at": "2026-03-02T18:00:00Z",
+    "updated_at": "2026-03-02T18:00:00Z",
+    "tree_id": "abc123",
+    "created_by": "muster",
+    "tree_name": "Schöner aus Boskoop",
+    "lat": 51.1131,
+    "lon": 7.1415
+  }
+]

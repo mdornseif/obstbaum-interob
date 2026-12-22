@@ -6,11 +6,16 @@
 """Tests für Schema, Listen und Dokumentation: uv run tools/test_format.py"""
 import copy
 import json
+import pathlib
+import shutil
+import sqlite3
+import tempfile
 import unittest
 
 from jsonschema import Draft202012Validator
 
 import build_docs
+import gpkg
 import validate as v
 
 BSP = json.loads((v.ROOT / "examples/beispiel.geojson").read_text("utf-8"))
@@ -73,6 +78,99 @@ class Format(unittest.TestCase):
 
     def test_dokumentation_aktuell(self):
         self.assertEqual(build_docs.OUT.read_text("utf-8"), build_docs.build())
+
+
+
+PAKET = v.ROOT / "examples/verlauf"
+
+
+class Verlauf(unittest.TestCase):
+    def eintrag(self, **felder):
+        d = json.loads((PAKET / "beobachtungen.geojson").read_text("utf-8"))
+        f = d["features"][0]
+        f["properties"] = {k: f["properties"][k] for k in ("uri", "baum")} | {"zeitpunkt": "2026"} | felder
+        d["features"] = [f]
+        return v.pruefe(d)[0]
+
+    def test_paket(self):
+        self.assertEqual(v.pruefe_paket(PAKET), ([], []))
+
+    def test_beobachtungen(self):
+        for f in ({"merkmal": "vitalitaet", "stufe": "abgestorben", "skala": "RS ab Ertragsphase"},
+                  {"merkmal": "hoehe", "wert": 6.5, "einheit": "m"}, {"merkmal": "rindenfeuchte", "wert": 17},
+                  {"merkmal": "hoehe", "wert": 6, "einheit": "m", "zeitpunkt": "2026-03-02"}):
+            self.assertEqual(self.eintrag(**f), [], f)
+        for f in ({"merkmal": "vitalitaet", "wert": 1}, {"merkmal": "hoehe"}, {"merkmal": "hoehe", "wert": 650, "einheit": "cm"},
+                  {"merkmal": "vitalitaet", "wert": 1, "skala": "Behang TreePhoto"}, {"merkmal": "jahresphase", "stufe": "krank"},
+                  {"merkmal": "hoehe", "wert": 6, "einheit": "m", "zeitpunkt": "24.4.2026"}):
+            self.assertTrue(self.eintrag(**f), f)
+
+    def test_schemabeispiele_gueltig(self):
+        for s in v.VERLAUF.values():
+            Draft202012Validator.check_schema(s)
+            for k, f in s["$defs"]["angaben"]["properties"].items():
+                for e in f["examples"]:
+                    self.assertTrue(Draft202012Validator(f).is_valid(e), k)
+
+    def test_beschaedigtes_foto(self):
+        with tempfile.TemporaryDirectory() as t:
+            shutil.copytree(PAKET, t, dirs_exist_ok=True)
+            (pathlib.Path(t) / "fotos/5b1f0c52.jpg").write_bytes(b"x")
+            (pathlib.Path(t) / "fotos/9a7e2d14.jpg").unlink()
+            self.assertEqual(len(v.pruefe_paket(t)[0]), 2)
+
+    def test_native_beispiele_lesbar(self):
+        n = v.ROOT / "examples/nativ"
+        for p in [*n.rglob("*.json"), *n.rglob("*.geojson")]:
+            json.loads(p.read_text("utf-8"))
+
+
+class GeoPackage(unittest.TestCase):
+    def setUp(self):
+        t = tempfile.TemporaryDirectory()
+        self.addCleanup(t.cleanup)
+        self.ordner = pathlib.Path(t.name)
+        for n in gpkg.TEILE:
+            shutil.copy(PAKET / f"{n}.geojson", self.ordner)
+        self.datei = gpkg.hin(self.ordner)
+        self.db = sqlite3.connect(self.datei)
+        self.addCleanup(self.db.close)
+
+    def stand(self):
+        self.db.commit()
+        d = gpkg.lesen(self.datei)
+        for x in d.values():
+            self.assertEqual(v.pruefe(x)[0], [])
+        return {n: [f["properties"] for f in x["features"]] for n, x in d.items()}
+
+    def test_hin_und_zurueck_verlustfrei(self):
+        self.assertEqual(gpkg.lesen(self.datei), {n: json.loads((PAKET / f"{n}.geojson").read_text("utf-8")) for n in gpkg.TEILE})
+
+    def test_mitgelieferte_datei_aktuell(self):
+        self.assertEqual(gpkg.lesen(PAKET / "obstbaum.gpkg"), gpkg.lesen(self.datei))
+
+    def test_aenderung_stempelt_nur_diesen_baum(self):
+        vor = self.stand()["baeume"]
+        self.db.execute("UPDATE baeume SET sorte='Hauszwetschge', sorte_bestimmung='vermutet' WHERE fid=3")
+        nach = self.stand()["baeume"]
+        self.assertGreater(nach[2]["geaendert"], vor[2]["geaendert"])
+        self.assertEqual((nach[0], nach[1], nach[3]), (vor[0], vor[1], vor[3]))
+
+    def test_neuer_baum_und_beobachtung(self):
+        self.db.execute("INSERT INTO baeume(geom) VALUES(?)", (gpkg.punkt([7.142, 51.113]),))
+        b = self.stand()["baeume"][-1]
+        self.assertRegex(b["uri"], "^urn:uuid:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$")
+        self.assertEqual((b["status"], b["obstart"]), ("stehend", "unbekannt"))
+        self.db.execute("INSERT INTO beobachtungen(baum,merkmal,wert,einheit) VALUES(?,'hoehe',2.5,'m')", (b["uri"],))
+        self.assertEqual(self.stand()["beobachtungen"][-1]["wert"], 2.5)
+        self.assertEqual(self.db.execute("SELECT count(*) FROM verlauf_karte WHERE baum=? AND zeit_utc IS NOT NULL", (b["uri"],)).fetchone(), (1,))
+
+    def test_beobachtung_bleibt_fest(self):
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute("UPDATE beobachtungen SET wert=1 WHERE fid=4")
+
+    def test_karte_ohne_ersetzte(self):
+        self.assertEqual(self.db.execute("SELECT wert FROM verlauf_karte WHERE merkmal='stammumfang'").fetchall(), [(94,)])
 
 
 if __name__ == "__main__":

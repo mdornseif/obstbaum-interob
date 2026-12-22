@@ -28,7 +28,7 @@ jobs:
       - name: Prüfen
         run: |
           uv run tools/test_format.py
-          uv run tools/validate.py examples/beispiel.geojson
+          uv run tools/validate.py examples/beispiel.geojson examples/verlauf
       - name: Webseite erzeugen
         run: python3 tools/build_docs.py --site _site
       - uses: actions/upload-pages-artifact@v5.0.1

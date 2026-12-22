@@ -11,7 +11,10 @@
     "Fehlende Angaben werden weggelassen, nicht als null, 0 oder leerer Text geschrieben.",
     "Widersprechen sich obstart, obstart_lat und obstart_ids, wird das gemeldet und nicht stillschweigend korrigiert.",
     "Zusätzliche Felder tragen den Namen ihres Systems voran, zum Beispiel treedoc_position.",
-    "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs stehen durch Leerzeichen getrennt in einer Zelle."
+    "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs stehen durch Leerzeichen getrennt in einer Zelle.",
+    "Abgleich: Ist geaendert in der Datei später als im eigenen Bestand, wird der Baum oder das Foto übernommen, sonst nicht. Verglichen werden Zeitpunkte, nicht Texte.",
+    "Beobachtungen werden nur ergänzt. Ist die uri schon bekannt, ändert sich nichts. Berichtigt wird mit einer neuen Beobachtung, die in ersetzt auf die alte verweist.",
+    "Was in einer Datei fehlt, wird nicht gelöscht. Ein gefällter Baum bekommt den status gerodet."
   ],
   "type": "object",
   "required": [

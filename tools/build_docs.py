@@ -57,8 +57,8 @@ def huelle(o):
     return f"<table>{rows}</table>"
 
 
-def feld(k, f, pflicht):
-    p = f"<article id='feld-{h(k)}'><h3><code>{h(k)}</code> <span class='{'pf' if pflicht else 'op'}'>{'Pflicht' if pflicht else 'optional'}</span></h3>"
+def feld(k, f, pflicht, vor=""):
+    p = f"<article id='feld-{vor}{h(k)}'><h3><code>{h(k)}</code> <span class='{'pf' if pflicht else 'op'}'>{'Pflicht' if pflicht else 'optional'}</span></h3>"
     g = grenzen(f)
     p += f"<p class='mut'>{typ(f)}{', ' + g if g else ''}</p><p>{h(f['description'])}</p>"
     if "enum" in f:
@@ -102,10 +102,40 @@ dt{font-weight:600}dd{margin:0 0 .4rem}
 @media(max-width:600px){table,tbody,tr,th,td{display:block}thead{display:none}th,td{border:0;padding:.1rem 0}tr{padding:.6rem 0;border-bottom:1px solid #8886}}"""
 
 DATEIEN = {"schema/obstbaum-kern.schema.json": "JSON-Schema",
+           "schema/obstbaum-beobachtungen.schema.json": "Schema Beobachtungen",
+           "schema/obstbaum-fotos.schema.json": "Schema Fotos",
            "data/obstarten.json": "Liste der Obstarten",
            "examples/einfach.geojson": "einfaches Beispiel",
            "examples/beispiel.geojson": "komplexes Beispiel"}
 REPO = "https://github.com/mdornseif/obstbaum-interob"
+
+
+
+def merkmale(regeln):
+    """Tabelle der vereinbarten Merkmale aus den if/then-Regeln."""
+    z = ""
+    for r in regeln:
+        m, d = r["if"]["properties"]["merkmal"]["const"], r["then"]
+        w = [f"<code>{h(k)}</code>: " + ", ".join(h(x) for x in f.get("enum", [f.get("const")]))
+             for k, f in d["properties"].items() if "enum" in f or "const" in f]
+        z += f"<tr><th><code>{h(m)}</code></th><td>{', '.join(f'<code>{h(k)}</code>' for k in d['required'])}</td><td>{'<br>'.join(w)}</td></tr>"
+    return f"<table><thead><tr><th>Merkmal</th><th>Zusätzlich Pflicht</th><th>Erlaubte Werte</th></tr></thead><tbody>{z}</tbody></table>"
+
+
+def verlauf():
+    t = """<section class="soft" id="verlauf"><h2>Verlauf</h2><p>Der Kern sagt, was ein Baum ist. Der Verlauf sagt, was an ihm wann beobachtet wurde.
+Er steht in eigenen Dateien neben den Bäumen: <code>baeume.geojson</code>, <code>beobachtungen.geojson</code>, <code>fotos.geojson</code> und der Ordner <code>fotos/</code>, zusammen als ZIP.
+Alle Dateien sind flache Tabellen und über URIs verbunden. Wer nur Bäume braucht, liest nur die erste.</p></section>"""
+    for n in ("beobachtungen", "fotos"):
+        s = load(f"schema/obstbaum-{n}.schema.json")
+        a, bsp = s["$defs"]["angaben"], load(f"examples/verlauf/{n}.geojson")["features"][0]
+        pf = set(a["required"])
+        t += f"<section id='{n}'><h2>{n.capitalize()}</h2><p>{h(s['description'])}</p><p>{h(a['description'])}</p>"
+        t += f"<p>Beispiel für einen Eintrag:</p><pre>{h(json.dumps(bsp, ensure_ascii=False, indent=2))}</pre>"
+        if "allOf" in a:
+            t += "<h3>Vereinbarte Merkmale</h3>" + merkmale(a["allOf"]) + "<p>Jede Beobachtung hat <code>wert</code> oder <code>stufe</code> oder beides.</p>"
+        t += "".join(feld(k, f, k in pf, n + "-") for k, f in sorted(a["properties"].items(), key=lambda x: x[0] not in pf)) + "</section>"
+    return t
 
 
 def build(schlicht=False):
@@ -151,7 +181,8 @@ def build(schlicht=False):
 <section><h2>{h(ang['title'])}</h2><p>{h(ang['description'])} Unter jedem Feld steht, was ihm in den Apps entspricht.</p>{''.join(feld(k, ang['properties'][k], k in pf) for k in keys)}</section>
 <section class="soft" id="obstarten"><h2>Obstarten</h2><table><thead><tr><th>Name</th><th>Botanisch</th><th>Weitere Namen</th><th>Kennungen</th></tr></thead><tbody>{art}</tbody></table>
 <p>Dazu kommen <code>Sonstige</code> für nicht aufgeführte Arten und <code>unbekannt</code>.</p></section>
-<section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema anzeigen</summary><pre>{h(json.dumps(s, ensure_ascii=False, indent=2))}</pre></details></section>
+{verlauf()}
+<section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema des Kerns anzeigen</summary><pre>{h(json.dumps(s, ensure_ascii=False, indent=2))}</pre></details></section>
 </body></html>
 """
 

@@ -1,0 +1,103 @@
+{
+  "type": "FeatureCollection",
+  "format_version": "0.1",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/abc123/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1415,
+          51.1131
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/abc123/",
+        "gleicher_baum": [
+          "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
+        ],
+        "vorgaenger": "https://treedoc.foxel.org/store/xyz789/",
+        "baumnummer": "017",
+        "status": "stehend",
+        "geaendert": "2026-10-03T12:20:00Z",
+        "lage_genauigkeit_m": 2.5,
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "sorte": "Schöner aus Boskoop",
+        "sorte_bestimmung": "gesichert",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/479w7hfsm8/",
+          "http://www.wikidata.org/entity/Q504565"
+        ],
+        "pflanzjahr": 1998,
+        "stammform": "Hochstamm",
+        "treedoc_position": "A02"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/xyz789/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1415,
+          51.1131
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/xyz789/",
+        "status": "gerodet",
+        "geaendert": "1998-03-01T00:00:00Z",
+        "obstart": "Apfel"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:0b9d7a52-61c4-4f0e-8a37-5d2c9e1f7b60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1421,
+          51.1134
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:0b9d7a52-61c4-4f0e-8a37-5d2c9e1f7b60",
+        "baumnummer": "2",
+        "status": "stehend",
+        "geaendert": "2026-03-02T10:20:00Z",
+        "lage_genauigkeit_m": 4,
+        "obstart": "Zwetschge",
+        "sorte_bestimmung": "unbestimmt",
+        "stammform": "Halbstamm"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/def456/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1418,
+          51.1129
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/def456/",
+        "gleicher_baum": [
+          "urn:uuid:c1d5a9f3-28e7-4a6b-b0c4-91e2f7a3d608"
+        ],
+        "baumnummer": "018",
+        "status": "stehend",
+        "geaendert": "2026-03-02T11:00:00Z",
+        "lage_genauigkeit_m": 3,
+        "obstart": "Birne",
+        "sorte": "Gute Graue",
+        "sorte_bestimmung": "vermutet",
+        "pflanzjahr": 2023,
+        "stammform": "Hochstamm"
+      }
+    }
+  ]
+}

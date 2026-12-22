@@ -1,0 +1,4 @@
+﻿id;loc_name;position;name;sorte;species;pflanzjahr;baumform;unterlage;status;gerodet_am;photo_count;last_photo_at;lat;lon;neigung_prozent;exposition_kurs;osm_id;confidence;url
+abc123;017;A02;Schöner aus Boskoop;Schöner aus Boskoop;Malus domestica;1998;Hochstamm;Sämling;aktiv;;2;2026-04-24T15:20:00+02:00;51,1131;7,1415;12,4;225;;green;https://treedoc.schnittsyndikat.de/tree/abc123/
+xyz789;017 alt;;Malus domestica;;Malus domestica;;;;gerodet;1998-03-01;0;;51,1131;7,1415;;;;yellow;https://treedoc.schnittsyndikat.de/tree/xyz789/
+def456;018;A03;Gute Graue;Gute Graue;Pyrus communis;2023;Hochstamm;;aktiv;;0;;51,1129;7,1418;;;;green;https://treedoc.schnittsyndikat.de/tree/def456/
