@@ -12,6 +12,7 @@ Webseite: <https://mdornseif.github.io/obstbaum-interob/> mit Problem und Vergle
 - `examples/echt/`: **echte Daten** der Streuobstwiese der Naturschule Aggerbogen, als Export aus treedoc, im Austauschformat und als Projekt für QGIS und QField
 - `examples/synthetisch/`: **erfundene Daten**, jede Datei oder ihr Ordner trägt `SYNTHETISCH` im Namen: einfaches und komplexes Beispiel, Verlauf, eigene Formate der Programme
 - `docs/format.html`: Dokumentation, automatisch erzeugt, nicht von Hand ändern
+- `docs/anpassungen.html`: was in den Programmen schon angeglichen wurde, von Hand geschrieben
 - `docs/index.html`: Startseite der Webseite, von Hand geschrieben: Problem und Vergleich von Mundraub, Baumbuch, SEPP, Erhalternetzwerk und treedoc
 
 ```bash

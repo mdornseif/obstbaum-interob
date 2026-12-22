@@ -202,7 +202,8 @@ def build(schlicht=False):
 
 def site(ziel):
     ziel.mkdir(parents=True, exist_ok=True)
-    shutil.copy(ROOT / "docs/index.html", ziel)  # Startseite, von Hand geschrieben
+    for n in ("index.html", "anpassungen.html"):  # von Hand geschrieben
+        shutil.copy(ROOT / "docs" / n, ziel)
     (ziel / "format.html").write_text(build(schlicht=True), "utf-8")
     for p in DATEIEN:
         shutil.copy(ROOT / p, ziel)
