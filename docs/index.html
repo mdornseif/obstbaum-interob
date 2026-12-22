@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Obstbaumdaten austauschen</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Warum sich Daten über Obstbäume kaum zwischen Mundraub, Baumbuch, SEPP, Erhalternetzwerk und treedoc austauschen lassen: Formate, Felder und Konflikte im Vergleich.">
+<style>:root{color-scheme:light dark}
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 system-ui,sans-serif}
+h1,h2,h3{line-height:1.25;text-wrap:balance}h2{margin-top:3rem}h3{margin-top:2rem}
+.vor{font-size:1.15rem}code{overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.4rem .8rem .4rem 0;border-bottom:1px solid #8886}
+details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;font-weight:600}
+@media(min-width:80rem){.breit{width:74rem;margin-left:-14rem}}
+@media(max-width:47.99rem){table,tbody,tr,th,td{display:block}thead{display:none}th,td{border:0;padding:.1rem 0}tr{padding:.7rem 0;border-bottom:1px solid #8886}td::before{content:attr(data-l) ": ";font-weight:600}}
+</style></head><body>
+<header><h1>Obstbaumdaten austauschen</h1>
+<p class="vor">Wer Obstbäume erfasst, notiert überall dasselbe: wo der Baum steht, welche Sorte es ist, wann er gepflanzt wurde und wie es ihm geht. Trotzdem kann kaum ein Programm lesen, was ein anderes geschrieben hat.</p></header>
+
+<section id="problem"><h2>Das Problem</h2>
+<p>Ein Beispiel: Man liest eine Baumliste aus treedoc ins Baumbuch ein. Das Baumbuch nimmt die Datei an. Danach</p>
+<ul><li>ist jeder Apfelbaum ein Baum der Obstart „Sonstige“,</li>
+<li>sind Baumnummer, Stammform und Unterlage weg,</li>
+<li>gilt jede Sorte nur noch als Vermutung,</li>
+<li>stehen gerodete Bäume wieder auf der Wiese.</li></ul>
+<p>Eine Fehlermeldung gibt es dafür nicht. So ergibt es sich aus dem Programmcode des Imports.</p>
+<p>Deshalb wird abgetippt, doppelt gepflegt oder gar nicht geteilt. Wer das Programm wechselt, verliert einen Teil der Geschichte seiner Bäume. Und wer eine seltene Sorte sucht, müsste in jedem Bestand einzeln nachsehen.</p></section>
+
+<section id="programme"><h2>Fünf Programme, fünf Zwecke</h2>
+<table><thead><tr><th scope="col">Programm</th><th scope="col">Wofür</th><th scope="col">Daten hinein</th><th scope="col">Daten heraus</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://mundraub.org/map">Mundraub</a></th><td data-l="Wofür">Öffentliche Karte erntbarer Fundorte, auch Sträucher und Kräuter</td><td data-l="Daten hinein">Webformular mit Konto</td><td data-l="Daten heraus">Kein offizieller Export</td></tr>
+<tr><th scope="row"><a href="https://obstbaum.streuobst.bio/">Baumbuch</a></th><td data-l="Wofür">Notizbuch für Wiesen: Sorte, Pflege, Bonitur. Web, Android, iOS</td><td data-l="Daten hinein">CSV und GeoJSON</td><td data-l="Daten heraus">CSV und GeoJSON, aber nur Stammdaten und die letzte Pflege</td></tr>
+<tr><th scope="row"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th><td data-l="Wofür">Sortenerfassung und fachliche Pflege, Pomologen-Verein. Grundlage ist kvwmap</td><td data-l="Daten hinein">kvwmap kann u. a. Shape, CSV, GeoJSON, GPX</td><td data-l="Daten heraus">kvwmap kann viele Formate. Was normale Konten dürfen, ist offen</td></tr>
+<tr><th scope="row"><a href="https://obstsortenerhalt.de/">Erhalternetzwerk Obstsortenvielfalt</a></th><td data-l="Wofür">Register, wer welche Sorte erhält, Pomologen-Verein</td><td data-l="Daten hinein">Webformular oder Excel-Vorlage „Sortenliste“</td><td data-l="Daten heraus">Liste der eigenen Einträge als Webseite. Einen Export kennen wir nicht</td></tr>
+<tr><th scope="row"><a href="https://treedoc.schnittsyndikat.de/">treedoc</a></th><td data-l="Wofür">Fotoarchiv und Messreihen einzelner Bäume, mit OpenStreetMap verknüpft</td><td data-l="Daten hinein">iPhone-App TreePhoto, Obsidian, OpenStreetMap</td><td data-l="Daten heraus">Programmierschnittstelle (JSON), CSV je Wiese</td></tr>
+</tbody></table></section>
+
+<section id="felder"><h2>Welche Felder sich entsprechen</h2>
+<p>Der gemeinsame Kern ist klein: Obstart, Sorte, Baumnummer, Pflanzjahr, Stammform und Lage. Mundraub und dem Erhalternetzwerk fehlt selbst davon etwas. „–“ heißt: kein solches Feld bekannt.</p>
+<table class="breit"><thead><tr><th scope="col">Feld</th><th scope="col">Mundraub</th><th scope="col">Baumbuch</th><th scope="col">SEPP</th><th scope="col">Erhalternetzwerk</th><th scope="col">treedoc</th></tr></thead><tbody>
+<tr><th scope="row">Kennung</th><td data-l="Mundraub">Nummer des Fundorts</td><td data-l="Baumbuch">ID (UUID)</td><td data-l="SEPP">Baum-UUID und ID-Nr.</td><td data-l="Erhalternetzwerk">Akzessions-Nr., z. B. A-21855</td><td data-l="treedoc">eigene ID, dazu OSM-ID und Akzessions-Nr.</td></tr>
+<tr><th scope="row">Baumnummer</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Baum-Nr.</td><td data-l="SEPP">Baumnummer, fortlaufende Nummer</td><td data-l="Erhalternetzwerk">Interne Nummer</td><td data-l="treedoc"><code>loc_name</code>, Raster in <code>position</code></td></tr>
+<tr><th scope="row">Lage</th><td data-l="Mundraub">Koordinaten</td><td data-l="Baumbuch">Koordinaten, Genauigkeit in m</td><td data-l="SEPP">GPS-Punkt</td><td data-l="Erhalternetzwerk">keine Koordinaten, nur die Pflanzung</td><td data-l="treedoc">Koordinaten mit Herkunft</td></tr>
+<tr><th scope="row">Wiese</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Fläche</td><td data-l="SEPP">Fläche</td><td data-l="Erhalternetzwerk">Pflanzung mit Adresse, Flurstück, Größe, Boden, Pacht oder Eigentum</td><td data-l="treedoc">Fläche, gekoppelt an OpenStreetMap</td></tr>
+<tr><th scope="row">Obstart</th><td data-l="Mundraub">Kategorie</td><td data-l="Baumbuch">Auswahl, 29 Werte</td><td data-l="SEPP">Auswahl</td><td data-l="Erhalternetzwerk">Auswahl; in Excel ein Blatt je Obstart</td><td data-l="treedoc">botanischer Name</td></tr>
+<tr><th scope="row">Sorte</th><td data-l="Mundraub">nur Freitext</td><td data-l="Baumbuch">Sorte, Arbeitsname</td><td data-l="SEPP">Sorte aus Liste, Arbeitsname</td><td data-l="Erhalternetzwerk">Sortenname und Urname</td><td data-l="treedoc">Freitext, verknüpft mit obstdoc</td></tr>
+<tr><th scope="row">Bestimmung der Sorte</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">gesichert, Vermutung, unbestimmt; bestimmt von</td><td data-l="SEPP">Stand der Bestimmung</td><td data-l="Erhalternetzwerk">Status der Akzession, Prüfdatum</td><td data-l="treedoc">–</td></tr>
+<tr><th scope="row"><a href="#mehrsorten">Mehrere Sorten</a></th><td data-l="Mundraub">–</td><td data-l="Baumbuch">ja/nein, dazu Sorte der Zwischenveredelung</td><td data-l="SEPP">nicht gesehen</td><td data-l="Erhalternetzwerk">Ein- oder Mehrsortenbaum, Hauptsorte</td><td data-l="treedoc">–</td></tr>
+<tr><th scope="row">Stammform</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Stammform</td><td data-l="SEPP">Stammform</td><td data-l="Erhalternetzwerk">Baumform</td><td data-l="treedoc"><code>baumform</code>, Freitext</td></tr>
+<tr><th scope="row">Unterlage</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Wuchsstärke, Obstart, Typ, Herkunft</td><td data-l="SEPP">Wuchsstärke</td><td data-l="Erhalternetzwerk">Name aus Liste, je Obstart eine eigene</td><td data-l="treedoc">Freitext</td></tr>
+<tr><th scope="row">Herkunft</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">nur für die Unterlage</td><td data-l="SEPP">nicht gesehen</td><td data-l="Erhalternetzwerk">Reiserherkunft; Baumschule oder Veredler</td><td data-l="treedoc">Baumschule oder Ursprungsbaum</td></tr>
+<tr><th scope="row">Pflanzung</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Pflanzjahr, Pflanzdatum, geschätztes Alter</td><td data-l="SEPP">Pflanzjahr, Entwicklungsphase</td><td data-l="Erhalternetzwerk">Pflanzjahr, Pflanzungszeitpunkt (Winter, Frühjahr …)</td><td data-l="treedoc">Pflanzjahr, Pflanzungszeitpunkt</td></tr>
+<tr><th scope="row">Maße</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Stammumfang, Jahreszuwachs</td><td data-l="SEPP">nicht gesehen</td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">Messreihen mit Einheit und Methode</td></tr>
+<tr><th scope="row">Zustand</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Vitalität je Pflegeprotokoll</td><td data-l="SEPP">Vitalität am Baum und je Protokoll</td><td data-l="Erhalternetzwerk">Gesundheitsstatus, gesehen: „Abgängig“</td><td data-l="treedoc">Vitalität als Messreihe</td></tr>
+<tr><th scope="row">Pflege</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Protokoll, Intervall, Dringlichkeit</td><td data-l="SEPP">Protokoll, Zyklus, Intervall</td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">Notizen und Aufgaben, Freitext</td></tr>
+<tr><th scope="row">Fotos</th><td data-l="Mundraub">ein Bild</td><td data-l="Baumbuch">7 Motive</td><td data-l="SEPP">Zuordnung, vor und nach Schnitt</td><td data-l="Erhalternetzwerk">nicht gesehen</td><td data-l="treedoc">Motiv, Blickrichtung, Lage</td></tr>
+<tr><th scope="row">Lebensende</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">nur über „abgestorben“</td><td data-l="SEPP">„abgestorben“</td><td data-l="Erhalternetzwerk">Abgangsjahr</td><td data-l="treedoc">gerodet mit Datum, Nachfolger</td></tr>
+</tbody></table></section>
+
+<section id="konflikte"><h2>Wo es klemmt</h2>
+<h3 id="vitalitaet">Gleiche Zahl, andere Bedeutung: die Vitalität</h3>
+<p>Eine 2 heißt in SEPP „sehr vital“, in treedoc „Stagnation“. Ohne Angabe der Skala kehrt sich die Bewertung um.</p>
+<table><thead><tr><th scope="col">Zahl</th><th scope="col">SEPP und Baumbuch, älterer Baum</th><th scope="col">Baumbuch, Jungbaum</th><th scope="col">TreePhoto und treedoc</th></tr></thead><tbody>
+<tr><th scope="row">3</th><td data-l="SEPP und Baumbuch, älterer Baum">–</td><td data-l="Baumbuch, Jungbaum">–</td><td data-l="TreePhoto und treedoc">Resignation</td></tr>
+<tr><th scope="row">2</th><td data-l="SEPP und Baumbuch, älterer Baum">sehr vital</td><td data-l="Baumbuch, Jungbaum">nicht beeinträchtigt (vital)</td><td data-l="TreePhoto und treedoc">Stagnation</td></tr>
+<tr><th scope="row">1</th><td data-l="SEPP und Baumbuch, älterer Baum">nicht beeinträchtigt (vital)</td><td data-l="Baumbuch, Jungbaum">gering beeinträchtigt</td><td data-l="TreePhoto und treedoc">Degeneration</td></tr>
+<tr><th scope="row">0</th><td data-l="SEPP und Baumbuch, älterer Baum">gering beeinträchtigt</td><td data-l="Baumbuch, Jungbaum">deutlich beeinträchtigt</td><td data-l="TreePhoto und treedoc">Exploration (vital)</td></tr>
+<tr><th scope="row">−1</th><td data-l="SEPP und Baumbuch, älterer Baum">deutlich beeinträchtigt</td><td data-l="Baumbuch, Jungbaum">erheblich beeinträchtigt (vergreist)</td><td data-l="TreePhoto und treedoc">–</td></tr>
+<tr><th scope="row">−2</th><td data-l="SEPP und Baumbuch, älterer Baum">erheblich beeinträchtigt</td><td data-l="Baumbuch, Jungbaum">erheblich beeinträchtigt</td><td data-l="TreePhoto und treedoc">–</td></tr>
+</tbody></table>
+<h3 id="mehrsorten">Ein Baum, mehrere Sorten</h3>
+<p>Auf einem Baum können mehrere Sorten wachsen, weil jemand Äste umveredelt hat. So lässt sich eine seltene Sorte auf zwei Ästen eines alten Kirschbaums erhalten. Das Erhalternetzwerk sieht das ausdrücklich vor, die meisten anderen Programme gehen davon aus, dass ein Baum genau eine Sorte hat.</p>
+<table><thead><tr><th scope="col">Programm</th><th scope="col">Was es festhalten kann</th><th scope="col">Was verloren geht</th></tr></thead><tbody>
+<tr><th scope="row">Mundraub, treedoc</th><td data-l="Was es festhalten kann">eine Sorte je Baum</td><td data-l="Was verloren geht">alle weiteren Sorten, außer in Notizen</td></tr>
+<tr><th scope="row">Baumbuch</th><td data-l="Was es festhalten kann">eine Sorte und ein Häkchen „Mehrsortenbaum“</td><td data-l="Was verloren geht">welche Sorten es noch sind</td></tr>
+<tr><th scope="row">SEPP</th><td data-l="Was es festhalten kann">in den Bildschirmfotos nicht zu sehen</td><td data-l="Was verloren geht">wissen wir nicht</td></tr>
+<tr><th scope="row">Erhalternetzwerk</th><td data-l="Was es festhalten kann">eine Zeile je Sorte, „MSB“ und die Hauptsorte</td><td data-l="Was verloren geht">welche Zeilen derselbe Baum sind, wenn die interne Nummer fehlt. Der Ast steht höchstens in den Bemerkungen</td></tr>
+</tbody></table>
+<p>Damit ist auch unklar, was überhaupt gezählt wird. treedoc, Baumbuch und SEPP führen <b>Bäume</b>. Das Erhalternetzwerk führt <b>Akzessionen</b>, also Sorten an einem Baum. Nach seiner Vorlage steht ein Baum mit drei Sorten dreimal in der Liste. Wer beide Bestände zusammenführt, bekommt entweder zwei Bäume zu viel oder zwei Sorten zu wenig.</p>
+<h3 id="kennungen">Jedes Programm nummeriert für sich</h3>
+<p>Es gibt keine gemeinsame Kennung. Ob zwei Einträge denselben Baum meinen, lässt sich nur aus Lage und Baumnummer raten. Das Erhalternetzwerk führt nicht einmal Koordinaten. Nur treedoc merkt sich fremde Kennungen, nämlich die von OpenStreetMap und die Akzessionsnummer.</p>
+<h3 id="unterlage">Unterlage: Name oder Wuchsstärke</h3>
+<p>Das Erhalternetzwerk und treedoc nennen die Unterlage beim Namen („M9“, „Sämling“). SEPP zeigt an derselben Stelle die Wuchsstärke („mittelstark wachsend“). Vom Namen kommt man zur Wuchsstärke, zurück nicht. Das Baumbuch trennt beides.</p>
+<h3 id="herkunft">Herkunft: Woher kommt was?</h3>
+<p>Das Erhalternetzwerk unterscheidet, woher das Reis stammt und wer veredelt oder verkauft hat. In treedoc ist entweder die Baumschule oder der Ursprungsbaum eingetragen. Im Baumbuch meint „Herkunft“ die Unterlage. Das gleiche Wort steht für drei Dinge.</p>
+<h3 id="listen">Ähnliche Listen, die nicht zusammenpassen</h3>
+<p>Das Spalier kennen das Baumbuch und die Excel-Vorlage des Erhalternetzwerks, dessen Datenbank kennt stattdessen Spindel und Säule. Mundraub fasst Kirschen zusammen, das Baumbuch trennt Süß- und Sauerkirsche, treedoc speichert <i>Prunus avium</i>.</p>
+<h3 id="bestimmung">Vermutet oder bestimmt?</h3>
+<p>Baumbuch, SEPP und Erhalternetzwerk halten fest, wie sicher eine Sorte bestimmt ist, jeweils auf eigene Weise. treedoc hat dafür kein Feld: Dort sieht jeder Sortenname gesichert aus.</p>
+<h3 id="export">Was gar nicht erst herauskommt</h3>
+<p>Der Export des Baumbuchs enthält keine Vitalität, keine früheren Pflegeprotokolle und keine Fotos. Mundraub und das Erhalternetzwerk bieten keinen Export, den wir kennen.</p></section>
+
+<section id="werte"><h2>Die Wertelisten im Einzelnen</h2>
+<details><summary>Obstarten</summary><p><b>Baumbuch:</b> Apfel, Birne, Süßkirsche, Sauerkirsche, Zwetschge, Pflaume, Mirabelle, Reneklode, Walnuss, Quitte, Pfirsich, Aprikose, Speierling, Eberesche, Esskastanie, Haselnuss, Mispel, Kornelkirsche, Bastardkirsche, Kirschpflaume (Myrobalane), Maulbeere, Mandel, Holunder, Weißdorn, Johannisbeere, Stachelbeere, Rosskastanie, Ahorn, Sonstige</p><p><b>Mundraub, Bäume und Nüsse:</b> 4 Apfel, 5 Birne, 6 Kirsche, 7 Mirabelle, 8 Pflaume, 9 Quitte, 10 Aprikose, 11 Maulbeere, 12 andere Obstbäume, 14 Hasel, 15 Walnuss, 16 Esskastanie, 17 andere Nüsse</p><p><b>Mundraub, Sträucher und Kräuter:</b> 18 Brombeere, 19 Walderdbeere, 20 Heidelbeere, 21 Holunder, 22 Himbeere, 23 Johannisbeere, 24 Kornelkirsche, 25 Felsenbirne, 26 Sanddorn, 27 Hagebutte, 28 Schlehe, 29 Weißdorn, 30 andere Sträucher, 31 Bärlauch, 32 Wacholder, 33 Minze, 34 Rosmarin, 35 Waldmeister, 36 Thymian, 37 andere Kräuter</p><p><b>treedoc:</b> Botanischer Name, z. B. Malus domestica, Pyrus communis, Prunus avium. Die Übersetzung ins Deutsche ist im Code hinterlegt.</p></details>
+<details><summary>Sorten</summary><p><b>Baumbuch:</b> Eingebaute Liste mit Synonymen, rund 7.100 Namen, davon 6.332 Äpfel. Andere Namen sind erlaubt.</p><p><b>SEPP:</b> Hinterlegte Sortenliste mit Vorschlägen beim Tippen</p><p><b>treedoc:</b> Freitext, dazu Verknüpfung zu obstdoc mit Synonymen und Wikidata-Kennung</p><p><b>Mundraub:</b> Kein Feld auf der geprüften Fundortseite</p><p><b>Erhalternetzwerk:</b> „Sortenname“ und „Urname“</p></details>
+<details><summary>Stammform</summary><p><b>Baumbuch:</b> Hochstamm (ab 1,60 m), Halbstamm (1–1,60 m), Niederstamm (unter 1 m), Spalier, Sonderform, Sonstige, unklar</p><p><b>SEPP, gesehen:</b> Niederstamm</p><p><b>treedoc, Vorschläge:</b> Hochstamm, Halbstamm, Heister, Busch, Spindel, Säule, Veredelung, Sämling, sonstiges</p><p><b>Erhalternetzwerk:</b> Datenbank: Hochstamm, Halbstamm, Busch, Spindel, Säule, sonstige. Excel: H Hochstamm, h Halbstamm, B Busch, Sp Spalier</p></details>
+<details><summary>Unterlage</summary><p><b>Erhalternetzwerk, Apfel:</b> Sämling, M7, M9, M26, MM106, MM111, wurzelecht, sonstige</p><p><b>Erhalternetzwerk, Birne:</b> Sämling, Pyrodwarf, Quitte A, Quitte C, wurzelecht, sonstige</p><p><b>Erhalternetzwerk, Kirsche:</b> Sämling, Alkavo, Colt, F 12/1 (in der Vorlage „F/12“), GiSelA 3, 5 und 6, P. mahaleb, wurzelecht, sonstige</p><p><b>Erhalternetzwerk, Pflaume:</b> Sämling, Brompton, Brüssel, Myrobalane, P. mariana, Pershore, St. Julien, St. Julien A, St. Julien GF 522, wurzelecht, sonstige</p><p><b>Baumbuch:</b> Wuchsstärke: unbekannt, schwach, mittelstark, stark wachsend. Typ als Freitext</p><p><b>SEPP, gesehen:</b> mittelstark wachsend</p></details>
+<details><summary>Entwicklungsphase</summary><p><b>Baumbuch:</b> Jugendphase, zunehmende Ertragsphase, Vollertragsphase, abnehmende Ertragsphase, Altersphase, Habitatbaum</p><p><b>SEPP, gesehen:</b> Jugendphase; eigene Eingabemasken für Jugend und ab Ertragsphase</p></details>
+<details><summary>Vitalität, zusätzliche Stufen</summary><p><b>Baumbuch, beide Skalen:</b> abgängig, abgestorben</p><p><b>SEPP ab Ertragsphase:</b> abgestorben</p><p><b>SEPP, Feld am Baum:</b> eigene Liste ohne Zahl, gesehen: „sehr vital“</p></details>
+<details><summary>Fruchtbehang</summary><p><b>Baumbuch:</b> keine, Früchte vorhanden, wenig, mäßig, viele, sehr viele</p><p><b>TreePhoto:</b> 0 kein Behang, 1 schwach, 2 mittel, 3 stark, 4 Vollbehang</p><p><b>SEPP:</b> mit Behang (ja/nein)</p></details>
+<details><summary>Sorteneigenschaften</summary><p><b>Kronenhabitus, SEPP und Baumbuch:</b> kompakt, überhängend, kugelig, flachkugelig, hochpyramidal, breitpyramidal</p><p><b>Pflückreife, Baumbuch:</b> sehr früh, früh, mittelfrüh, mittelspät, spät, sehr spät. SEPP zeigt auch „mittelspät spät“</p><p><b>Genussreife, Baumbuch:</b> Sommersorte, Herbstsorte, Wintersorte, Dauersorte</p><p><b>Verwendung, Baumbuch:</b> Tafel, Wirtschaft, beides, keine; Saft, Most/Cidre, Brand, Dörren, Mus, Kuchen, Tafelobst</p></details>
+<details><summary>Pflegemaßnahmen</summary><p><b>Ab Ertragsphase, SEPP und Baumbuch:</b> Kronenauslichtung, Schlankschnitt, Kroneneinkürzung, Fruchtholzschnitt, Mistelentfernung, Entfernung von Totholz, Schnitt auf lebenden Stummel, Stamm- und Stockaustriebe entfernen, Lichtraumprofilschnitt</p><p><b>Jugend, Baumbuch:</b> Aufbauschnitt, Blütenknospen verringern, Stammhöhe anpassen, Austriebe entfernen, Mistelentfernung, Wühlmausbekämpfung, Obstbaumkrebs behandeln, Baumscheibe bearbeiten, Wässerung, Düngung, Anbindung erneuern, Stammschutz erneuern</p><p><b>Wundgröße, Baumbuch:</b> unter 5 cm, 5–8 cm, über 8 cm</p><p><b>treedoc:</b> Notizthemen wie Schnitt, Gießen, Arbeiten; Text frei</p></details>
+<details><summary>Krankheiten und Schädlinge</summary><p><b>Baumbuch:</b> keine, Obstbaumkrebs, Rindenbrand, Feuerbrand, Mehltau, Schorf, Mistel, Birnenverfall, Virusbefall, Wühlmaus, andere Schädlinge</p><p><b>SEPP, laut Bericht:</b> u. a. Mistel, Rindenbrand, Birnenverfall, Viren</p><p><b>treedoc:</b> Notizthemen Krankheit, Schädling, Wildschaden, Verletzung</p></details>
+<details><summary>Messgrößen in treedoc</summary><p><b>Schlüssel:</b> hoehe (m), stammumfang (cm), bhd (cm), kronendurchmesser (m), stammlaenge (m), jahrestrieb (cm), ernte_liter (l), ernte_kilo (kg)</p><p><b>Zusätzlich aus TreePhoto:</b> kronenansatz, vitalitaet, fruchtbehang, totholzanteil</p><p><b>Methode:</b> kluppe, messband, umfang_geteilt, geschaetzt, sichtbeurteilung</p></details>
+<details><summary>Standort im Erhalternetzwerk</summary><p><b>Boden:</b> Sand, sandiger Lehm, Lehm, toniger Lehm, Ton</p><p><b>Bodenreaktion:</b> sauer, neutral, kalkhaltig</p><p><b>Humusgehalt:</b> gering, mittel, hoch</p><p><b>Besitz:</b> Pacht, Eigentum</p></details>
+</section>
+
+<section id="format"><h2>Woran wir arbeiten</h2>
+<p>Wir entwerfen ein kleines gemeinsames Format, das jedes Programm lesen und schreiben könnte: <a href="format.html"><b>Entwurf des Austauschformats</b></a>. Es ist noch nicht stabil und nicht zum Einbauen gedacht. Für Mehrsortenbäume hat es bisher auch noch keine Lösung.</p>
+<p>Fehlt ein Programm oder stimmt etwas nicht? Hinweise gern <a href="https://github.com/mdornseif/obstbaum-interob/issues">auf GitHub</a>.</p></section>
+
+<section id="quellen"><h2>Wie sicher die Angaben sind</h2>
+<p>Stand 22.12.2026.</p>
+<table><thead><tr><th scope="col">Programm</th><th scope="col">Grundlage</th><th scope="col">Grenze</th></tr></thead><tbody>
+<tr><th scope="row">Mundraub</th><td data-l="Grundlage">Karte, ein Fundort, <a href="https://github.com/niccokunzmann/mundraub-android/blob/master/docs/api.md">inoffizielle API-Beschreibung</a></td><td data-l="Grenze">Eingabeformular nicht gesehen</td></tr>
+<tr><th scope="row">Baumbuch</th><td data-l="Grundlage">öffentlich ausgelieferter Programmcode der Web-App</td><td data-l="Grenze">internes Format, kann sich jederzeit ändern</td></tr>
+<tr><th scope="row">SEPP</th><td data-l="Grundlage">Pomologen-Verein, <a href="https://www.kob-bavendorf.de/aktuelle-nachricht/sepp-die-app-fuer-den-streuobstbau.html">KOB mit Projektbericht</a>, Quellcode von <a href="https://github.com/srahn/kvwmap">kvwmap</a> und <a href="https://github.com/pkorduan/kvmobile">kvmobile</a></td><td data-l="Grenze">Felder nur aus Bildschirmfotos und Bericht, daher unvollständig</td></tr>
+<tr><th scope="row">Erhalternetzwerk</th><td data-l="Grundlage">Excel-Vorlagen „Sortenliste“ und „Erhalterpflanzungen“ von 2025, Liste eigener Einträge, Felder des Meldeformulars</td><td data-l="Grenze">Prüfverfahren und fremde Einträge nicht gesehen</td></tr>
+<tr><th scope="row">treedoc</th><td data-l="Grundlage">Quellcode, Schemas und Schnittstelle</td><td data-l="Grenze">unser eigenes Programm</td></tr>
+</tbody></table></section>
+</body></html>

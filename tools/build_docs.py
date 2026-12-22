@@ -130,7 +130,7 @@ def build(schlicht=False):
         + f"</td><td>{h(', '.join(a['weitere_namen']))}</td><td>{'<br>'.join(map(link, a['obstart_ids']))}</td></tr>" for a in arten)
     if schlicht:
         kopf = f"<style>{CSS_SCHLICHT}{CSS_ENTWURF}</style>"
-        dateien = "<p>Dateien: " + ", ".join(
+        dateien = "<p><a href='./'>Startseite: Problem und Vergleich der Programme</a></p><p>Dateien: " + ", ".join(
             f"<a href='{p.rsplit('/', 1)[-1]}'>{n}</a>" for p, n in DATEIEN.items()
         ) + f". <a href='{REPO}'>Quellen auf GitHub</a>.</p>"
     else:
@@ -158,7 +158,8 @@ def build(schlicht=False):
 
 def site(ziel):
     ziel.mkdir(parents=True, exist_ok=True)
-    (ziel / "index.html").write_text(build(schlicht=True), "utf-8")
+    shutil.copy(ROOT / "docs/index.html", ziel)  # Startseite, von Hand geschrieben
+    (ziel / "format.html").write_text(build(schlicht=True), "utf-8")
     for p in DATEIEN:
         shutil.copy(ROOT / p, ziel)
     print(f"Webseite geschrieben: {ziel}")
