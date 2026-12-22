@@ -51,10 +51,14 @@ class Format(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
     def test_ids_kuerzel_und_nummer(self):
-        for u in ("wikidata:Q504565", "obstdoc:479w7hfsm8", "wikidata:504565", "neu:abc-1"):
+        for u in ("wikidata:Q504565", "obstdoc:479w7hfsm8", "wikidata:504565", "neu:abc-1", "https://neue-app.example/sorten/17"):
             self.assertFalse(self.mit(sorte_ids=[u])[0], u)
-        for u in ("http://www.wikidata.org/entity/Q504565", "Q504565", "obstdoc:", "neu:a b"):
+        for u in ("Q504565", "obstdoc:", "neu:a b"):
             self.assertTrue(self.mit(sorte_ids=[u])[0], u)
+
+    def test_webadresse_nur_ohne_kuerzel(self):
+        self.assertEqual(self.mit(sorte_ids=["https://neue-app.example/sorten/17"]), ([], []))
+        self.assertEqual(self.mit(sorte_ids=["http://www.wikidata.org/entity/Q504565"]), ([], ["Webadresse statt Kürzel wikidata: (1-mal)"]))
 
     def test_hoechstlaengen(self):
         for s in (v.SCHEMA, *v.VERLAUF.values()):

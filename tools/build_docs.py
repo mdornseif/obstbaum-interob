@@ -193,7 +193,7 @@ def build(schlicht=False):
 <section class="soft" id="obstarten"><h2>Obstarten</h2><table><thead><tr><th>Name</th><th>Botanisch</th><th>Weitere Namen</th><th>Kennungen</th></tr></thead><tbody>{art}</tbody></table>
 <p>Dazu kommen <code>Sonstige</code> für nicht aufgeführte Arten und <code>unbekannt</code>.</p></section>
 {verlauf()}
-<section class="soft" id="verzeichnisse"><h2>Verzeichnisse</h2><p>Eine ID besteht aus Kürzel und Nummer. Setzt man die Nummer in die Adresse ein, entsteht ein Link. Weitere Kürzel sind erlaubt und sollten hier ergänzt werden.</p>
+<section class="soft" id="verzeichnisse"><h2>Verzeichnisse</h2><p>Eine ID besteht aus Kürzel und Nummer. Setzt man die Nummer in die Adresse ein, entsteht ein Link. Weitere Kürzel sind erlaubt und sollten hier ergänzt werden. Solange es keines gibt, geht auch die vollständige Webadresse.</p>
 <table><thead><tr><th>Kürzel</th><th>Verzeichnis</th><th>Wofür</th><th>Adresse</th></tr></thead><tbody>{verz}</tbody></table></section>
 <section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema des Kerns anzeigen</summary><pre>{h(json.dumps(s, ensure_ascii=False, indent=2))}</pre></details></section>
 </body></html>

@@ -14,12 +14,14 @@ import hashlib
 import json
 import pathlib
 import sys
+import urllib.parse
 
 from jsonschema import Draft202012Validator
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SCHEMA = json.loads((ROOT / "schema/obstbaum-kern.schema.json").read_text("utf-8"))
 VERLAUF = {n: json.loads((ROOT / f"schema/obstbaum-{n}.schema.json").read_text("utf-8")) for n in ("beobachtungen", "fotos")}
+KUERZEL = {urllib.parse.urlsplit(x["adresse"]).netloc: k for k, x in SCHEMA["x-verzeichnisse"].items()}
 ARTEN = {a["obstart"]: a for a in json.loads((ROOT / "data/obstarten.json").read_text("utf-8"))["obstarten"]}
 
 
@@ -58,7 +60,11 @@ def pruefe(d):
                 if u in fremd:
                     warn[f"obstart {p['obstart']} gilt, {u} gehört zu einer anderen Obstart"] += 1
         for u in (*p.get("obstart_ids", []), *p.get("sorte_ids", [])):
-            if u.split(":")[0] not in SCHEMA["x-verzeichnisse"]:
+            if u.startswith(("http://", "https://")):
+                k = KUERZEL.get(urllib.parse.urlsplit(u).netloc)
+                if k:
+                    warn[f"Webadresse statt Kürzel {k}:"] += 1
+            elif u.split(":")[0] not in SCHEMA["x-verzeichnisse"]:
                 warn[f"unbekanntes Verzeichnis {u.split(':')[0]}"] += 1
     return fehler, gebuendelt(warn)
 

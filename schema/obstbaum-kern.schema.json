@@ -13,7 +13,8 @@
     "obstart gilt immer. Passt obstart_lat oder obstart_ids nicht dazu, werden sie beim Import nicht übernommen. Nur bei Sonstige bestimmt zuerst obstart_ids, dann obstart_lat die Art. unbekannt bleibt unbekannt.",
     "Ebenso gilt sorte vor sorte_ids.",
     "Solche Widersprüche muss ein Import nicht melden. Tut er es doch, dann zusammengefasst und nicht je Baum.",
-    "IDs aus Verzeichnissen bestehen aus Kürzel und Nummer, zum Beispiel wikidata:Q18674606. Wie die Nummer aussieht, bestimmt das Verzeichnis, nicht dieses Format. Die Webadresse steht nicht in der Datei, sie ergibt sich aus der Liste der Verzeichnisse. Bäume, Beobachtungen und Fotos haben dagegen immer eine vollständige URI.",
+    "IDs aus Verzeichnissen bestehen aus Kürzel und Nummer, zum Beispiel wikidata:Q18674606. Wie die Nummer aussieht, bestimmt das Verzeichnis, nicht dieses Format. Die Webadresse ergibt sich aus der Liste der Verzeichnisse. Bäume, Beobachtungen und Fotos haben dagegen immer eine vollständige URI.",
+    "Hat ein Verzeichnis oder eine App noch kein Kürzel, darf statt der ID die vollständige Webadresse stehen. Gibt es ein Kürzel, sollte es verwendet werden, denn Webadressen kommen in mehreren Schreibweisen vor und lassen sich schlecht vergleichen.",
     "Zusätzliche Felder tragen den Namen ihres Systems voran, zum Beispiel treedoc_position.",
     "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs oder IDs stehen durch Leerzeichen getrennt in einer Zelle.",
     "Abgleich: Ist geaendert in der Datei später als im eigenen Bestand, wird der Baum oder das Foto übernommen, sonst nicht. Verglichen werden Zeitpunkte, nicht Texte.",
@@ -332,11 +333,11 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[a-z][a-z0-9_]*:(?!//)[^\\s]+$",
-            "maxLength": 200
+            "pattern": "^[a-z][a-z0-9_]*:[^\\s]+$",
+            "maxLength": 2000
           },
           "uniqueItems": true,
-          "description": "IDs der Obstart in Verzeichnissen, als Kürzel und Nummer. Bevorzugt Wikidata, dazu GBIF und EPPO. Alle bezeichnen dieselbe Obstart. Werte aus der gemeinsamen Liste übernehmen, nicht über den Namen suchen. Bei Widerspruch gilt obstart.",
+          "description": "IDs der Obstart in Verzeichnissen, als Kürzel und Nummer. Bevorzugt Wikidata, dazu GBIF und EPPO. Alle bezeichnen dieselbe Obstart. Werte aus der gemeinsamen Liste übernehmen, nicht über den Namen suchen. Bei Widerspruch gilt obstart. Eine Webadresse nur, wenn es für das Verzeichnis kein Kürzel gibt.",
           "examples": [
             [
               "wikidata:Q13223298",
@@ -393,11 +394,11 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[a-z][a-z0-9_]*:(?!//)[^\\s]+$",
-            "maxLength": 200
+            "pattern": "^[a-z][a-z0-9_]*:[^\\s]+$",
+            "maxLength": 2000
           },
           "uniqueItems": true,
-          "description": "IDs der Sorte in Verzeichnissen, als Kürzel und Nummer, etwa obstdoc oder Wikidata. Alle bezeichnen dieselbe Sorte, nur exakte Treffer. Eine ID macht die Bestimmung nicht sicherer. Bei Widerspruch gilt sorte.",
+          "description": "IDs der Sorte in Verzeichnissen, als Kürzel und Nummer, etwa obstdoc oder Wikidata. Alle bezeichnen dieselbe Sorte, nur exakte Treffer. Eine ID macht die Bestimmung nicht sicherer. Bei Widerspruch gilt sorte. Eine Webadresse nur, wenn es für das Verzeichnis kein Kürzel gibt.",
           "examples": [
             [
               "obstdoc:479w7hfsm8",
