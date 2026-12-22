@@ -1,0 +1,38 @@
+name: Webseite
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  webseite:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: false
+      - name: Prüfen
+        run: |
+          uv run tools/test_format.py
+          uv run tools/validate.py examples/beispiel.geojson
+      - name: Webseite erzeugen
+        run: python3 tools/build_docs.py --site _site
+      - uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@v5.0.1

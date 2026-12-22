@@ -4,9 +4,11 @@
 Die Seite nie von Hand ändern: Texte stehen im Schema.
   python3 tools/build_docs.py           schreiben
   python3 tools/build_docs.py --check   nur prüfen, ob sie aktuell ist
+  python3 tools/build_docs.py --site ORDNER   schlichte Webseite samt Dateien schreiben
 """
 import json
 import pathlib
+import shutil
 import sys
 from html import escape as h
 
@@ -85,7 +87,25 @@ pre{overflow-x:auto;background:var(--soft);padding:16px;font-size:14px;line-heig
 @media(max-width:600px){table,tbody{display:block}thead{display:none}tr{display:block;padding-block:10px;border-bottom:1px solid var(--line)}th,td{display:block;border:0;padding:2px 0}}"""
 
 
-def build():
+KOPF = """<meta name="claude:search" content="Technische Dokumentation eines Austauschformats für Obstbäume auf Basis von GeoJSON. Man schlägt Felder, erlaubte Werte, Obstarten mit Kennungen und ein vollständiges Beispiel nach. Schema-Referenz in Grün, aus einem JSON-Schema erzeugt.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">"""
+
+# Webseite: ohne fremde Schriften, Skripte oder Bilder
+CSS_SCHLICHT = """:root{color-scheme:light dark}
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 system-ui,sans-serif}
+h1,h2,h3{line-height:1.25}h2{margin-top:2.5rem}h3{margin-top:2rem}h3 span{font-size:.85rem;font-weight:400}
+code{overflow-wrap:anywhere}pre{overflow-x:auto;font-size:.85rem}.mut{font-size:.9rem}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:.4rem .8rem .4rem 0;border-bottom:1px solid #8886}
+dt{font-weight:600}dd{margin:0 0 .4rem}
+@media(max-width:600px){table,tbody,tr,th,td{display:block}thead{display:none}th,td{border:0;padding:.1rem 0}tr{padding:.6rem 0;border-bottom:1px solid #8886}}"""
+
+DATEIEN = {"schema/obstbaum-kern.schema.json": "JSON-Schema",
+           "data/obstarten.json": "Liste der Obstarten",
+           "examples/beispiel.geojson": "Beispieldatei"}
+REPO = "https://github.com/mdornseif/obstbaum-interob"
+
+
+def build(schlicht=False):
     s = load("schema/obstbaum-kern.schema.json")
     arten = load("data/obstarten.json")["obstarten"]
     bsp = (ROOT / "examples/beispiel.geojson").read_text("utf-8")
@@ -104,14 +124,19 @@ def build():
         f"<tr><th>{h(a['obstart'])}</th><td><i>{h(a['obstart_lat'])}</i>"
         + (f"<br><span class='mut'>auch {h(', '.join(a['lat_synonyme']))}</span>" if a["lat_synonyme"] else "")
         + f"</td><td>{h(', '.join(a['weitere_namen']))}</td><td>{'<br>'.join(map(link, a['obstart_ids']))}</td></tr>" for a in arten)
+    if schlicht:
+        kopf = f"<style>{CSS_SCHLICHT}</style>"
+        dateien = "<p>Dateien: " + ", ".join(
+            f"<a href='{p.rsplit('/', 1)[-1]}'>{n}</a>" for p, n in DATEIEN.items()
+        ) + f". <a href='{REPO}'>Quellen auf GitHub</a>.</p>"
+    else:
+        kopf, dateien = KOPF + f"\n<style>{CSS}</style>", ""
     return f"""<!DOCTYPE html>
 <!-- Automatisch erzeugt von tools/build_docs.py. Nicht von Hand ändern. -->
 <html lang="de"><head><meta charset="utf-8"><title>{h(s['title'])}</title>
-<meta name="claude:search" content="Technische Dokumentation eines Austauschformats für Obstbäume auf Basis von GeoJSON. Man schlägt Felder, erlaubte Werte, Obstarten mit Kennungen und ein vollständiges Beispiel nach. Schema-Referenz in Grün, aus einem JSON-Schema erzeugt.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<style>{CSS}</style></head><body>
-<header><h1>{h(s['title'])}</h1><p>{h(s['description'])}</p><p>{h(s['x-stand'])}</p></header>
+{kopf}</head><body>
+<header><h1>{h(s['title'])}</h1><p>{h(s['description'])}</p><p>{h(s['x-stand'])}</p>{dateien}</header>
 <section><h2>Felder im Überblick</h2><p><b>Pflicht:</b> {', '.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k in pf)}, dazu der Standort.</p>
 <p><b>Optional:</b></p><div class="liste">{'<br>'.join(f"<a href='#feld-{k}'><code>{k}</code></a>" for k in keys if k not in pf)}</div></section>
 <section class="soft"><h2>Regeln</h2><ul>{''.join(f'<li>{h(r)}</li>' for r in s['x-regeln'])}</ul></section>
@@ -125,7 +150,20 @@ def build():
 """
 
 
+def site(ziel):
+    ziel.mkdir(parents=True, exist_ok=True)
+    (ziel / "index.html").write_text(build(schlicht=True), "utf-8")
+    for p in DATEIEN:
+        shutil.copy(ROOT / p, ziel)
+    print(f"Webseite geschrieben: {ziel}")
+
+
 if __name__ == "__main__":
+    if "--site" in sys.argv:
+        if len(sys.argv) != 3:
+            sys.exit("Aufruf: build_docs.py --site ORDNER")
+        site(pathlib.Path(sys.argv[2]))
+        sys.exit()
     doc = build()
     if "--check" in sys.argv:
         if not OUT.exists() or OUT.read_text("utf-8") != doc:

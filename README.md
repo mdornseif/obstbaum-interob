@@ -1,5 +1,7 @@
 # Interoperabilität von Obstbaum-Apps
 
+Webseite des Formats: <https://mdornseif.github.io/obstbaum-interob/>, wird bei jedem Push auf `main` neu erzeugt.
+
 - `schema/obstbaum-kern.schema.json`: Beschreibung des Austauschformats, einzige Quelle für Felder, Werte und Regeln
 - `data/obstarten.json`: gemeinsame Liste der Obstarten mit Kennungen
 - `examples/beispiel.geojson`: gültige Beispieldatei
@@ -8,6 +10,7 @@
 
 ```bash
 python3 tools/build_docs.py                      # Dokumentation erzeugen
+python3 tools/build_docs.py --site _site         # schlichte Webseite erzeugen
 uv run tools/validate.py examples/beispiel.geojson   # Datei prüfen
 uv run tools/test_format.py                      # Tests
 ```
