@@ -41,7 +41,7 @@ def pruefe(d):
             if p["uri"] == p.get("ersetzt"):
                 fehler.append(f"{wo}: die Beobachtung ersetzt sich selbst")
             continue
-        if p["uri"] in p.get("gleicher_baum", []) or p["uri"] == p.get("vorgaenger"):
+        if p["uri"] in p.get("weitere_uris", []) or p["uri"] == p.get("vorgaenger"):
             fehler.append(f"{wo}: der Baum verweist auf sich selbst")
         a = ARTEN.get(p["obstart"])
         if a:

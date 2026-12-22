@@ -14,7 +14,7 @@
       },
       "properties": {
         "uri": "https://treedoc.foxel.org/store/abc123/",
-        "gleicher_baum": [
+        "weitere_uris": [
           "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
         ],
         "vorgaenger": "https://treedoc.foxel.org/store/xyz789/",

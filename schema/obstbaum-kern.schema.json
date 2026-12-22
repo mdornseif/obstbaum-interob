@@ -132,14 +132,14 @@
             "Mundraub": "https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen"
           }
         },
-        "gleicher_baum": {
+        "weitere_uris": {
           "type": "array",
           "items": {
             "type": "string",
             "pattern": "^(https?://|urn:)[^\\s]+$"
           },
           "uniqueItems": true,
-          "description": "URIs, unter denen andere Systeme denselben Baum führen. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben.",
+          "description": "Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben.",
           "examples": [
             [
               "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"

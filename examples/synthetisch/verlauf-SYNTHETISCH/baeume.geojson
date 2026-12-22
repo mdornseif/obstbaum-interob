@@ -14,7 +14,7 @@
       },
       "properties": {
         "uri": "https://treedoc.foxel.org/store/abc123/",
-        "gleicher_baum": [
+        "weitere_uris": [
           "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
         ],
         "vorgaenger": "https://treedoc.foxel.org/store/xyz789/",
@@ -88,7 +88,7 @@
       },
       "properties": {
         "uri": "https://treedoc.foxel.org/store/def456/",
-        "gleicher_baum": [
+        "weitere_uris": [
           "urn:uuid:c1d5a9f3-28e7-4a6b-b0c4-91e2f7a3d608"
         ],
         "baumnummer": "018",

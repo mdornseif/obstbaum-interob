@@ -36,7 +36,7 @@ MERKMALE = {"vitalitaet": "Vitalität", "jahresphase": "Jahresphase", "fruchtbeh
             "totholzanteil": "Totholzanteil"}
 EINHEITEN = {"stammumfang": "cm", "hoehe": "m", "bhd": "cm", "kronendurchmesser": "m", "stammlaenge": "m", "kronenansatz": "m",
              "jahrestrieb": "cm", "ernte_liter": "l", "ernte_kilo": "kg", "totholzanteil": "%"}
-NAMEN = {"uri": "Kennung (URI)", "gleicher_baum": "Kennungen in anderen Apps (eine je Zeile)", "vorgaenger": "Vorgänger", "baumnummer": "Baumnummer",
+NAMEN = {"uri": "Kennung (URI)", "weitere_uris": "Weitere Kennungen dieses Baums (eine je Zeile)", "vorgaenger": "Vorgänger", "baumnummer": "Baumnummer",
          "status": "Status", "geaendert": "Zuletzt geändert", "lage_genauigkeit_m": "Genauigkeit der Lage (m)", "obstart": "Obstart",
          "obstart_lat": "Botanischer Name", "obstart_ids": "Kennungen der Obstart (eine je Zeile)", "sorte": "Sorte", "sorte_bestimmung": "Bestimmung der Sorte",
          "sorte_ids": "Kennungen der Sorte (eine je Zeile)", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "weitere_felder": "Weitere Felder",
@@ -48,7 +48,7 @@ NAMEN = {"uri": "Kennung (URI)", "gleicher_baum": "Kennungen in anderen Apps (ei
 VERSTECKT = {"fid", "weitere_felder", "zeit_utc", "sha1"}
 FEST = {"uri", "geaendert"}
 FORM = {"baeume": [("Baum", ["baumnummer", "obstart", "sorte", "sorte_bestimmung", "pflanzjahr", "stammform", "status"]), ("Verlauf", "beobachtungen"),
-                   ("Fotos", "fotos"), ("Technik", ["lage_genauigkeit_m", "obstart_lat", "geaendert", "uri", "vorgaenger", "gleicher_baum", "obstart_ids", "sorte_ids"])],
+                   ("Fotos", "fotos"), ("Technik", ["lage_genauigkeit_m", "obstart_lat", "geaendert", "uri", "vorgaenger", "weitere_uris", "obstart_ids", "sorte_ids"])],
         "beobachtungen": [("Beobachtung", ["baum", "merkmal", "wert", "einheit", "skala", "stufe", "zeitpunkt", "bemerkung"]),
                           ("Technik", ["methode", "messhoehe_m", "beobachter", "ersetzt", "fotos", "uri"])],
         "fotos": [("Foto", ["datei", "motiv", "baum", "bemerkung"]),
