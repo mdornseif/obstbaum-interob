@@ -47,7 +47,8 @@
         },
         "id": {
           "type": "string",
-          "description": "Gleich properties.uri."
+          "description": "Gleich properties.uri.",
+          "maxLength": 2000
         },
         "geometry": {
           "description": "Standort der Kamera als Punkt in WGS84 oder null, wenn unbekannt.",
@@ -132,7 +133,8 @@
             "SEPP": "Baumpflegefoto uuid, gilt für mehrere Bilder",
             "treedoc": "id",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 2000
         },
         "baum": {
           "type": "string",
@@ -146,7 +148,8 @@
             "SEPP": "Zuordnung zum Baum",
             "treedoc": "tree_id",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 2000
         },
         "datei": {
           "type": "string",
@@ -160,7 +163,8 @@
             "SEPP": "nicht bekannt",
             "treedoc": "store_key",
             "Mundraub": "field_image"
-          }
+          },
+          "maxLength": 2000
         },
         "geaendert": {
           "type": "string",
@@ -174,7 +178,8 @@
             "SEPP": "Bilder geändert am",
             "treedoc": "saved_at des Baums",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 40
         },
         "aufgenommen": {
           "type": "string",
@@ -188,7 +193,8 @@
             "SEPP": "nicht bekannt",
             "treedoc": "timestamp",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 40
         },
         "motiv": {
           "type": "string",
@@ -275,7 +281,8 @@
             "SEPP": "nicht bekannt",
             "treedoc": "creator",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "sha1": {
           "type": "string",
@@ -289,7 +296,8 @@
             "SEPP": "–",
             "treedoc": "–",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 40
         },
         "bemerkung": {
           "type": "string",
@@ -303,8 +311,12 @@
             "SEPP": "Bemerkung",
             "treedoc": "description",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 10000
         }
+      },
+      "additionalProperties": {
+        "maxLength": 10000
       }
     }
   }

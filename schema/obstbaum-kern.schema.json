@@ -9,10 +9,11 @@
     "Eine URI muss nicht erreichbar sein. Ein Import darf nicht davon abhängen, dass sie sich öffnen lässt.",
     "Eine URI macht Daten nicht öffentlich. Die Seite dahinter darf eine Anmeldung verlangen.",
     "Fehlende Angaben werden weggelassen, nicht als null, 0 oder leerer Text geschrieben.",
+    "Jedes Textfeld hat eine Höchstlänge in Zeichen, sie steht beim Feld. Für zusätzliche Felder sind es 10000. Listen haben höchstens 100 Einträge.",
     "obstart gilt immer. Passt obstart_lat oder obstart_ids nicht dazu, werden sie beim Import nicht übernommen. Nur bei Sonstige bestimmt zuerst obstart_ids, dann obstart_lat die Art. unbekannt bleibt unbekannt.",
     "Ebenso gilt sorte vor sorte_ids.",
     "Solche Widersprüche muss ein Import nicht melden. Tut er es doch, dann zusammengefasst und nicht je Baum.",
-    "IDs aus Verzeichnissen bestehen aus Kürzel und Nummer, zum Beispiel wikidata:Q18674606. Die Webadresse steht nicht in der Datei, sie ergibt sich aus der Liste der Verzeichnisse. Bäume, Beobachtungen und Fotos haben dagegen immer eine vollständige URI.",
+    "IDs aus Verzeichnissen bestehen aus Kürzel und Nummer, zum Beispiel wikidata:Q18674606. Wie die Nummer aussieht, bestimmt das Verzeichnis, nicht dieses Format. Die Webadresse steht nicht in der Datei, sie ergibt sich aus der Liste der Verzeichnisse. Bäume, Beobachtungen und Fotos haben dagegen immer eine vollständige URI.",
     "Zusätzliche Felder tragen den Namen ihres Systems voran, zum Beispiel treedoc_position.",
     "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs oder IDs stehen durch Leerzeichen getrennt in einer Zelle.",
     "Abgleich: Ist geaendert in der Datei später als im eigenen Bestand, wird der Baum oder das Foto übernommen, sonst nicht. Verglichen werden Zeitpunkte, nicht Texte.",
@@ -83,7 +84,8 @@
         "id": {
           "type": "string",
           "pattern": "^(https?://|urn:)[^\\s]+$",
-          "description": "URI des Baums, gleich properties.uri."
+          "description": "URI des Baums, gleich properties.uri.",
+          "maxLength": 2000
         },
         "geometry": {
           "type": "object",
@@ -155,13 +157,15 @@
             "SEPP": "Baum-uuid als urn:uuid",
             "treedoc": "https://treedoc.foxel.org/store/{id}/",
             "Mundraub": "https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen"
-          }
+          },
+          "maxLength": 2000
         },
         "weitere_uris": {
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^(https?://|urn:)[^\\s]+$"
+            "pattern": "^(https?://|urn:)[^\\s]+$",
+            "maxLength": 2000
           },
           "uniqueItems": true,
           "description": "Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben.",
@@ -175,7 +179,8 @@
             "SEPP": "–",
             "treedoc": "osm.id als OSM-Adresse",
             "Mundraub": "–"
-          }
+          },
+          "maxItems": 100
         },
         "vorgaenger": {
           "type": "string",
@@ -189,7 +194,8 @@
             "SEPP": "–",
             "treedoc": "vorgaenger_tree_id",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 2000
         },
         "baumnummer": {
           "type": "string",
@@ -203,7 +209,8 @@
             "SEPP": "Baumnummer",
             "treedoc": "loc_name",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "status": {
           "type": "string",
@@ -242,7 +249,8 @@
             "SEPP": "Geändert am",
             "treedoc": "letzte Änderung",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 40
         },
         "lage_genauigkeit_m": {
           "type": "number",
@@ -317,13 +325,15 @@
             "SEPP": "nicht bekannt",
             "treedoc": "species",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "obstart_ids": {
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^(wikidata:Q[1-9]\\d*|gbif:\\d+|eppo:[0-9A-Z]{5,7}|obstdoc:[0-9a-z-]+|(?!(wikidata|gbif|eppo|obstdoc|https?|urn):)[a-z][a-z0-9_]*:[^\\s]+)$"
+            "pattern": "^[a-z][a-z0-9_]*:(?!//)[^\\s]+$",
+            "maxLength": 200
           },
           "uniqueItems": true,
           "description": "IDs der Obstart in Verzeichnissen, als Kürzel und Nummer. Bevorzugt Wikidata, dazu GBIF und EPPO. Alle bezeichnen dieselbe Obstart. Werte aus der gemeinsamen Liste übernehmen, nicht über den Namen suchen. Bei Widerspruch gilt obstart.",
@@ -338,7 +348,8 @@
             "SEPP": "–",
             "treedoc": "–",
             "Mundraub": "–"
-          }
+          },
+          "maxItems": 100
         },
         "sorte": {
           "type": "string",
@@ -352,7 +363,8 @@
             "SEPP": "Sorte",
             "treedoc": "sorte",
             "Mundraub": "nur im Freitext"
-          }
+          },
+          "maxLength": 200
         },
         "sorte_bestimmung": {
           "type": "string",
@@ -381,7 +393,8 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^(wikidata:Q[1-9]\\d*|gbif:\\d+|eppo:[0-9A-Z]{5,7}|obstdoc:[0-9a-z-]+|(?!(wikidata|gbif|eppo|obstdoc|https?|urn):)[a-z][a-z0-9_]*:[^\\s]+)$"
+            "pattern": "^[a-z][a-z0-9_]*:(?!//)[^\\s]+$",
+            "maxLength": 200
           },
           "uniqueItems": true,
           "description": "IDs der Sorte in Verzeichnissen, als Kürzel und Nummer, etwa obstdoc oder Wikidata. Alle bezeichnen dieselbe Sorte, nur exakte Treffer. Eine ID macht die Bestimmung nicht sicherer. Bei Widerspruch gilt sorte.",
@@ -396,7 +409,8 @@
             "SEPP": "–",
             "treedoc": "obstdoc_id mit Kürzel obstdoc:",
             "Mundraub": "–"
-          }
+          },
+          "maxItems": 100
         },
         "pflanzjahr": {
           "type": "integer",
@@ -466,6 +480,9 @@
           "sorte": false,
           "sorte_ids": false
         }
+      },
+      "additionalProperties": {
+        "maxLength": 10000
       }
     }
   }

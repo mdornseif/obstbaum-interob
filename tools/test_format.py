@@ -51,10 +51,19 @@ class Format(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
     def test_ids_kuerzel_und_nummer(self):
-        for u in ("wikidata:Q504565", "obstdoc:479w7hfsm8", "obstdoc:herrenhaeuser-christbirne", "neu:abc-1"):
+        for u in ("wikidata:Q504565", "obstdoc:479w7hfsm8", "wikidata:504565", "neu:abc-1"):
             self.assertFalse(self.mit(sorte_ids=[u])[0], u)
-        for u in ("http://www.wikidata.org/entity/Q504565", "wikidata:504565", "Q504565", "obstdoc:", "urn:uuid:1"):
+        for u in ("http://www.wikidata.org/entity/Q504565", "Q504565", "obstdoc:", "neu:a b"):
             self.assertTrue(self.mit(sorte_ids=[u])[0], u)
+
+    def test_hoechstlaengen(self):
+        for s in (v.SCHEMA, *v.VERLAUF.values()):
+            for k, f in s["$defs"]["angaben"]["properties"].items():
+                if "enum" not in f and f["type"] in ("string", "array"):
+                    self.assertIn("maxLength", f.get("items", f), k)
+        self.assertFalse(self.mit(sorte="x" * 200, treedoc_notiz="x" * 10000)[0])
+        for f in ({"sorte": "x" * 201}, {"treedoc_notiz": "x" * 10001}, {"sorte_ids": [f"neu:{n}" for n in range(101)]}):
+            self.assertTrue(self.mit(**f)[0])
 
     def test_widerspruch_wird_gebuendelt(self):
         d = copy.deepcopy(BSP)

@@ -46,6 +46,11 @@ def grenzen(f):
         t.append(f"ab {f['minimum']}")
     if "maximum" in f:
         t.append(f"bis {f['maximum']}")
+    i = f.get("items") or {}
+    if "maxItems" in f and "maxLength" in i:
+        t.append(f"höchstens {f['maxItems']} Einträge mit je {i['maxLength']} Zeichen")
+    if "maxLength" in f:
+        t.append(f"höchstens {f['maxLength']} Zeichen")
     return ", ".join(t)
 
 

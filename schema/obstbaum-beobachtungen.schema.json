@@ -47,7 +47,8 @@
         },
         "id": {
           "type": "string",
-          "description": "Gleich properties.uri."
+          "description": "Gleich properties.uri.",
+          "maxLength": 2000
         },
         "geometry": {
           "type": "null",
@@ -93,7 +94,8 @@
             "SEPP": "uuid des Protokolls, je Merkmal eine eigene nötig",
             "treedoc": "id von Messwert oder Notiz",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 2000
         },
         "baum": {
           "type": "string",
@@ -107,7 +109,8 @@
             "SEPP": "Zuordnung zum Baum",
             "treedoc": "tree_id",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 2000
         },
         "zeitpunkt": {
           "type": "string",
@@ -123,7 +126,8 @@
             "SEPP": "Datum des Protokolls",
             "treedoc": "measured_at, observed_at",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 40
         },
         "merkmal": {
           "type": "string",
@@ -138,7 +142,8 @@
             "SEPP": "Beschriftung, etwa RS/Vitalität",
             "treedoc": "quantity; beim Foto state für jahresphase",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "wert": {
           "type": "number",
@@ -167,7 +172,8 @@
             "SEPP": "Text der Auswahl",
             "treedoc": "state am Foto",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "einheit": {
           "type": "string",
@@ -182,7 +188,8 @@
             "SEPP": "nicht bekannt",
             "treedoc": "unit",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "skala": {
           "type": "string",
@@ -224,7 +231,8 @@
             "SEPP": "–",
             "treedoc": "method",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "messhoehe_m": {
           "type": "number",
@@ -252,7 +260,8 @@
             "SEPP": "nicht bekannt",
             "treedoc": "created_by",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 200
         },
         "fotos": {
           "type": "array",
@@ -260,7 +269,8 @@
           "uniqueItems": true,
           "items": {
             "type": "string",
-            "pattern": "^(https?://|urn:)[^\\s]+$"
+            "pattern": "^(https?://|urn:)[^\\s]+$",
+            "maxLength": 2000
           },
           "description": "URIs der Fotos, die die Beobachtung belegen. Eine Beobachtung braucht kein Foto.",
           "examples": [
@@ -273,7 +283,8 @@
             "SEPP": "Fotos am Protokoll",
             "treedoc": "photo_id",
             "Mundraub": "–"
-          }
+          },
+          "maxItems": 100
         },
         "ersetzt": {
           "type": "string",
@@ -287,7 +298,8 @@
             "SEPP": "–",
             "treedoc": "–",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 2000
         },
         "bemerkung": {
           "type": "string",
@@ -301,7 +313,8 @@
             "SEPP": "Bemerkung",
             "treedoc": "note",
             "Mundraub": "–"
-          }
+          },
+          "maxLength": 10000
         }
       },
       "allOf": [
@@ -436,7 +449,10 @@
             }
           }
         }
-      ]
+      ],
+      "additionalProperties": {
+        "maxLength": 10000
+      }
     }
   }
 }
