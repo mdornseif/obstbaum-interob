@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTWURF: Obstbaum-Austauschformat, Verlauf: Fotos",
+  "description": "Angaben zu Fotos von Bäumen. Der Punkt ist der Standort der Kamera, nicht der des Baums.",
+  "x-stand": "Entwurf 0.2. Noch nicht stabil: Felder, Werte und Regeln können sich jederzeit ändern. Bitte noch nicht in Apps einbauen.",
+  "type": "object",
+  "required": [
+    "type",
+    "format_version",
+    "inhalt",
+    "features"
+  ],
+  "properties": {
+    "type": {
+      "const": "FeatureCollection",
+      "description": "Fester Wert aus GeoJSON."
+    },
+    "format_version": {
+      "const": "0.2",
+      "description": "Version dieses Formats."
+    },
+    "inhalt": {
+      "const": "fotos",
+      "description": "Sagt, was die Datei enthält."
+    },
+    "features": {
+      "type": "array",
+      "description": "Die Einträge.",
+      "items": {
+        "$ref": "#/$defs/eintrag"
+      }
+    }
+  },
+  "$defs": {
+    "eintrag": {
+      "type": "object",
+      "required": [
+        "type",
+        "id",
+        "geometry",
+        "properties"
+      ],
+      "properties": {
+        "type": {
+          "const": "Feature",
+          "description": "Fester Wert aus GeoJSON."
+        },
+        "id": {
+          "type": "string",
+          "description": "Gleich properties.uri."
+        },
+        "geometry": {
+          "description": "Standort der Kamera als Punkt in WGS84 oder null, wenn unbekannt.",
+          "anyOf": [
+            {
+              "type": "object",
+              "description": "Standort als Punkt in WGS84.",
+              "required": [
+                "type",
+                "coordinates"
+              ],
+              "properties": {
+                "type": {
+                  "const": "Point",
+                  "description": "Fester Wert aus GeoJSON."
+                },
+                "coordinates": {
+                  "type": "array",
+                  "description": "Reihenfolge Länge, Breite, wahlweise Höhe in Metern.",
+                  "examples": [
+                    [
+                      7.1415,
+                      51.1131
+                    ]
+                  ],
+                  "prefixItems": [
+                    {
+                      "type": "number",
+                      "minimum": -180,
+                      "maximum": 180
+                    },
+                    {
+                      "type": "number",
+                      "minimum": -90,
+                      "maximum": 90
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 3,
+                  "items": false
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "properties": {
+          "$ref": "#/$defs/angaben"
+        }
+      }
+    },
+    "angaben": {
+      "title": "Angaben zum Foto",
+      "description": "Eine Zeile ist ein Bild. Die Bilddatei liegt daneben oder im Netz.",
+      "type": "object",
+      "required": [
+        "uri",
+        "baum",
+        "datei",
+        "geaendert"
+      ],
+      "dependentRequired": {
+        "richtung_genauigkeit_grad": [
+          "richtung_grad"
+        ]
+      },
+      "properties": {
+        "uri": {
+          "type": "string",
+          "pattern": "^(https?://|urn:)[^\\s]+$",
+          "description": "Dauerhafte Kennung des Fotos. Jedes Bild hat eine eigene.",
+          "examples": [
+            "urn:uuid:5b1f0c52-8a0e-4c39-9d5e-3f6f7a1c2b90"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "id",
+            "SEPP": "Baumpflegefoto uuid, gilt für mehrere Bilder",
+            "treedoc": "id",
+            "Mundraub": "–"
+          }
+        },
+        "baum": {
+          "type": "string",
+          "pattern": "^(https?://|urn:)[^\\s]+$",
+          "description": "URI des Baums, zu dem der Eintrag gehört. Der Baum muss nicht in derselben Lieferung stehen.",
+          "examples": [
+            "https://treedoc.foxel.org/store/abc123/"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "baumId (intern)",
+            "SEPP": "Zuordnung zum Baum",
+            "treedoc": "tree_id",
+            "Mundraub": "–"
+          }
+        },
+        "datei": {
+          "type": "string",
+          "pattern": "^(https?://\\S+|(?!/)(?!.*\\.\\.)[^\\s:\\\\]+)$",
+          "description": "Webadresse des Bildes oder Pfad relativ zu dieser Datei.",
+          "examples": [
+            "fotos/5b1f0c52.jpg"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "nur lokal oder mit Anmeldung",
+            "SEPP": "nicht bekannt",
+            "treedoc": "store_key",
+            "Mundraub": "field_image"
+          }
+        },
+        "geaendert": {
+          "type": "string",
+          "description": "Wann die Angaben zum Foto zuletzt geändert wurden.",
+          "examples": [
+            "2026-12-22T12:00:00Z"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+          "x-entsprechung": {
+            "Baumbuch": "updatedAt",
+            "SEPP": "Bilder geändert am",
+            "treedoc": "saved_at des Baums",
+            "Mundraub": "–"
+          }
+        },
+        "aufgenommen": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+          "description": "Aufnahmezeitpunkt mit Zeitzone.",
+          "examples": [
+            "2026-04-24T15:20:00+02:00"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "aufgenommen",
+            "SEPP": "nicht bekannt",
+            "treedoc": "timestamp",
+            "Mundraub": "–"
+          }
+        },
+        "motiv": {
+          "type": "string",
+          "enum": [
+            "Gesamtbaum",
+            "Krone",
+            "Stamm",
+            "Rinde",
+            "Blatt",
+            "Blüte",
+            "Frucht",
+            "Wurzel",
+            "Schaden",
+            "Sonstige"
+          ],
+          "description": "Was auf dem Bild zu sehen ist.",
+          "examples": [
+            "Gesamtbaum"
+          ],
+          "x-werte": {
+            "Schaden": "Verletzung, Krankheit oder Schädling",
+            "Sonstige": "Alles andere, auch Schild oder Ernte"
+          },
+          "x-entsprechung": {
+            "Baumbuch": "zuordnung; „vor“ und „nach der Pflege“ werden später über die Maßnahme abgebildet",
+            "SEPP": "Fotozuordnung",
+            "treedoc": "topic",
+            "Mundraub": "–"
+          }
+        },
+        "lage_genauigkeit_m": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Genauigkeit der Kameraposition als Radius in Metern, gleiche Bedeutung wie beim Baum.",
+          "examples": [
+            2.5
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "nicht bekannt",
+            "treedoc": "gps_horiz_err_m",
+            "Mundraub": "–"
+          }
+        },
+        "richtung_grad": {
+          "type": "number",
+          "minimum": 0,
+          "exclusiveMaximum": 360,
+          "description": "Blickrichtung der Kamera in Grad: 0 ist geografisch Nord, 90 ist Ost.",
+          "examples": [
+            212
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "nicht bekannt",
+            "treedoc": "compass_deg",
+            "Mundraub": "–"
+          }
+        },
+        "richtung_genauigkeit_grad": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 180,
+          "description": "Genauigkeit der Blickrichtung, Abweichung nach beiden Seiten in Grad.",
+          "examples": [
+            10
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "nicht bekannt",
+            "treedoc": "–",
+            "Mundraub": "–"
+          }
+        },
+        "urheber": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Wer das Foto gemacht hat.",
+          "examples": [
+            "M. Muster"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "nicht bekannt",
+            "treedoc": "creator",
+            "Mundraub": "–"
+          }
+        },
+        "sha1": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$",
+          "description": "SHA-1 der Bilddatei. Damit fallen Dubletten und beschädigte Dateien auf.",
+          "examples": [
+            "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "–",
+            "treedoc": "–",
+            "Mundraub": "–"
+          }
+        },
+        "bemerkung": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Freier Text.",
+          "examples": [
+            "Alte Schnittwunde, überwallt"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "Bemerkung",
+            "treedoc": "description",
+            "Mundraub": "–"
+          }
+        }
+      }
+    }
+  }
+}

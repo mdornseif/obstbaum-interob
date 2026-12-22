@@ -7,14 +7,26 @@ Webseite: <https://mdornseif.github.io/obstbaum-interob/> mit Problem und Vergle
 
 - `schema/obstbaum-kern.schema.json`: Beschreibung des Austauschformats, einzige Quelle für Felder, Werte und Regeln
 - `data/obstarten.json`: gemeinsame Liste der Obstarten mit Kennungen
-- `examples/einfach.geojson`: einfaches Beispiel, nur Pflichtangaben
-- `examples/beispiel.geojson`: komplexes Beispiel mit allen Feldern
+- `schema/obstbaum-beobachtungen.schema.json`, `schema/obstbaum-fotos.schema.json`: der Verlauf eines Baums
+- [`examples/README.md`](examples/README.md): Testdaten in QField und QGIS ausprobieren
+- `examples/echt/`: **echte Daten** der Streuobstwiese der Naturschule Aggerbogen, als Export aus treedoc, im Austauschformat und als Projekt für QGIS und QField
+- `examples/synthetisch/`: **erfundene Daten**, jede Datei oder ihr Ordner trägt `SYNTHETISCH` im Namen: einfaches und komplexes Beispiel, Verlauf, eigene Formate der Programme
 - `docs/format.html`: Dokumentation, automatisch erzeugt, nicht von Hand ändern
 - `docs/index.html`: Startseite der Webseite, von Hand geschrieben: Problem und Vergleich von Mundraub, Baumbuch, SEPP, Erhalternetzwerk und treedoc
 
 ```bash
 python3 tools/build_docs.py                      # Dokumentation erzeugen
 python3 tools/build_docs.py --site _site         # schlichte Webseite erzeugen
-uv run tools/validate.py examples/beispiel.geojson   # Datei prüfen
+uv run tools/validate.py examples/synthetisch/komplex-SYNTHETISCH.geojson   # Datei prüfen
+python3 tools/gpkg.py hin ORDNER                 # GeoPackage für QGIS erzeugen
+python3 tools/aus_treedoc.py ARCHIV ORDNER       # tree.json aus dem treedoc-Archiv umwandeln
+python3 tools/gpkg.py zurueck DATEI ORDNER       # GeoPackage zurück in GeoJSON
 uv run tools/test_format.py                      # Tests
+```
+
+Projekt für QGIS und QField zu einem Ordner mit `obstbaum.gpkg` erzeugen (braucht Docker):
+
+```bash
+docker build -t obstbaum-qgis tools/qgis
+docker run --rm -v "$PWD:/w" obstbaum-qgis python3 /w/tools/qgis/projekt.py /w/ORDNER
 ```

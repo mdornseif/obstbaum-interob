@@ -1,0 +1,43 @@
+[
+  {
+    "id": "nc6bzmkmd014706rfda898to",
+    "quantity": "fruchtbehang",
+    "value": 3,
+    "method": "sichtbeurteilung",
+    "measured_at": "2026-09-20T10:00:00+02:00",
+    "created_at": "2026-09-20T08:01:00Z",
+    "tree_id": "abc123",
+    "created_by": "muster",
+    "tree_name": "Schöner aus Boskoop",
+    "lat": 51.1131,
+    "lon": 7.1415
+  },
+  {
+    "id": "tz4a98xxat96iws9zmbrgj3a",
+    "quantity": "stammumfang",
+    "value": 94,
+    "method": "messband",
+    "measured_at": "2026-04-24T15:30:00+02:00",
+    "created_at": "2026-04-24T14:00:00Z",
+    "tree_id": "abc123",
+    "created_by": "muster",
+    "tree_name": "Schöner aus Boskoop",
+    "lat": 51.1131,
+    "lon": 7.1415,
+    "unit": "cm"
+  },
+  {
+    "id": "pfh0haxfpzowht3oi213cqos",
+    "quantity": "vitalitaet",
+    "value": 1,
+    "method": "sichtbeurteilung",
+    "measured_at": "2026-04-24T15:25:00+02:00",
+    "created_at": "2026-04-24T14:00:00Z",
+    "tree_id": "abc123",
+    "created_by": "muster",
+    "tree_name": "Schöner aus Boskoop",
+    "lat": 51.1131,
+    "lon": 7.1415,
+    "photo_id": "f1a001"
+  }
+]

@@ -1,0 +1,224 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.1409,
+       51.1127
+      ],
+      [
+       7.1426,
+       51.1127
+      ],
+      [
+       7.1426,
+       51.1137
+      ],
+      [
+       7.1409,
+       51.1137
+      ],
+      [
+       7.1409,
+       51.1127
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "art": "Wiese",
+    "Name": "Beispielwiese",
+    "ID": "4b0a7a34-7c1b-4b0e-9a55-0d2f6f0c1a01",
+    "Gezählte Bäume": "3 × Birne"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.1415,
+     51.1131
+    ]
+   },
+   "properties": {
+    "art": "Baum",
+    "Baum-Nr.": "1",
+    "Wiese": "Beispielwiese",
+    "Obstart": "Apfel",
+    "Sorte": "Schöner aus Boskoop",
+    "Arbeitsname": "",
+    "Bestimmung": "gesichert",
+    "Breite": 51.1131,
+    "Länge": 7.1415,
+    "Genauigkeit (m)": 2.5,
+    "Stammform": "Hochstamm",
+    "Entwicklungsphase": "Vollertragsphase",
+    "Pflanzjahr": "1998",
+    "Geschätztes Alter (Jahre)": "",
+    "Stammumfang in 1,3 m (cm)": "94",
+    "Methusalem": "",
+    "Bemerkung (Baumbeschreibung)": "",
+    "Veredelung": "Kopfveredlung",
+    "Veredelungsdatum": "",
+    "Sorte Zwischenveredelung": "",
+    "Mehrsortenbaum": "",
+    "Bestimmt von": "M. Muster",
+    "Genetik der Sorte": "",
+    "Fruchtbehang": "viele",
+    "Reiserschnitteignung": "ja",
+    "Fruchtprobe genommen": "",
+    "Blattprobe genommen": "",
+    "Reiser schneiden": "",
+    "Reiser geschnitten": "",
+    "Wiedervorlage": "",
+    "Wuchsstärke Unterlage": "stark wachsend",
+    "Obstart der Unterlage": "",
+    "Sorte/Typ der Unterlage": "Bittenfelder Sämling",
+    "Herkunft": "",
+    "Genetik": "",
+    "Aussaatdatum": "",
+    "Anzuchtsform": "",
+    "Pflanzsystem": "",
+    "Pflanzdatum": "",
+    "Mehrfachpflanzung": "",
+    "Bodenzusatzstoffe": "",
+    "Bemerkung (Anzucht & Pflanzung)": "",
+    "Letzte Pflege": "2026-03-02",
+    "Maßnahmen zuletzt": "Kronenauslichtung, Fruchtholzschnitt",
+    "Pflege fällig": "2028-03-02",
+    "Fotos": 2,
+    "Erfasst am": "2026-03-02",
+    "Geändert am": "2026-10-03",
+    "ID": "7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.1421,
+     51.1134
+    ]
+   },
+   "properties": {
+    "art": "Baum",
+    "Baum-Nr.": "2",
+    "Wiese": "Beispielwiese",
+    "Obstart": "Zwetschge",
+    "Sorte": "",
+    "Arbeitsname": "Zwetschge am Tor",
+    "Bestimmung": "unbestimmt",
+    "Breite": 51.1134,
+    "Länge": 7.1421,
+    "Genauigkeit (m)": 4,
+    "Stammform": "Halbstamm",
+    "Entwicklungsphase": "Altersphase",
+    "Pflanzjahr": "",
+    "Geschätztes Alter (Jahre)": "",
+    "Stammumfang in 1,3 m (cm)": "",
+    "Methusalem": "",
+    "Bemerkung (Baumbeschreibung)": "Stamm hohl; Specht",
+    "Veredelung": "",
+    "Veredelungsdatum": "",
+    "Sorte Zwischenveredelung": "",
+    "Mehrsortenbaum": "",
+    "Bestimmt von": "",
+    "Genetik der Sorte": "",
+    "Fruchtbehang": "",
+    "Reiserschnitteignung": "",
+    "Fruchtprobe genommen": "",
+    "Blattprobe genommen": "ja",
+    "Reiser schneiden": "",
+    "Reiser geschnitten": "",
+    "Wiedervorlage": "",
+    "Wuchsstärke Unterlage": "",
+    "Obstart der Unterlage": "",
+    "Sorte/Typ der Unterlage": "",
+    "Herkunft": "",
+    "Genetik": "",
+    "Aussaatdatum": "",
+    "Anzuchtsform": "",
+    "Pflanzsystem": "",
+    "Pflanzdatum": "",
+    "Mehrfachpflanzung": "",
+    "Bodenzusatzstoffe": "",
+    "Bemerkung (Anzucht & Pflanzung)": "",
+    "Letzte Pflege": "",
+    "Maßnahmen zuletzt": "",
+    "Pflege fällig": "",
+    "Fotos": 0,
+    "Erfasst am": "2026-03-02",
+    "Geändert am": "2026-03-02",
+    "ID": "0b9d7a52-61c4-4f0e-8a37-5d2c9e1f7b60"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.1418,
+     51.1129
+    ]
+   },
+   "properties": {
+    "art": "Baum",
+    "Baum-Nr.": "3",
+    "Wiese": "Beispielwiese",
+    "Obstart": "Birne",
+    "Sorte": "Gute Graue",
+    "Arbeitsname": "",
+    "Bestimmung": "Vermutung",
+    "Breite": 51.1129,
+    "Länge": 7.1418,
+    "Genauigkeit (m)": 3,
+    "Stammform": "Hochstamm",
+    "Entwicklungsphase": "Jugendphase",
+    "Pflanzjahr": "2023",
+    "Geschätztes Alter (Jahre)": "",
+    "Stammumfang in 1,3 m (cm)": "",
+    "Methusalem": "",
+    "Bemerkung (Baumbeschreibung)": "",
+    "Veredelung": "",
+    "Veredelungsdatum": "",
+    "Sorte Zwischenveredelung": "",
+    "Mehrsortenbaum": "",
+    "Bestimmt von": "",
+    "Genetik der Sorte": "",
+    "Fruchtbehang": "",
+    "Reiserschnitteignung": "",
+    "Fruchtprobe genommen": "",
+    "Blattprobe genommen": "",
+    "Reiser schneiden": "",
+    "Reiser geschnitten": "",
+    "Wiedervorlage": "",
+    "Wuchsstärke Unterlage": "",
+    "Obstart der Unterlage": "",
+    "Sorte/Typ der Unterlage": "",
+    "Herkunft": "",
+    "Genetik": "",
+    "Aussaatdatum": "",
+    "Anzuchtsform": "",
+    "Pflanzsystem": "",
+    "Pflanzdatum": "",
+    "Mehrfachpflanzung": "",
+    "Bodenzusatzstoffe": "Mykorrhiza, Schafwolle",
+    "Bemerkung (Anzucht & Pflanzung)": "",
+    "Letzte Pflege": "2026-03-02",
+    "Maßnahmen zuletzt": "Aufbauschnitt (Kronenmodell), Baumscheibe bearbeiten",
+    "Pflege fällig": "2027-03-02",
+    "Fotos": 0,
+    "Erfasst am": "2026-03-02",
+    "Geändert am": "2026-03-02",
+    "ID": "c1d5a9f3-28e7-4a6b-b0c4-91e2f7a3d608"
+   }
+  }
+ ]
+}
