@@ -1,0 +1,382 @@
+{
+  "beschreibung": "Gemeinsame Liste der Obstarten. Kennungen am 2026-12-22 bei Wikidata abgefragt.",
+  "obstarten": [
+    {
+      "obstart": "Apfel",
+      "weitere_namen": [
+        "Kulturapfel",
+        "Kultur-Apfel",
+        "Apfelbaum",
+        "Mostapfel"
+      ],
+      "obstart_lat": "Malus domestica",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q18674606",
+        "https://www.gbif.org/species/3001244",
+        "https://gd.eppo.int/taxon/MABSD"
+      ]
+    },
+    {
+      "obstart": "Birne",
+      "weitere_namen": [
+        "Kultur-Birne",
+        "Birnbaum",
+        "Mostbirne"
+      ],
+      "obstart_lat": "Pyrus communis",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q146281",
+        "https://www.gbif.org/species/5362573",
+        "https://gd.eppo.int/taxon/PYUCO"
+      ]
+    },
+    {
+      "obstart": "Kirsche",
+      "weitere_namen": [],
+      "obstart_lat": "Prunus",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q190545",
+        "https://www.gbif.org/species/3020559",
+        "https://gd.eppo.int/taxon/1PRNG"
+      ]
+    },
+    {
+      "obstart": "Süßkirsche",
+      "weitere_namen": [
+        "Vogelkirsche"
+      ],
+      "obstart_lat": "Prunus avium",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q165137",
+        "https://www.gbif.org/species/3020791",
+        "https://gd.eppo.int/taxon/PRNAV"
+      ]
+    },
+    {
+      "obstart": "Sauerkirsche",
+      "weitere_namen": [
+        "Weichsel"
+      ],
+      "obstart_lat": "Prunus cerasus",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q131517",
+        "https://www.gbif.org/species/3021922",
+        "https://gd.eppo.int/taxon/PRNCE"
+      ]
+    },
+    {
+      "obstart": "Bastardkirsche",
+      "weitere_namen": [],
+      "obstart_lat": "Prunus gondouinii",
+      "lat_synonyme": [
+        "Prunus × gondouinii"
+      ],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q3408659",
+        "https://www.gbif.org/species/3023096",
+        "https://gd.eppo.int/taxon/PRNGO"
+      ]
+    },
+    {
+      "obstart": "Pflaume",
+      "weitere_namen": [],
+      "obstart_lat": "Prunus domestica",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q44120",
+        "https://www.gbif.org/species/3021365",
+        "https://gd.eppo.int/taxon/PRNDO"
+      ]
+    },
+    {
+      "obstart": "Zwetschge",
+      "weitere_namen": [
+        "Zwetsche",
+        "Zwetschke",
+        "Hauszwetschge"
+      ],
+      "obstart_lat": "Prunus domestica subsp. domestica",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q13223298",
+        "https://www.gbif.org/species/6369140"
+      ]
+    },
+    {
+      "obstart": "Mirabelle",
+      "weitere_namen": [],
+      "obstart_lat": "Prunus domestica subsp. syriaca",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q149741",
+        "https://www.gbif.org/species/3023671",
+        "https://gd.eppo.int/taxon/PRNDS"
+      ]
+    },
+    {
+      "obstart": "Reneklode",
+      "weitere_namen": [
+        "Reineclaude",
+        "Ringlotte",
+        "Edel-Pflaume"
+      ],
+      "obstart_lat": "Prunus domestica subsp. italica",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q1283218",
+        "https://www.gbif.org/species/3023669"
+      ]
+    },
+    {
+      "obstart": "Kirschpflaume",
+      "weitere_namen": [
+        "Myrobalane",
+        "Kirschpflaume (Myrobalane)"
+      ],
+      "obstart_lat": "Prunus cerasifera",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q146951",
+        "https://www.gbif.org/species/3021730",
+        "https://gd.eppo.int/taxon/PRNCF"
+      ]
+    },
+    {
+      "obstart": "Walnuss",
+      "weitere_namen": [
+        "Echte Walnuss"
+      ],
+      "obstart_lat": "Juglans regia",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q46871",
+        "https://www.gbif.org/species/3054368",
+        "https://gd.eppo.int/taxon/IUGRE"
+      ]
+    },
+    {
+      "obstart": "Quitte",
+      "weitere_namen": [],
+      "obstart_lat": "Cydonia oblonga",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q43300",
+        "https://www.gbif.org/species/5362215",
+        "https://gd.eppo.int/taxon/CYDOB"
+      ]
+    },
+    {
+      "obstart": "Pfirsich",
+      "weitere_namen": [],
+      "obstart_lat": "Prunus persica",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q13189",
+        "https://www.gbif.org/species/3022511",
+        "https://gd.eppo.int/taxon/PRNPS"
+      ]
+    },
+    {
+      "obstart": "Aprikose",
+      "weitere_namen": [
+        "Marille"
+      ],
+      "obstart_lat": "Prunus armeniaca",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q37453",
+        "https://www.gbif.org/species/3021245",
+        "https://gd.eppo.int/taxon/PRNAR"
+      ]
+    },
+    {
+      "obstart": "Mandel",
+      "weitere_namen": [],
+      "obstart_lat": "Prunus dulcis",
+      "lat_synonyme": [
+        "Prunus amygdalus"
+      ],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q39918",
+        "https://www.gbif.org/species/3022502",
+        "https://gd.eppo.int/taxon/PRNDU"
+      ]
+    },
+    {
+      "obstart": "Speierling",
+      "weitere_namen": [],
+      "obstart_lat": "Sorbus domestica",
+      "lat_synonyme": [
+        "Cormus domestica"
+      ],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q159558",
+        "https://www.gbif.org/species/3013206",
+        "https://gd.eppo.int/taxon/SOUDO"
+      ]
+    },
+    {
+      "obstart": "Elsbeere",
+      "weitere_namen": [],
+      "obstart_lat": "Sorbus torminalis",
+      "lat_synonyme": [
+        "Torminalis glaberrima"
+      ],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q147459",
+        "https://www.gbif.org/species/3012567",
+        "https://gd.eppo.int/taxon/SOUTO"
+      ]
+    },
+    {
+      "obstart": "Eberesche",
+      "weitere_namen": [
+        "Vogelbeere"
+      ],
+      "obstart_lat": "Sorbus aucuparia",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q146198",
+        "https://www.gbif.org/species/3012167",
+        "https://gd.eppo.int/taxon/SOUAU"
+      ]
+    },
+    {
+      "obstart": "Esskastanie",
+      "weitere_namen": [
+        "Edelkastanie",
+        "Marone"
+      ],
+      "obstart_lat": "Castanea sativa",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q22699",
+        "https://www.gbif.org/species/5333294",
+        "https://gd.eppo.int/taxon/CSNSA"
+      ]
+    },
+    {
+      "obstart": "Haselnuss",
+      "weitere_namen": [
+        "Hasel",
+        "Gemeine Hasel"
+      ],
+      "obstart_lat": "Corylus avellana",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q124969",
+        "https://www.gbif.org/species/2875979",
+        "https://gd.eppo.int/taxon/CYLAV"
+      ]
+    },
+    {
+      "obstart": "Mispel",
+      "weitere_namen": [],
+      "obstart_lat": "Mespilus germanica",
+      "lat_synonyme": [
+        "Crataegus germanica"
+      ],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q146186",
+        "https://www.gbif.org/species/3031774",
+        "https://gd.eppo.int/taxon/MSPGE"
+      ]
+    },
+    {
+      "obstart": "Kornelkirsche",
+      "weitere_namen": [
+        "Herlitze"
+      ],
+      "obstart_lat": "Cornus mas",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q158642",
+        "https://www.gbif.org/species/3082263",
+        "https://gd.eppo.int/taxon/CRWMS"
+      ]
+    },
+    {
+      "obstart": "Maulbeere",
+      "weitere_namen": [],
+      "obstart_lat": "Morus",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q44789",
+        "https://www.gbif.org/species/2984545"
+      ]
+    },
+    {
+      "obstart": "Holunder",
+      "weitere_namen": [
+        "Schwarzer Holunder"
+      ],
+      "obstart_lat": "Sambucus nigra",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q22701",
+        "https://www.gbif.org/species/2888728",
+        "https://gd.eppo.int/taxon/SAMNI"
+      ]
+    },
+    {
+      "obstart": "Weißdorn",
+      "weitere_namen": [],
+      "obstart_lat": "Crataegus",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q132557",
+        "https://www.gbif.org/species/3013395",
+        "https://gd.eppo.int/taxon/1CSCG"
+      ]
+    },
+    {
+      "obstart": "Johannisbeere",
+      "weitere_namen": [],
+      "obstart_lat": "Ribes",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q22691",
+        "https://www.gbif.org/species/2986095",
+        "https://gd.eppo.int/taxon/1RIBG"
+      ]
+    },
+    {
+      "obstart": "Stachelbeere",
+      "weitere_namen": [],
+      "obstart_lat": "Ribes uva-crispa",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q41503",
+        "https://www.gbif.org/species/2986185",
+        "https://gd.eppo.int/taxon/RIBUC"
+      ]
+    },
+    {
+      "obstart": "Rosskastanie",
+      "weitere_namen": [],
+      "obstart_lat": "Aesculus hippocastanum",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q26899",
+        "https://www.gbif.org/species/3189815",
+        "https://gd.eppo.int/taxon/AECHI"
+      ]
+    },
+    {
+      "obstart": "Ahorn",
+      "weitere_namen": [],
+      "obstart_lat": "Acer",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "http://www.wikidata.org/entity/Q42292",
+        "https://www.gbif.org/species/3189834",
+        "https://gd.eppo.int/taxon/1ACRG"
+      ]
+    }
+  ]
+}

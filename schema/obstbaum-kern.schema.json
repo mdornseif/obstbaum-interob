@@ -1,0 +1,444 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Obstbaum-Austauschformat, Kern",
+  "description": "Ein Profil von GeoJSON (RFC 7946) für den Austausch von Obstbäumen zwischen Apps. Es überträgt den aktuellen Stand der Stammdaten. Pflege, Bonituren, Messungen, Fotos und Flächen gehören nicht zum Kern.",
+  "x-stand": "Entwurf 0.1",
+  "x-regeln": [
+    "id und properties.uri sind zeichengenau gleich. Jede URI kommt in einer Datei nur einmal vor.",
+    "Fremde URIs und unbekannte zusätzliche Felder werden beim Import bewahrt und wieder ausgegeben. Geht das nicht, meldet die App den Verlust.",
+    "Eine URI muss nicht erreichbar sein. Ein Import darf nicht davon abhängen, dass sie sich öffnen lässt.",
+    "Eine URI macht Daten nicht öffentlich. Die Seite dahinter darf eine Anmeldung verlangen.",
+    "Fehlende Angaben werden weggelassen, nicht als null, 0 oder leerer Text geschrieben.",
+    "Widersprechen sich obstart, obstart_lat und obstart_ids, wird das gemeldet und nicht stillschweigend korrigiert.",
+    "Zusätzliche Felder tragen den Namen ihres Systems voran, zum Beispiel treedoc_position.",
+    "Im CSV heißen die Spalten wie die Felder, dazu laenge und breite. Mehrere URIs stehen durch Leerzeichen getrennt in einer Zelle."
+  ],
+  "type": "object",
+  "required": [
+    "type",
+    "format_version",
+    "features"
+  ],
+  "properties": {
+    "type": {
+      "const": "FeatureCollection",
+      "description": "Fester Wert aus GeoJSON."
+    },
+    "format_version": {
+      "const": "0.1",
+      "description": "Version dieses Formats."
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/baum"
+      },
+      "description": "Die Bäume."
+    }
+  },
+  "$defs": {
+    "baum": {
+      "title": "Baum",
+      "description": "Ein Baum als GeoJSON-Feature.",
+      "type": "object",
+      "required": [
+        "type",
+        "id",
+        "geometry",
+        "properties"
+      ],
+      "properties": {
+        "type": {
+          "const": "Feature",
+          "description": "Fester Wert aus GeoJSON."
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^(https?://|urn:)[^\\s]+$",
+          "description": "URI des Baums, gleich properties.uri."
+        },
+        "geometry": {
+          "type": "object",
+          "description": "Standort als Punkt in WGS84.",
+          "required": [
+            "type",
+            "coordinates"
+          ],
+          "properties": {
+            "type": {
+              "const": "Point",
+              "description": "Fester Wert aus GeoJSON."
+            },
+            "coordinates": {
+              "type": "array",
+              "description": "Reihenfolge Länge, Breite, wahlweise Höhe in Metern.",
+              "examples": [
+                [
+                  7.1415,
+                  51.1131
+                ]
+              ],
+              "prefixItems": [
+                {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 3,
+              "items": false
+            }
+          }
+        },
+        "properties": {
+          "$ref": "#/$defs/angaben"
+        }
+      }
+    },
+    "angaben": {
+      "title": "Angaben zum Baum",
+      "description": "Die Felder unter properties. Alle sind flach, damit sie auch in GIS-Tabellen und CSV passen.",
+      "type": "object",
+      "required": [
+        "uri",
+        "status",
+        "geaendert",
+        "obstart"
+      ],
+      "properties": {
+        "uri": {
+          "type": "string",
+          "description": "Dauerhafter, weltweit eindeutiger Name des Baums. Er bezeichnet den Baum, nicht den Platz, und wird nie neu vergeben. Apps ohne öffentliche Seiten verwenden urn:uuid. Derselbe Wert steht als id am Feature.",
+          "examples": [
+            "https://treedoc.foxel.org/store/abc123/"
+          ],
+          "pattern": "^(https?://|urn:)[^\\s]+$",
+          "x-entsprechung": {
+            "Baumbuch": "ID als urn:uuid",
+            "SEPP": "Baum-uuid als urn:uuid",
+            "treedoc": "https://treedoc.foxel.org/store/{id}/",
+            "Mundraub": "https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen"
+          }
+        },
+        "gleicher_baum": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(https?://|urn:)[^\\s]+$"
+          },
+          "uniqueItems": true,
+          "description": "URIs, unter denen andere Systeme denselben Baum führen. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben.",
+          "examples": [
+            [
+              "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
+            ]
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "–",
+            "treedoc": "osm.id als OSM-Adresse",
+            "Mundraub": "–"
+          }
+        },
+        "vorgaenger": {
+          "type": "string",
+          "description": "URI des Baums, der vorher an diesem Platz stand und durch diesen ersetzt wurde.",
+          "examples": [
+            "https://treedoc.foxel.org/store/xyz789/"
+          ],
+          "pattern": "^(https?://|urn:)[^\\s]+$",
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "–",
+            "treedoc": "vorgaenger_tree_id",
+            "Mundraub": "–"
+          }
+        },
+        "baumnummer": {
+          "type": "string",
+          "description": "Nummer oder Bezeichnung vor Ort, etwa auf dem Schild. Nur innerhalb eines Bestands eindeutig. Immer Text, damit führende Nullen erhalten bleiben.",
+          "examples": [
+            "017"
+          ],
+          "minLength": 1,
+          "x-entsprechung": {
+            "Baumbuch": "Baum-Nr.",
+            "SEPP": "Baumnummer",
+            "treedoc": "loc_name",
+            "Mundraub": "–"
+          }
+        },
+        "status": {
+          "type": "string",
+          "description": "Zustand des Baums. Darf nie weggelassen werden, sonst erscheinen gerodete Bäume als stehende.",
+          "examples": [
+            "stehend"
+          ],
+          "enum": [
+            "stehend",
+            "abgestorben",
+            "gerodet",
+            "unbekannt"
+          ],
+          "x-werte": {
+            "stehend": "Der Baum steht und lebt.",
+            "abgestorben": "Der Baum steht noch, lebt aber nicht mehr.",
+            "gerodet": "Der Baum ist nicht mehr vorhanden.",
+            "unbekannt": "Es liegt keine Angabe vor."
+          },
+          "x-entsprechung": {
+            "Baumbuch": "aus Vitalität „abgestorben“",
+            "SEPP": "aus Vitalität „abgestorben“",
+            "treedoc": "status: aktiv wird stehend",
+            "Mundraub": "–"
+          }
+        },
+        "geaendert": {
+          "type": "string",
+          "description": "Zeitpunkt der letzten inhaltlichen Änderung im Herkunftssystem, mit Zeitzone.",
+          "examples": [
+            "2026-12-22T12:00:00Z"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+          "x-entsprechung": {
+            "Baumbuch": "Geändert am, nur Tagesdatum",
+            "SEPP": "Geändert am",
+            "treedoc": "letzte Änderung",
+            "Mundraub": "–"
+          }
+        },
+        "lage_genauigkeit_m": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Geschätzte Genauigkeit der Lage als Radius in Metern. Fehlt sie, ist sie unbekannt.",
+          "examples": [
+            2.5
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "Genauigkeit (m)",
+            "SEPP": "nicht bekannt",
+            "treedoc": "estimate.error_m, nur bei Quelle estimate",
+            "Mundraub": "–"
+          }
+        },
+        "obstart": {
+          "type": "string",
+          "description": "Gebräuchlicher deutscher Name aus der gemeinsamen Liste, so genau wie die Beobachtung: Wer nur „Kirsche“ weiß, schreibt „Kirsche“.",
+          "examples": [
+            "Zwetschge"
+          ],
+          "enum": [
+            "Apfel",
+            "Birne",
+            "Kirsche",
+            "Süßkirsche",
+            "Sauerkirsche",
+            "Bastardkirsche",
+            "Pflaume",
+            "Zwetschge",
+            "Mirabelle",
+            "Reneklode",
+            "Kirschpflaume",
+            "Walnuss",
+            "Quitte",
+            "Pfirsich",
+            "Aprikose",
+            "Mandel",
+            "Speierling",
+            "Elsbeere",
+            "Eberesche",
+            "Esskastanie",
+            "Haselnuss",
+            "Mispel",
+            "Kornelkirsche",
+            "Maulbeere",
+            "Holunder",
+            "Weißdorn",
+            "Johannisbeere",
+            "Stachelbeere",
+            "Rosskastanie",
+            "Ahorn",
+            "Sonstige",
+            "unbekannt"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "Obstart",
+            "SEPP": "Obstart",
+            "treedoc": "aus species abgeleitet",
+            "Mundraub": "tid, Kategorie"
+          }
+        },
+        "obstart_lat": {
+          "type": "string",
+          "description": "Botanischer Name ohne Autorenangabe, bei Bedarf mit Unterart.",
+          "examples": [
+            "Prunus domestica subsp. domestica"
+          ],
+          "minLength": 1,
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "nicht bekannt",
+            "treedoc": "species",
+            "Mundraub": "–"
+          }
+        },
+        "obstart_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(https?://|urn:)[^\\s]+$"
+          },
+          "uniqueItems": true,
+          "description": "URIs der Obstart in Verzeichnissen. Bevorzugt Wikidata, dazu GBIF und EPPO. Alle bezeichnen dieselbe Obstart. Werte aus der gemeinsamen Liste übernehmen, nicht über den Namen suchen.",
+          "examples": [
+            [
+              "http://www.wikidata.org/entity/Q13223298",
+              "https://www.gbif.org/species/6369140"
+            ]
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "–",
+            "treedoc": "–",
+            "Mundraub": "–"
+          }
+        },
+        "sorte": {
+          "type": "string",
+          "description": "Sortenname, wie ihn der Mensch notiert hat. IDs ergänzen ihn, überschreiben ihn aber nie.",
+          "examples": [
+            "Boskoop"
+          ],
+          "minLength": 1,
+          "x-entsprechung": {
+            "Baumbuch": "Sorte",
+            "SEPP": "Sorte",
+            "treedoc": "sorte",
+            "Mundraub": "nur im Freitext"
+          }
+        },
+        "sorte_bestimmung": {
+          "type": "string",
+          "description": "Wie sicher die Sorte bestimmt ist. Fehlt das Feld, ist die Sicherheit unbekannt; sie darf dann nicht als gesichert gelten.",
+          "examples": [
+            "vermutet"
+          ],
+          "enum": [
+            "gesichert",
+            "vermutet",
+            "unbestimmt"
+          ],
+          "x-werte": {
+            "gesichert": "Die Sorte wurde verlässlich bestimmt.",
+            "vermutet": "Es gibt eine Vermutung.",
+            "unbestimmt": "Die Sorte ist nicht bekannt. Dann entfallen sorte und sorte_ids."
+          },
+          "x-entsprechung": {
+            "Baumbuch": "Bestimmung: Vermutung wird vermutet",
+            "SEPP": "Stand der Sortenbestimmung",
+            "treedoc": "–",
+            "Mundraub": "–"
+          }
+        },
+        "sorte_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(https?://|urn:)[^\\s]+$"
+          },
+          "uniqueItems": true,
+          "description": "URIs der Sorte in Verzeichnissen, etwa obstdoc oder Wikidata. Alle bezeichnen dieselbe Sorte, nur exakte Treffer. Eine ID macht die Bestimmung nicht sicherer.",
+          "examples": [
+            [
+              "https://treedoc.foxel.org/sorten/479w7hfsm8/",
+              "http://www.wikidata.org/entity/Q504565"
+            ]
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "–",
+            "SEPP": "–",
+            "treedoc": "obstdoc_id als URI",
+            "Mundraub": "–"
+          }
+        },
+        "pflanzjahr": {
+          "type": "integer",
+          "minimum": 1500,
+          "maximum": 2200,
+          "description": "Jahr der Pflanzung am heutigen Platz. Geschätzte Jahre gehören nicht hierher.",
+          "examples": [
+            1998
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "Pflanzjahr",
+            "SEPP": "Pflanzjahr",
+            "treedoc": "pflanzjahr",
+            "Mundraub": "–"
+          }
+        },
+        "stammform": {
+          "type": "string",
+          "description": "Erziehungsform des Baums. Vermehrungsarten wie Veredelung oder Sämling gehören nicht hierher.",
+          "examples": [
+            "Hochstamm"
+          ],
+          "enum": [
+            "Hochstamm",
+            "Halbstamm",
+            "Niederstamm",
+            "Heister",
+            "Busch",
+            "Spindel",
+            "Säule",
+            "Spalier",
+            "Sonstige",
+            "unbekannt"
+          ],
+          "x-werte": {
+            "Hochstamm": "Stammhöhe ab 1,60 m (nach Baumbuch)",
+            "Halbstamm": "Stammhöhe 1 bis 1,60 m (nach Baumbuch)",
+            "Niederstamm": "Stammhöhe unter 1 m (nach Baumbuch)",
+            "Sonstige": "Andere Form, im Baumbuch „Sonderform“ oder „Sonstige“",
+            "unbekannt": "Nicht erkennbar, im Baumbuch „unklar“"
+          },
+          "x-entsprechung": {
+            "Baumbuch": "Stammform",
+            "SEPP": "Stammform",
+            "treedoc": "baumform",
+            "Mundraub": "–"
+          }
+        }
+      },
+      "dependentRequired": {
+        "sorte_ids": [
+          "sorte"
+        ]
+      },
+      "if": {
+        "required": [
+          "sorte_bestimmung"
+        ],
+        "properties": {
+          "sorte_bestimmung": {
+            "const": "unbestimmt"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sorte": false,
+          "sorte_ids": false
+        }
+      }
+    }
+  }
+}

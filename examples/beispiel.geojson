@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "format_version": "0.1",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/abc123/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1415,
+          51.1131
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/abc123/",
+        "gleicher_baum": [
+          "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
+        ],
+        "vorgaenger": "https://treedoc.foxel.org/store/xyz789/",
+        "baumnummer": "017",
+        "status": "stehend",
+        "geaendert": "2026-12-22T12:00:00Z",
+        "lage_genauigkeit_m": 2.5,
+        "obstart": "Apfel",
+        "obstart_lat": "Malus domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q18674606",
+          "https://www.gbif.org/species/3001244",
+          "https://gd.eppo.int/taxon/MABSD"
+        ],
+        "sorte": "Boskoop",
+        "sorte_bestimmung": "vermutet",
+        "sorte_ids": [
+          "https://treedoc.foxel.org/sorten/479w7hfsm8/",
+          "http://www.wikidata.org/entity/Q504565"
+        ],
+        "pflanzjahr": 1998,
+        "stammform": "Hochstamm"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "https://treedoc.foxel.org/store/xyz789/",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1415,
+          51.1131
+        ]
+      },
+      "properties": {
+        "uri": "https://treedoc.foxel.org/store/xyz789/",
+        "status": "gerodet",
+        "geaendert": "1998-03-01T00:00:00Z",
+        "obstart": "unbekannt"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:uuid:0b9d7a52-61c4-4f0e-8a37-5d2c9e1f7b60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1421,
+          51.1134
+        ]
+      },
+      "properties": {
+        "uri": "urn:uuid:0b9d7a52-61c4-4f0e-8a37-5d2c9e1f7b60",
+        "status": "stehend",
+        "geaendert": "2026-10-03T14:20:00+02:00",
+        "obstart": "Zwetschge",
+        "obstart_lat": "Prunus domestica subsp. domestica",
+        "obstart_ids": [
+          "http://www.wikidata.org/entity/Q13223298",
+          "https://www.gbif.org/species/6369140"
+        ],
+        "sorte_bestimmung": "unbestimmt",
+        "stammform": "Halbstamm"
+      }
+    }
+  ]
+}
