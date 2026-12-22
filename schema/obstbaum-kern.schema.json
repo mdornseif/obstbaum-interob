@@ -213,7 +213,7 @@
             "SEPP": "Baumnummer",
             "treedoc": "loc_name",
             "Mundraub": "–",
-            "OpenStreetMap": "ref, manchmal loc_name"
+            "OpenStreetMap": "loc_name, manchmal ref"
           },
           "maxLength": 200
         },
