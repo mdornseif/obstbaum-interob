@@ -1,4 +1,5 @@
 {
+  "$schema": "https://mdornseif.github.io/obstbaum-interob/obstbaum-kern.schema.json",
   "type": "FeatureCollection",
   "format_version": "0.1",
   "features": [

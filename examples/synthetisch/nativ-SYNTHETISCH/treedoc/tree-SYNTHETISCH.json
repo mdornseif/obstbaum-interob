@@ -16,18 +16,18 @@
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
   "vorgaenger_tree_id": "xyz789",
-  "estimate": {
-    "lat": 51.1131,
-    "lon": 7.1415,
-    "error_m": 2.5,
-    "rays": 2,
-    "altitude": 212.0
-  },
-  "location": {
-    "lat": 51.1131,
-    "lon": 7.1415,
-    "source": "estimate"
-  },
+  "species_wikidata": "Q18674606",
+  "bongert_id": "bsp001",
+  "bongert_name": "Beispielwiese",
+  "bongert_url": "https://treedoc.foxel.org/bongert/bsp001/",
+  "lat": 51.1131,
+  "lon": 7.1415,
+  "location_source": "estimate",
+  "estimate_lat": 51.1131,
+  "estimate_lon": 7.1415,
+  "estimate_error_m": 2.5,
+  "estimate_rays": 2,
+  "estimate_altitude": 212.0,
   "photos": [
     {
       "id": "f1a001",

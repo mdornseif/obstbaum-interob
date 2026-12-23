@@ -42,6 +42,15 @@ class Format(unittest.TestCase):
         self.assertEqual(set(einfach["features"][0]["properties"]), set(angaben["required"]))
         self.assertEqual(set(BSP["features"][0]["properties"]), set(angaben["properties"]))
 
+    def test_verweis_auf_schema(self):
+        for n, s in {"kern": v.SCHEMA, **v.VERLAUF}.items():
+            self.assertIn("$schema", s["required"])
+            datei = s["properties"]["$schema"]["const"].rsplit("/", 1)[1]
+            self.assertEqual(datei, f"obstbaum-{n}.schema.json")
+            self.assertIn(f"schema/{datei}", build_docs.DATEIEN)  # sonst fehlt sie auf der Webseite
+        for d in ({k: x for k, x in BSP.items() if k != "$schema"}, BSP | {"$schema": "https://example.org/x.json"}):
+            self.assertTrue(v.pruefe(d)[0])
+
     def test_obstarten_gleich_schema(self):
         enum = v.SCHEMA["$defs"]["angaben"]["properties"]["obstart"]["enum"]
         self.assertEqual(enum, [*v.ARTEN, "Sonstige", "unbekannt"])

@@ -5,12 +5,17 @@
   "x-stand": "Entwurf 0.2. Noch nicht stabil: Felder, Werte und Regeln können sich jederzeit ändern. Bitte noch nicht in Apps einbauen.",
   "type": "object",
   "required": [
+    "$schema",
     "type",
     "format_version",
     "inhalt",
     "features"
   ],
   "properties": {
+    "$schema": {
+      "const": "https://mdornseif.github.io/obstbaum-interob/obstbaum-beobachtungen.schema.json",
+      "description": "Verweis auf das Schema, nach dem die Datei aufgebaut ist. Zurzeit zeigt er immer auf den neuesten Entwurf, später auf eine feste Version. Ein Import muss die Adresse nicht abrufen."
+    },
     "type": {
       "const": "FeatureCollection",
       "description": "Fester Wert aus GeoJSON."

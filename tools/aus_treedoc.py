@@ -26,6 +26,7 @@ UNGEKLAERT = {"vitalitaet", "fruchtbehang"}  # keine vereinbarte Skala, wird nic
 
 
 ARCHIV = "https://treedoc.foxel.org/"
+SCHEMA = "https://mdornseif.github.io/obstbaum-interob/obstbaum-{}.schema.json"
 
 
 def baum_uri(i):
@@ -83,7 +84,7 @@ def foto(t, p, ordner):
 
 
 def umwandeln(baeume, ordner, messwerte=(), auswahl=None):
-    s = lambda v, i, f: {"type": "FeatureCollection", "format_version": v, **({"inhalt": i} if i else {}), "features": f}
+    s = lambda v, i, f: {"$schema": SCHEMA.format(i or "kern"), "type": "FeatureCollection", "format_version": v, **({"inhalt": i} if i else {}), "features": f}
     fotos = [foto(t, p, ordner) for t in baeume for p in t["photos"] if auswahl is None or p["id"] in auswahl]
     platz = {t["id"]: n for n, t in enumerate(baeume)}
     messwerte = sorted((m for m in messwerte if m["tree_id"] in platz and m["quantity"] not in UNGEKLAERT), key=lambda m: (platz[m["tree_id"]], m["measured_at"], m["id"]))

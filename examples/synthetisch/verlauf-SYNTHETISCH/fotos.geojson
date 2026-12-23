@@ -1,4 +1,5 @@
 {
+  "$schema": "https://mdornseif.github.io/obstbaum-interob/obstbaum-fotos.schema.json",
   "type": "FeatureCollection",
   "format_version": "0.2",
   "inhalt": "fotos",
