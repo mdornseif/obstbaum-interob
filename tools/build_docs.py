@@ -12,6 +12,8 @@ import shutil
 import sys
 from html import escape as h
 
+import html_format
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs/format.html"
 
@@ -176,7 +178,7 @@ def build(schlicht=False):
         ) + f". <a href='{REPO}'>Quellen auf GitHub</a>.</p>"
     else:
         kopf, dateien = KOPF + f"\n<style>{CSS}{CSS_ENTWURF}</style>", ""
-    return f"""<!DOCTYPE html>
+    return html_format.formatiere(f"""<!DOCTYPE html>
 <!-- Automatisch erzeugt von tools/build_docs.py. Nicht von Hand ändern. -->
 <html lang="de"><head><meta charset="utf-8"><title>{h(s['title'])}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -197,7 +199,7 @@ def build(schlicht=False):
 <table><thead><tr><th>Kürzel</th><th>Verzeichnis</th><th>Wofür</th><th>Adresse</th></tr></thead><tbody>{verz}</tbody></table></section>
 <section class="soft"><h2>JSON-Schema</h2><details><summary>Vollständiges Schema des Kerns anzeigen</summary><pre>{h(json.dumps(s, ensure_ascii=False, indent=2))}</pre></details></section>
 </body></html>
-"""
+""")
 
 
 def site(ziel):

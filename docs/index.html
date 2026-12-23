@@ -1,221 +1,1508 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><title>Obstbaumdaten austauschen</title>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Obstbaumdaten austauschen</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Warum sich Daten über Obstbäume kaum zwischen Mundraub, Baumbuch, SEPP, Erhalternetzwerk und treedoc austauschen lassen: Formate, Felder und Konflikte im Vergleich.">
-<style>:root{color-scheme:light dark}
-body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 system-ui,sans-serif}
-h1,h2,h3{line-height:1.25;text-wrap:balance}h2{margin-top:3rem}h3{margin-top:2rem}
-.vor{font-size:1.15rem}code{overflow-wrap:anywhere}
-table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.4rem .8rem .4rem 0;border-bottom:1px solid #8886}
-.fehlt{color:light-dark(#7b1e3a,#e39ab0)}.grau,.bsp{color:light-dark(#666,#a5a5a5)}.breit tr:not(.bsp)>*{border-bottom:0;padding-bottom:.1rem}.breit thead tr>*{border-bottom:1px solid #8886!important}.bsp>*{padding-top:0;font-size:.85rem;overflow-wrap:anywhere}.bsp th{font-weight:400}.fehlt a{color:inherit}
-details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;font-weight:600}
-@media(min-width:48rem){.breit{table-layout:fixed}.breit td{overflow-wrap:break-word}.breit th:first-child{width:7.5rem}}
-@media(min-width:80rem){.breit{width:74rem;margin-left:-14rem}}
-@media(max-width:47.99rem){table,tbody,tr,th,td{display:block}thead{display:none}.breit thead,.breit thead tr{display:block}.breit thead th{display:inline-block;padding-right:1rem}.breit thead th:first-child{display:none}th,td{border:0;padding:.1rem 0}tr{padding:.7rem 0;border-bottom:1px solid #8886}td::before{content:attr(data-l) ": ";font-weight:600}.breit tr:not(.bsp){border-bottom:0;padding-bottom:0}.bsp{padding-top:.3rem}.bsp td:empty{display:none}.bsp td::before{font-weight:400}}
-</style></head><body>
-<header><h1>Obstbaumdaten austauschen</h1>
-<p class="vor">Wer Obstbäume erfasst, notiert überall dasselbe: wo der Baum steht, welche Sorte es ist, wann er gepflanzt wurde und wie es ihm geht. Trotzdem kann kaum ein Programm lesen, was ein anderes geschrieben hat.</p></header>
+<style>
+  :root {
+    color-scheme:light dark;
+  }
+  body {
+    max-width:46rem;
+    margin:2rem auto;
+    padding:0 1rem;
+    font:1rem/1.55 system-ui,sans-serif;
+  }
+  h1,h2,h3 {
+    line-height:1.25;
+    text-wrap:balance;
+  }
+  h2 {
+    margin-top:3rem;
+  }
+  h3 {
+    margin-top:2rem;
+  }
+  .vor {
+    font-size:1.15rem;
+  }
+  code {
+    overflow-wrap:anywhere;
+  }
+  table {
+    border-collapse:collapse;
+    width:100%;
+    font-size:.95rem;
+  }
+  th,td {
+    text-align:left;
+    vertical-align:top;
+    padding:.4rem .8rem .4rem 0;
+    border-bottom:1px solid #8886;
+  }
+  .fehlt {
+    color:light-dark(#7b1e3a,#e39ab0);
+  }
+  .grau,.bsp {
+    color:light-dark(#666,#a5a5a5);
+  }
+  .breit tr:not(.bsp)>* {
+    border-bottom:0;
+    padding-bottom:.1rem;
+  }
+  .breit thead tr>* {
+    border-bottom:1px solid #8886!important;
+  }
+  .bsp>* {
+    padding-top:0;
+    font-size:.85rem;
+    overflow-wrap:anywhere;
+  }
+  .bsp th {
+    font-weight:400;
+  }
+  .fehlt a {
+    color:inherit;
+  }
+  details {
+    border-bottom:1px solid #8886;
+    padding:.5rem 0;
+  }
+  summary {
+    cursor:pointer;
+    font-weight:600;
+  }
+  @media(min-width:48rem) {
+    .breit {
+      table-layout:fixed;
+    }
+    .breit td {
+      overflow-wrap:break-word;
+    }
+    .breit th:first-child {
+      width:7.5rem;
+    }
+  }
+  @media(min-width:80rem) {
+    .breit {
+      width:74rem;
+      margin-left:-14rem;
+    }
+  }
+  @media(max-width:47.99rem) {
+    table,tbody,tr,th,td {
+      display:block;
+    }
+    thead {
+      display:none;
+    }
+    .breit thead {
+      display:block;
+    }
+    .breit thead tr {
+      display:flex;
+      flex-wrap:wrap;
+    }
+    .breit thead th {
+      display:inline-block;
+      padding-right:1rem;
+    }
+    .breit thead th:first-child {
+      display:none;
+    }
+    th,td {
+      border:0;
+      padding:.1rem 0;
+    }
+    tr {
+      padding:.7rem 0;
+      border-bottom:1px solid #8886;
+    }
+    td::before {
+      content:attr(data-l) ": ";
+      font-weight:600;
+    }
+    .breit tr:not(.bsp) {
+      border-bottom:0;
+      padding-bottom:0;
+    }
+    .bsp {
+      padding-top:.3rem;
+    }
+    .bsp td:empty {
+      display:none;
+    }
+    .bsp td::before {
+      font-weight:400;
+    }
+  }
+</style>
+</head>
 
-<section id="problem"><h2>Das Problem</h2>
-<p>Ein Beispiel: Man liest eine Baumliste aus treedoc ins Baumbuch ein. Das Baumbuch nimmt die Datei an. Danach</p>
-<ul><li>ist jeder Apfelbaum ein Baum der Obstart „Sonstige“,</li>
-<li>sind Baumnummer, Stammform und Unterlage weg,</li>
-<li>gilt jede Sorte nur noch als Vermutung,</li>
-<li>stehen gerodete Bäume wieder auf der Wiese.</li></ul>
-<p>Eine Fehlermeldung gibt es dafür nicht. So ergibt es sich aus dem Programmcode des Imports.</p>
-<p>Deshalb wird abgetippt, doppelt gepflegt oder gar nicht geteilt. Wer das Programm wechselt, verliert einen Teil der Geschichte seiner Bäume. Und wer eine seltene Sorte sucht, müsste in jedem Bestand einzeln nachsehen.</p></section>
+<body>
+<header>
+  <h1>Obstbaumdaten austauschen</h1>
+  <p class="vor">
+    Wer Obstbäume erfasst, notiert überall dasselbe: wo der Baum steht, welche Sorte es ist, wann er gepflanzt
+    wurde und wie es ihm geht. Trotzdem kann kaum ein Programm lesen, was ein anderes geschrieben hat.
+  </p>
+</header>
 
-<section id="programme"><h2>Sieben Systeme, sieben Zwecke</h2>
-<table><thead><tr><th scope="col">System</th><th scope="col">Wofür</th><th scope="col">Daten hinein</th><th scope="col">Daten heraus</th></tr></thead><tbody>
-<tr><th scope="row"><a href="https://mundraub.org/map">Mundraub</a></th><td data-l="Wofür">Öffentliche Karte erntbarer Fundorte, auch Sträucher und Kräuter. Eine App zur Baumerfassung ist geplant</td><td data-l="Daten hinein">Webformular</td><td data-l="Daten heraus">–</td></tr>
-<tr><th scope="row"><a href="https://obstbaum.streuobst.bio/">Baumbuch</a></th><td data-l="Wofür">Notizbuch für Wiesen: Sorte, Pflege, Bonitur. Web, Android, iOS</td><td data-l="Daten hinein">CSV, GeoJSON</td><td data-l="Daten heraus">CSV, GeoJSON</td></tr>
-<tr><th scope="row"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th><td data-l="Wofür">Sortenerfassung und fachliche Pflege, Pomologen-Verein. Grundlage ist kvwmap</td><td data-l="Daten hinein">Webformular, Android-App</td><td data-l="Daten heraus">Shape, GeoJSON, CSV, KML und mehr</td></tr>
-<tr><th scope="row"><a href="https://obstsortenerhalt.de/">Erhalternetzwerk Obstsortenvielfalt</a></th><td data-l="Wofür">Register, wer welche Sorte erhält, Pomologen-Verein</td><td data-l="Daten hinein">Webformular, Excel-Vorlagen</td><td data-l="Daten heraus">–</td></tr>
-<tr><th scope="row"><a href="https://treedoc.schnittsyndikat.de/">treedoc</a></th><td data-l="Wofür">Fotoarchiv und Messreihen einzelner Bäume, mit OpenStreetMap verknüpft</td><td data-l="Daten hinein">TreePhoto, Obsidian, OpenStreetMap</td><td data-l="Daten heraus">JSON (<a href="https://treedoc.foxel.org/store/byAofz9/tree.json">Beispiel</a>, <a href="https://treedoc.foxel.org/schema/tree.schema.json">Schema</a>), CSV, <a href="https://treedoc.schnittsyndikat.de/api/tree/v1/openapi.json">Programmierschnittstelle</a></td></tr>
-<tr><th scope="row"><a href="https://wiki.openstreetmap.org/wiki/DE:Tag:natural%3Dtree">OpenStreetMap</a></th><td data-l="Wofür">Offene Weltkarte, keine Obstbaum-App. Jeder kann einzelne Bäume eintragen</td><td data-l="Daten hinein">Karteneditoren, Programmierschnittstelle</td><td data-l="Daten heraus">Alles: Programmierschnittstelle, Overpass, Gesamtabzüge</td></tr>
-<tr><th scope="row"><a href="https://qgis.org/">QGIS</a></th><td data-l="Wofür">Allgemeines Kartenprogramm, kein Obstbaumprogramm. Mit QField auch unterwegs</td><td data-l="Daten hinein">GeoPackage, Shape, GeoJSON, CSV und mehr</td><td data-l="Daten heraus">Dieselben Formate</td></tr>
-</tbody></table>
-<p>„–“ heißt: Wir kennen keinen Export. Was im Einzelnen klappt und was verloren geht, steht im nächsten Abschnitt.</p>
-<h3 id="austausch">Export- und Importmöglichkeiten</h3>
-<p>Ein Bestand ist mehr als eine Liste von Bäumen: Dazu gehören die Wiese, frühere Beobachtungen und Pflegeprotokolle, die Sorten und die Fotos. <b>Zwischen den Obstbaumprogrammen kennen wir heute keinen Weg, auf dem das alles zusammen ankommt.</b> Meist kommen nur die Stammdaten heraus, und oft lassen sie sich anderswo nicht einlesen.</p>
-<p>Wir haben es mit einer echten Wiese ausprobiert: <a href="tests.html"><b>End-to-End-Tests mit treedoc, SEPP und Baumbuch</b></a>, mit Bildschirmfotos.</p>
-<h4 id="austausch-sepp">SEPP: ausprobiert mit einer Wiese und 31 Bäumen</h4>
-<p>Am 23.12.2026 haben wir die Streuobstwiese der Naturschule Aggerbogen aus treedoc mit einem normalen Konto nach SEPP gebracht und wieder exportiert.</p>
-<p><b>Hinein</b></p>
-<ul><li>Das Portal nahm unsere GeoJSON-Dateien ohne Fehler an, machte daraus aber nur eine Kartenebene. Der Import in die Themen „Standort“ und „Baum“ ist für unser Konto gesperrt.</li>
-<li>Es blieb nur das Formular: zuerst die Wiese mit ihrem Umriss, dann jeder Baum einzeln. Jeder Baum muss in der Fläche eines Standorts liegen.</li>
-<li>Das Pflanzdatum ist Pflicht, und der heutige Tag ist vorgetragen. Aus „gepflanzt 1992“ wurde deshalb der 1.1.1992, bei vier Bäumen ohne Jahr blieb der Tag der Eingabe stehen.</li>
-<li>SEPP füllt außerdem Fruchtbehang („keine“), Pflanzsystem („herkömmlich“) und Bodenzusatzstoffe („kein“) aus. Später sieht das aus, als hätte es jemand festgestellt.</li>
-<li>Für die Kennung aus treedoc gibt es kein Feld. Sie steht jetzt in der Bemerkung.</li></ul>
-<p><b>Heraus</b></p>
-<p>Das klappt mit einem normalen Konto, auch für alle Bäume auf einmal. Je nach Format fehlt aber etwas anderes. Die <a href="https://github.com/mdornseif/obstbaum-interob/tree/main/examples/echt/nativ/sepp">Dateien liegen bei den Beispielen</a>.</p>
-<table><thead><tr><th scope="col">Format</th><th scope="col">Koordinaten</th><th scope="col">Auswahlwerte</th><th scope="col">Was sonst auffällt</th></tr></thead><tbody>
-<tr><th scope="row">CSV</th><td data-l="Koordinaten">fehlen</td><td data-l="Auswahlwerte">als Text: „Apfel“, „Hochstamm“</td><td data-l="Was sonst auffällt">Zwei Spalten heißen „RS/Vitalität“, zwei „Bemerkung“. Umlaute in Windows-Kodierung statt UTF-8</td></tr>
-<tr><th scope="row">GeoJSON, KML</th><td data-l="Koordinaten">vorhanden, bei GeoJSON auf unter 1 cm genau zurückbekommen</td><td data-l="Auswahlwerte">als Nummer: 1, 1</td><td data-l="Was sonst auffällt">Eindeutige technische Feldnamen wie <code>baumart_id</code></td></tr>
-<tr><th scope="row">Shape</th><td data-l="Koordinaten">vorhanden</td><td data-l="Auswahlwerte">als Nummer</td><td data-l="Was sonst auffällt">Feldnamen auf zehn Zeichen gekürzt: Aus <code>unterlage_arbeitsname</code> und den Nachbarfeldern werden <code>unterlag_1</code> bis <code>unterlag_6</code></td></tr>
-</tbody></table>
-<p>Vollständig wird es erst, wenn man CSV und GeoJSON exportiert und über die UUID des Baums zusammenführt. Zum Baum gehört die UUID des Standorts, so findet man die Wiese wieder. Pflegeprotokolle, Bonituren und Fotos sind weitere Exporte. Sie stehen in der Auswahl, getestet haben wir sie nicht.</p>
-<h4>Die anderen Programme</h4>
-<ul><li><b>Baumbuch:</b> Als einziges der Obstbaumprogramme bietet es normalen Nutzern beides an, CSV und GeoJSON hinein und heraus. Es zeigt vor dem Einlesen, was neu ist und was aktualisiert wird, und nennt ausdrücklich den „SEPP-Export“ als Quelle. Im CSV aus SEPP fehlen allerdings die Koordinaten. Der eigene Export enthält nur die Stammdaten und die letzte Pflege. In ein anderes Baumbuch eingelesen, kommen nur die Stammdaten an, und die Bäume bekommen neue Kennungen. Das und den Weg von SEPP und treedoc ins Baumbuch haben wir <a href="tests.html">ausprobiert</a>.</li>
-<li><b>treedoc:</b> Heraus kommt eine <code>tree.json</code> je Baum. Ein JSON-Schema beschreibt jedes Feld, und jede Datei wird dagegen geprüft. Dazu gibt es ein CSV je Wiese. Messwerte wie Stammumfang gibt es nur über die Programmierschnittstelle. Hinein geht es nur über TreePhoto, Obsidian und OpenStreetMap. Einen Import für CSV oder GeoJSON gibt es nicht.</li>
-<li><b>Erhalternetzwerk:</b> Hinein über Webformulare oder die Excel-Vorlagen. Einen Export kennen wir nicht, nur Webseiten: die eigenen Einträge als Liste, geprüfte Akzessionen auch öffentlich. Koordinaten und fremde Kennungen haben dort kein Feld, wer von dort umzieht, muss jeden Baum neu zuordnen.</li>
-<li><b>Mundraub:</b> Hinein über ein Webformular. Einen offiziellen Export gibt es nicht.</li>
-<li><b>OpenStreetMap:</b> Heraus kommt alles, für jeden und samt früheren Fassungen. Hinein geht es auch über die Programmierschnittstelle, größere Importe müssen aber vorher mit der Gemeinschaft abgesprochen werden. Protokolle und Bonituren gehören nicht dorthin.</li>
-<li><b>QGIS:</b> Liest und schreibt fast alles und eignet sich zum Umwandeln und Zusammenführen. Was ein Feld bedeutet, weiß es nicht: Vermutlich hat sich jeder sein eigenes Schema gebaut. Deshalb fehlt QGIS in der Feldtabelle.</li></ul>
-<p>Was daraus für einen vollständigen Umzug folgt, steht unter <a href="anpassungen.html#umzug">„Noch offen“</a>.</p>
-<h3 id="archiv">Wo es am ehesten eine dauerhafte Archivierung gibt</h3>
-<p>Ein Obstbaum kann über hundert Jahre alt werden. Programme, Vereine und Förderprojekte halten selten so lange, und auch die Menschen, die den Baum kennen, sind irgendwann nicht mehr da. Verloren geht dann vor allem, was man dem Baum nicht ansieht:</p>
-<ul><li><b>Sorte und Herkunft:</b> Welche Sorte auf welcher Unterlage steht und woher die Reiser kamen, lässt sich später nur mühsam oder gar nicht mehr klären. Bei seltenen Sorten kann der einzige bekannte Baum gefällt werden, weil niemand mehr weiß, was dort steht.</li>
-<li><b>Der Verlauf:</b> Ob eine Unterlage Trockenheit verträgt oder ein Schnitt geholfen hat, zeigt sich erst nach Jahrzehnten. Eine abgerissene Reihe lässt sich nicht nachholen.</li></ul>
-<p>Ein Austauschformat hilft auch hier: Wer seine Daten vollständig mitnehmen kann, verliert sie nicht mit dem Programm. Bei drei der Systeme sind die Aussichten auf dauerhafte Aufbewahrung am besten:</p>
-<ul><li><b>OpenStreetMap:</b> Hier bleiben die Daten vermutlich am längsten öffentlich erhalten. Eine weltweite Gemeinschaft trägt das Projekt, und jeder darf den gesamten Bestand samt früheren Fassungen kopieren. Dafür passt nur wenig zu jedem Baum hinein.</li>
-<li><b>SEPP:</b> Die wissenschaftliche Archivierung ist ein Ziel, die Öffentlichkeit nicht.</li>
-<li><b>treedoc:</b> Öffentliche Langzeitarchivierung ist das Ziel, aber dahinter steht nur eine einzige Person.</li></ul></section>
-
-<section id="felder"><h2>Welche Felder sich entsprechen</h2>
-<p>Der gemeinsame Kern ist klein: Obstart, Sorte, Baumnummer, Pflanzjahr, Stammform und Lage. Mundraub, dem Erhalternetzwerk und OpenStreetMap fehlt selbst davon etwas. „–“ heißt: kein solches Feld bekannt.</p>
-<p>Normale Schrift: Unser <a href="format.html">Formatentwurf</a> kann das Feld abbilden. <span class="fehlt">Bordeauxrot</span>: Dafür hat er noch keinen Platz.</p>
-<p><span class="grau">Grau darunter stehen Beispielwerte.</span> Sie sind echt und stammen aus verschiedenen Einträgen, bei SEPP aus Bildschirmfotos des Pomologen-Vereins und eigenen Testeinträgen. Nur die Bäume im Baumbuch sind erfunden. Ein Klick auf den Namen im Tabellenkopf führt zu einem Beispieldatensatz, bei SEPP zu den Bildschirmfotos.</p>
-<h3 id="kernfelder">Kernfelder: was den Baum ausmacht</h3>
-<p>Diese Angaben gehören zum Baum selbst. Sie sollten sich theoretisch nie ändern. Wird doch etwas berichtigt, gilt nur der neueste Stand.</p>
-<table class="breit"><thead><tr><th scope="col">Feld</th><th scope="col"><a href="https://mundraub.org/node/14031">Mundraub</a></th><th scope="col"><a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/synthetisch/nativ-SYNTHETISCH/baumbuch/Beispielbestand_2026-12-22-SYNTHETISCH.csv">Baumbuch</a></th><th scope="col"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th><th scope="col"><a href="https://obstsortenerhalt.de/node/1009">Erhalternetzwerk</a></th><th scope="col"><a href="https://treedoc.foxel.org/store/byAofz9/">treedoc</a></th><th scope="col"><a href="https://www.openstreetmap.org/node/12427570574">OpenStreetMap</a></th></tr></thead><tbody>
-<tr><th scope="row">Kennung</th><td data-l="Mundraub">Nummer des Fundorts</td><td data-l="Baumbuch">ID (UUID)</td><td data-l="SEPP">Baum-UUID und ID-Nr.</td><td data-l="Erhalternetzwerk">Akzessions-Nr.</td><td data-l="treedoc">eigene ID, dazu OSM-ID und Akzessions-Nr.</td><td data-l="OpenStreetMap">Nummer des Knotens, dazu <code>website</code> als Link zur Seite des Baums</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub">14031</td><td data-l="Baumbuch">7f0c1c9e-3a52-…</td><td data-l="SEPP">97de2e47-a991-…; 1-md6</td><td data-l="Erhalternetzwerk">B-2701</td><td data-l="treedoc">byAofz9</td><td data-l="OpenStreetMap">12427570574; https://treedoc.foxel.org/store/JNH5QOo/</td></tr>
-<tr><th scope="row">Baumnummer</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Baum-Nr.</td><td data-l="SEPP">Baumnummer, frei wählbar; <span class="fehlt">ID-Nr., je Konto fortlaufend</span></td><td data-l="Erhalternetzwerk">Interne Nummer</td><td data-l="treedoc"><code>loc_name</code></td><td data-l="OpenStreetMap"><code>loc_name</code>, manchmal <code>ref</code></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">1</td><td data-l="SEPP">618; 1</td><td data-l="Erhalternetzwerk">S96</td><td data-l="treedoc">618</td><td data-l="OpenStreetMap">040</td></tr>
-<tr><th scope="row">Lage</th><td data-l="Mundraub">Koordinaten: WGS84 in Dezimalgrad, Breite vor Länge</td><td data-l="Baumbuch">Koordinaten und Genauigkeit in m: WGS84 in Dezimalgrad. Im CSV zwei Spalten mit Dezimalkomma. Liest auch ETRS89/<wbr>UTM, Zone 32 und 33</td><td data-l="SEPP">Koordinaten: Karte in ETRS89/<wbr>UTM Zone 32. Beim Export wählbar, vorgegeben ist WGS84 in Dezimalgrad. Der Baum muss in der Fläche eines Standorts liegen</td><td data-l="Erhalternetzwerk">keine Koordinaten</td><td data-l="treedoc">Koordinaten: WGS84 in Dezimalgrad, zwei Felder <code>lat</code> und <code>lon</code></td><td data-l="OpenStreetMap">Koordinaten: WGS84 in Dezimalgrad, <code>lat</code> und <code>lon</code> mit höchstens 7 Nachkommastellen</td></tr>
-<tr><th scope="row">Bezugssystem</th><td colspan="6" data-l="Regel">In unserem Format sind Koordinaten immer WGS84, das System von GPS, in Dezimalgrad und mit der Länge zuerst. GeoJSON schreibt das so vor. Wer ein anderes benutzt, rechnet beim Export um. Das amtliche ETRS89 (meist als UTM) weicht knapp einen Meter ab, das zählt nur bei genauer Vermessung. Alte Gauß-Krüger-Koordinaten liegen ohne richtige Umrechnung oft über 100 Meter daneben.</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub">51.11310, 7.14154</td><td data-l="Baumbuch">51,1131; 7,1415; 2,5</td><td data-l="SEPP">50.8892370, 7.2484753</td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">50.889237, 7.2484753</td><td data-l="OpenStreetMap">50.9324767, 7.2271533</td></tr>
-<tr><th scope="row"><span class="fehlt">Wiese</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Name der Wiese</span></td><td data-l="SEPP"><span class="fehlt">Standort, Pflicht: UUID und Name</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">Pflanzung</span></td><td data-l="treedoc"><span class="fehlt">ID, Name und Webadresse des Bongerts</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Beispielwiese</td><td data-l="SEPP">Meinolfs Wiese</td><td data-l="Erhalternetzwerk">Spechtsberg (Aggerweide)</td><td data-l="treedoc">IiVfBD5; Streuobstwiese der Naturschule Aggerbogen; https://treedoc.foxel.org/<wbr>bongert/<wbr>IiVfBD5/</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row">Obstart</th><td data-l="Mundraub">Trivialname und interne Nummer</td><td data-l="Baumbuch">Trivialname</td><td data-l="SEPP">Trivialname und interne Nummer</td><td data-l="Erhalternetzwerk">Trivialname</td><td data-l="treedoc">Trivialname<br>lateinischer Name<br>Wikidata-ID</td><td data-l="OpenStreetMap">Trivialname: <code>genus:de</code>, <code>taxon:de</code><br>lateinischer Name: <code>genus</code>, <code>species</code>, <code>taxon</code><br>Wikidata-ID: <code>genus:wikidata</code>, <code>species:wikidata</code>, <code>taxon:wikidata</code></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub">Birne; 5</td><td data-l="Baumbuch">Apfel</td><td data-l="SEPP">Myobalane/<wbr>Kirschpflaume; 24</td><td data-l="Erhalternetzwerk">Birne</td><td data-l="treedoc">Kultur-Apfel<br>Malus domestica<br>Q18674606</td><td data-l="OpenStreetMap">Pflaume; Mirabelle<br>Prunus; Prunus domestica; Prunus domestica subsp. syriaca<br>Q190545; Q44120; Q149741</td></tr>
-<tr><th scope="row">Sorte</th><td data-l="Mundraub">nur Freitext</td><td data-l="Baumbuch">Sorte</td><td data-l="SEPP">Sorte aus Liste</td><td data-l="Erhalternetzwerk">geprüfte Sorte</td><td data-l="treedoc">Freitext, verknüpft mit obstdoc</td><td data-l="OpenStreetMap"><code>taxon:cultivar</code></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Schöner aus Boskoop</td><td data-l="SEPP">Genereuse de Vitry</td><td data-l="Erhalternetzwerk">Metzer Bratbirne (Grüne Jagdbirne)</td><td data-l="treedoc">Laxton Superb</td><td data-l="OpenStreetMap">Mirabelle von Nancy</td></tr>
-<tr><th scope="row"><span class="fehlt">Arbeitsname</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Arbeitsname</span></td><td data-l="SEPP"><span class="fehlt">Arbeitsname</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">„Ursprünglicher Akzessionsname“</span></td><td data-l="treedoc"><span class="fehlt"><code>name</code>, selbst gewählt</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Zwetschge am Tor</td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk">Carisi</td><td data-l="treedoc">ScheppeKarl</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row">Bestimmung der Sorte</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">gesichert, Vermutung, unbestimmt; <span class="fehlt">bestimmt von</span></td><td data-l="SEPP">Status: Ersterfassung, Bonitur, verdacht, geprüft</td><td data-l="Erhalternetzwerk">Status, <span class="fehlt">Prüfende, Prüfjahr; Fingerprint vorhanden ja/nein</span></td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Vermutung</td><td data-l="SEPP">Ersterfassung</td><td data-l="Erhalternetzwerk">Sortenname falsch, korrigiert (B_f); 2019</td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt"><a href="#mehrsorten">Mehrere Sorten</a></span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">ja/nein, dazu Sorte der Zwischenveredelung</span></td><td data-l="SEPP"><span class="fehlt">ja/nein, dazu je Sorte eine eigene Bonitur; Sorte der Zwischenveredelung</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">Ein- oder Mehrsortenbaum, Hauptsorte als Freitext</span></td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch"></td><td data-l="SEPP">nein</td><td data-l="Erhalternetzwerk">MSB</td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row">Pflanzung</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Pflanzjahr, <span class="fehlt">Pflanzdatum, geschätztes Alter</span></td><td data-l="SEPP">Pflanzjahr, <span class="fehlt">Pflanzdatum (Pflicht), geschätztes Alter, „Methusalem“ (über 100 Jahre)</span></td><td data-l="Erhalternetzwerk">Pflanzjahr, <span class="fehlt">Pflanzungszeitpunkt als Freitext</span></td><td data-l="treedoc">Pflanzjahr, <span class="fehlt">Pflanzungszeitpunkt</span></td><td data-l="OpenStreetMap"><code>start_date</code></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">1998</td><td data-l="SEPP">1992; 1992-01-01</td><td data-l="Erhalternetzwerk">2015; Herbst</td><td data-l="treedoc">1992; Herbst (Oktober-Dezember)</td><td data-l="OpenStreetMap">2023; 2010-03-31 (aus dem OSM-Wiki)</td></tr>
-<tr><th scope="row">Lebensende</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">nur über „abgestorben“</td><td data-l="SEPP">nur über „abgestorben“</td><td data-l="Erhalternetzwerk"><span class="fehlt">Abgangsjahr</span></td><td data-l="treedoc">gerodet <span class="fehlt">mit Datum</span>, Nachfolger</td><td data-l="OpenStreetMap">Knoten wird gelöscht oder zu <code>natural=tree_stump</code></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch"></td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">gerodet; 2026-08-02</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row">Stammform</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Stammform</td><td data-l="SEPP">Stammform</td><td data-l="Erhalternetzwerk">Baumform</td><td data-l="treedoc"><code>baumform</code>, Freitext</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Hochstamm</td><td data-l="SEPP">Niederstamm</td><td data-l="Erhalternetzwerk">H</td><td data-l="treedoc">Hochstamm</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Unterlage: Name</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Sorte oder Typ, Freitext</span></td><td data-l="SEPP"><span class="fehlt">Sorte aus Liste oder Arbeitsname</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">Name aus Liste, je Obstart eine eigene</span></td><td data-l="treedoc"><span class="fehlt">Freitext</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Bittenfelder Sämling</td><td data-l="SEPP">Sämling</td><td data-l="Erhalternetzwerk">Sämling</td><td data-l="treedoc">A2</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Unterlage: Wuchsstärke</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">drei Stufen oder unbekannt</span></td><td data-l="SEPP"><span class="fehlt">steht dort unter „Unterlage“</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">ergibt sich aus der Unterlage</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">stark wachsend</td><td data-l="SEPP">mittelstark wachsend</td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Unterlage: Obstart</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Auswahl</span></td><td data-l="SEPP"><span class="fehlt">Auswahl</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Apfel</td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Unterlage: Herkunft</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Freitext</span></td><td data-l="SEPP"><span class="fehlt">Freitext, dazu Aussaatdatum und Anzuchtsform</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">selbst gezogen</td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Herkunft</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch">–</td><td data-l="SEPP">–</td><td data-l="Erhalternetzwerk"><span class="fehlt">Herkunft; Baumschule oder Veredler</span></td><td data-l="treedoc"><span class="fehlt">Baumschule oder Ursprungsbaum</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch"></td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk">pometet</td><td data-l="treedoc">Aatree</td><td data-l="OpenStreetMap"></td></tr>
-</tbody></table>
-<h3 id="zeitfelder">Felder mit Zeitpunkt: was jemand festgestellt oder getan hat</h3>
-<p>Ein Stammumfang von 94 cm sagt nur etwas, wenn man weiß, wann gemessen wurde. Solche Angaben sammeln sich über die Jahre an, ältere bleiben gültig. Wer nur den letzten Wert speichert, verliert den Verlauf.</p>
-<table class="breit"><thead><tr><th scope="col">Feld</th><th scope="col"><a href="https://mundraub.org/node/14031">Mundraub</a></th><th scope="col"><a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/synthetisch/nativ-SYNTHETISCH/baumbuch/Beispielbestand_2026-12-22-SYNTHETISCH.csv">Baumbuch</a></th><th scope="col"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th><th scope="col"><a href="https://obstsortenerhalt.de/node/1009">Erhalternetzwerk</a></th><th scope="col"><a href="https://treedoc.foxel.org/store/byAofz9/">treedoc</a></th><th scope="col"><a href="https://www.openstreetmap.org/node/12427570574">OpenStreetMap</a></th></tr></thead><tbody>
-<tr><th scope="row">Maße</th><td data-l="Mundraub">–</td><td data-l="Baumbuch">Stammumfang, Jahreszuwachs</td><td data-l="SEPP">Brusthöhenumfang am Baum, ohne Messdatum; Jahreszuwachs je Protokoll</td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">Messreihen mit Einheit und Methode</td><td data-l="OpenStreetMap"><code>height</code>, <code>circumference</code>, <code>diameter_crown</code>, alle in Metern, ohne Messdatum</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">94 cm</td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">stammumfang 68 cm, messband, 2026-09-19</td><td data-l="OpenStreetMap">1.5; 0.06</td></tr>
-<tr><th scope="row"><span class="fehlt">Entwicklungsphase</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Auswahl, sechs Stufen</span></td><td data-l="SEPP"><span class="fehlt">Auswahl, sechs Stufen, am Baum und je Protokoll</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Vollertragsphase</td><td data-l="SEPP">Jugendphase</td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Zustand</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Vitalität je Pflegeprotokoll</span></td><td data-l="SEPP"><span class="fehlt">Vitalität am Baum und je Protokoll</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">Gesundheitsstatus, Freitext</span></td><td data-l="treedoc"><span class="fehlt">Vitalität als Messreihe</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch"></td><td data-l="SEPP">sehr vital; RS 2 = nicht beeinträchtigt (vital)</td><td data-l="Erhalternetzwerk">Abgängig</td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Pflege</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Protokoll, Intervall, Dringlichkeit</span></td><td data-l="SEPP"><span class="fehlt">Protokoll mit Zustand und Maßnahmen; geplantes Intervall, Zyklus und Jahr der Folgepflege</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc"><span class="fehlt">Notizen und Aufgaben, Freitext</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">Kronenauslichtung, Fruchtholzschnitt; fällig 2028-03-02</td><td data-l="SEPP">Aufbauschnitt; unter 5 cm; 1-2 Jahre</td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row">Fotos</th><td data-l="Mundraub">ein Bild</td><td data-l="Baumbuch">7 Motive</td><td data-l="SEPP">Zuordnung, <span class="fehlt">vor und nach Schnitt</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">Motiv, Blickrichtung, Lage</td><td data-l="OpenStreetMap"><code>image</code>, ein Link</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch"></td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">Gesamtbaum, 232°, 2026-05-25</td><td data-l="OpenStreetMap">https://f2.foxel.org/IMG_0346.jpg</td></tr>
-<tr><th scope="row"><span class="fehlt">Reiser</span></th><td data-l="Mundraub">–</td><td data-l="Baumbuch"><span class="fehlt">Eignung zum Reiserschnitt; Reiser schneiden, geschnitten</span></td><td data-l="SEPP"><span class="fehlt">Eignung zum Reiserschnitt; Reiser schneiden, geschnitten</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">Reiserabgabe ja/nein; Abgaben mit Jahr, Empfänger, Anzahl</span></td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Mundraub"></td><td data-l="Baumbuch">ja</td><td data-l="SEPP">bedingt</td><td data-l="Erhalternetzwerk">ja</td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-</tbody></table>
-<h3 id="wiesenfelder">Die Wiese oder Pflanzung selbst</h3>
-<p>Am Baum steht nur, zu welcher Wiese er gehört. Alles Weitere beschreibt die Wiese und gehört zu einem eigenen Eintrag. In Mundraub gibt es keinen solchen Eintrag. In OpenStreetMap ergibt sich die Zugehörigkeit daraus, dass der Baum in der Fläche liegt, und treedoc leitet sie ebenfalls so ab.</p>
-<p>Unser Formatentwurf kennt bisher keine Wiesen, deshalb ist hier alles bordeauxrot.</p>
-<table class="breit"><thead><tr><th scope="col">Feld</th><th scope="col"><a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/synthetisch/nativ-SYNTHETISCH/baumbuch/Beispielbestand_2026-12-22-SYNTHETISCH.geojson">Baumbuch</a></th><th scope="col"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th><th scope="col"><a href="https://obstsortenerhalt.de/node/1009">Erhalternetzwerk</a></th><th scope="col"><a href="https://treedoc.foxel.org/bongert/IiVfBD5/">treedoc</a></th><th scope="col"><a href="https://www.openstreetmap.org/way/1463555908">OpenStreetMap</a></th></tr></thead><tbody>
-<tr><th scope="row"><span class="fehlt">Kennung</span></th><td data-l="Baumbuch"><span class="fehlt">ID (UUID)</span></td><td data-l="SEPP"><span class="fehlt">UUID</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">nicht bekannt</span></td><td data-l="treedoc"><span class="fehlt">eigene ID, dazu die Nummer der OSM-Fläche</span></td><td data-l="OpenStreetMap"><span class="fehlt">Nummer der Fläche</span></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch">4b0a7a34-7c1b-…</td><td data-l="SEPP">bd7466af-b1d4-…</td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">IiVfBD5; 1463555908</td><td data-l="OpenStreetMap">1463555908</td></tr>
-<tr><th scope="row"><span class="fehlt">Name</span></th><td data-l="Baumbuch"><span class="fehlt">Name</span></td><td data-l="SEPP"><span class="fehlt">Name</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">eigene Bezeichnung</span></td><td data-l="treedoc"><span class="fehlt">Name, aus OSM</span></td><td data-l="OpenStreetMap"><span class="fehlt"><code>name</code></span></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch">Beispielwiese</td><td data-l="SEPP">Meinolfs Wiese</td><td data-l="Erhalternetzwerk">Spechtsberg (Aggerweide)</td><td data-l="treedoc">Streuobstwiese der Naturschule Aggerbogen</td><td data-l="OpenStreetMap">Streuobstwiese der Naturschule Aggerbogen</td></tr>
-<tr><th scope="row"><span class="fehlt">Umriss</span></th><td data-l="Baumbuch"><span class="fehlt">Fläche</span></td><td data-l="SEPP"><span class="fehlt">Fläche</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc"><span class="fehlt">Fläche, aus OSM</span></td><td data-l="OpenStreetMap"><span class="fehlt">Fläche</span></td></tr>
-<tr><th scope="row"><span class="fehlt">Adresse</span></th><td data-l="Baumbuch">–</td><td data-l="SEPP">–</td><td data-l="Erhalternetzwerk"><span class="fehlt">Straße, Ort, Landkreis, Gemarkung, Flur, Flurstück</span></td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr><th scope="row"><span class="fehlt">Größe</span></th><td data-l="Baumbuch"><span class="fehlt">aus dem Umriss berechnet</span></td><td data-l="SEPP"><span class="fehlt">Größenklasse, fünf Stufen</span></td><td data-l="Erhalternetzwerk"><span class="fehlt">in ha</span></td><td data-l="treedoc"><span class="fehlt">aus dem Umriss berechnet</span></td><td data-l="OpenStreetMap"><span class="fehlt">ergibt sich aus dem Umriss</span></td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch"></td><td data-l="SEPP">1000 - 4999m²</td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">0,29 ha</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Boden und Klima</span></th><td data-l="Baumbuch">–</td><td data-l="SEPP">–</td><td data-l="Erhalternetzwerk"><span class="fehlt">Bodenart, Bodenreaktion, Humusgehalt, Niederschlag</span></td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch"></td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk">sandiger Lehm; neutral</td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Gelände</span></th><td data-l="Baumbuch">–</td><td data-l="SEPP">–</td><td data-l="Erhalternetzwerk"><span class="fehlt">Höhe über NN</span></td><td data-l="treedoc"><span class="fehlt">Höhe, Neigung und Gefällerichtung aus dem Höhenmodell</span></td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch"></td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc">74,8 m; 1 %</td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Besitz</span></th><td data-l="Baumbuch">–</td><td data-l="SEPP">–</td><td data-l="Erhalternetzwerk"><span class="fehlt">Pacht oder Eigentum</span></td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch"></td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk">Pacht</td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-<tr><th scope="row"><span class="fehlt">Art der Fläche</span></th><td data-l="Baumbuch">–</td><td data-l="SEPP">–</td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc"><span class="fehlt">OSM-Tags</span></td><td data-l="OpenStreetMap"><span class="fehlt"><code>landuse=orchard</code>, Streuobst mit <code>orchard=<wbr>meadow_orchard</code></span></td></tr>
-<tr><th scope="row"><span class="fehlt">Pflege der Wiese</span></th><td data-l="Baumbuch"><span class="fehlt">Mahd, Mulchen, Beweidung, Nachmahd, Entbuschung</span></td><td data-l="SEPP"><span class="fehlt">Pflegezustand in fünf Stufen, dazu Freitext</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr><th scope="row"><span class="fehlt">Bäume ohne Einzelerfassung</span></th><td data-l="Baumbuch"><span class="fehlt">Anzahl je Obstart und Sorte</span></td><td data-l="SEPP"><span class="fehlt">Anzahl je Obstart und Sorte, ältestes und jüngstes Pflanzjahr</span></td><td data-l="Erhalternetzwerk">–</td><td data-l="treedoc">–</td><td data-l="OpenStreetMap">–</td></tr>
-<tr class="bsp"><th scope="row">Beispiel</th><td data-l="Baumbuch">3 × Birne</td><td data-l="SEPP"></td><td data-l="Erhalternetzwerk"></td><td data-l="treedoc"></td><td data-l="OpenStreetMap"></td></tr>
-</tbody></table></section>
-
-<section id="konflikte"><h2>Wo es klemmt</h2>
-<h3 id="vitalitaet">Gleiche Zahl, andere Bedeutung: die Vitalität</h3>
-<p>Eine 2 heißt in SEPP „sehr vital“, in treedoc „Stagnation“. Ohne Angabe der Skala kehrt sich die Bewertung um. Wie sich das vereinheitlichen lässt, ist ungeklärt. Unser Entwurf legt für die Vitalität deshalb noch nichts fest. Dasselbe gilt für den Fruchtbehang.</p>
-<table><thead><tr><th scope="col">Zahl</th><th scope="col">SEPP und Baumbuch, älterer Baum</th><th scope="col">SEPP und Baumbuch, Jungbaum</th><th scope="col">TreePhoto und treedoc</th></tr></thead><tbody>
-<tr><th scope="row">3</th><td data-l="SEPP und Baumbuch, älterer Baum">–</td><td data-l="SEPP und Baumbuch, Jungbaum">–</td><td data-l="TreePhoto und treedoc">Resignation</td></tr>
-<tr><th scope="row">2</th><td data-l="SEPP und Baumbuch, älterer Baum">sehr vital</td><td data-l="SEPP und Baumbuch, Jungbaum">nicht beeinträchtigt (vital)</td><td data-l="TreePhoto und treedoc">Stagnation</td></tr>
-<tr><th scope="row">1</th><td data-l="SEPP und Baumbuch, älterer Baum">nicht beeinträchtigt (vital)</td><td data-l="SEPP und Baumbuch, Jungbaum">gering beeinträchtigt</td><td data-l="TreePhoto und treedoc">Degeneration</td></tr>
-<tr><th scope="row">0</th><td data-l="SEPP und Baumbuch, älterer Baum">gering beeinträchtigt</td><td data-l="SEPP und Baumbuch, Jungbaum">deutlich beeinträchtigt</td><td data-l="TreePhoto und treedoc">Exploration (vital)</td></tr>
-<tr><th scope="row">−1</th><td data-l="SEPP und Baumbuch, älterer Baum">deutlich beeinträchtigt</td><td data-l="SEPP und Baumbuch, Jungbaum">erheblich beeinträchtigt (vergreist)</td><td data-l="TreePhoto und treedoc">–</td></tr>
-<tr><th scope="row">−2</th><td data-l="SEPP und Baumbuch, älterer Baum">erheblich beeinträchtigt</td><td data-l="SEPP und Baumbuch, Jungbaum">erheblich beeinträchtigt</td><td data-l="TreePhoto und treedoc">–</td></tr>
-</tbody></table>
-<h3 id="mehrsorten">Ein Baum, mehrere Sorten</h3>
-<p>Auf einem Baum können mehrere Sorten wachsen, weil jemand Äste umveredelt hat. So lässt sich eine seltene Sorte auf zwei Ästen eines alten Kirschbaums erhalten. Das Erhalternetzwerk sieht das ausdrücklich vor, SEPP ebenfalls, die übrigen Programme gehen davon aus, dass ein Baum genau eine Sorte hat.</p>
-<table><thead><tr><th scope="col">Programm</th><th scope="col">Was es festhalten kann</th><th scope="col">Was verloren geht</th></tr></thead><tbody>
-<tr><th scope="row">Mundraub, treedoc</th><td data-l="Was es festhalten kann">eine Sorte je Baum</td><td data-l="Was verloren geht">alle weiteren Sorten, außer in Notizen</td></tr>
-<tr><th scope="row">Baumbuch</th><td data-l="Was es festhalten kann">eine Sorte und ein Häkchen „Mehrsortenbaum“</td><td data-l="Was verloren geht">welche Sorten es noch sind</td></tr>
-<tr><th scope="row">SEPP</th><td data-l="Was es festhalten kann">ein Häkchen „Mehrsortenbaum“ und je Sorte eine eigene Bonitur</td><td data-l="Was verloren geht">wo am Baum welche Sorte wächst. Dafür haben wir kein Feld gesehen</td></tr>
-<tr><th scope="row">Erhalternetzwerk</th><td data-l="Was es festhalten kann">eine Akzession je veredeltem Gerüstast, „MSB“ und die Hauptsorte</td><td data-l="Was verloren geht">welche Akzessionen am selben Baum hängen. Dafür gibt es kein Feld</td></tr>
-</tbody></table>
-<p>Damit ist auch unklar, was überhaupt gezählt wird. treedoc, Baumbuch und SEPP führen <b>Bäume</b>. Das Erhalternetzwerk führt <b>Akzessionen</b>. Sein <a href="https://obstsortenerhalt.de/glossar">Glossar</a> erklärt sie als „Erhaltungskultur, bei Obstsorten in der Regel ein Baum, bei Mehrsortenbäumen jeder veredelter Gerüstast“. Ein Baum mit drei Sorten steht dort also dreimal. Wer beide Bestände zusammenführt, bekommt entweder zwei Bäume zu viel oder zwei Sorten zu wenig.</p>
-<h3 id="kennungen">Jedes Programm nummeriert für sich</h3>
-<p>Es gibt keine gemeinsame Kennung. Ob zwei Einträge denselben Baum meinen, lässt sich nur aus Lage und Baumnummer raten. Das Erhalternetzwerk führt weder Koordinaten noch fremde Kennungen. Nur treedoc merkt sich fremde Kennungen, nämlich die von OpenStreetMap und die Akzessionsnummer.</p>
-<h3 id="unterlage">Unterlage: Name oder Wuchsstärke</h3>
-<p>Das Erhalternetzwerk und treedoc nennen die Unterlage beim Namen („M9“, „Sämling“). In SEPP heißt das Feld „Unterlage“ ebenso, meint aber die Wuchsstärke („mittelstark wachsend“). Der Name steht dort weiter unten bei „Unterlage Details“. Vom Namen kommt man zur Wuchsstärke, zurück nicht. Auch das Baumbuch trennt beides.</p>
-<h3 id="herkunft">Herkunft: Woher kommt was?</h3>
-<p>Das Erhalternetzwerk unterscheidet die Herkunft der Sorte („Reiserherkunft“ in der Excel-Vorlage) und wer veredelt oder verkauft hat. In treedoc ist entweder die Baumschule oder der Ursprungsbaum eingetragen. Im Baumbuch meint „Herkunft“ die Unterlage. Das gleiche Wort steht für drei Dinge.</p>
-<h3 id="listen">Ähnliche Listen, die nicht zusammenpassen</h3>
-<p>„Sp“ heißt in der Excel-Vorlage des Erhalternetzwerks Spalier. In seinem Webformular steht dasselbe „Sp“ ohne Erklärung, und treedoc trägt dort Spindeln ein. Mundraub fasst Kirschen zusammen, das Baumbuch trennt Süß- und Sauerkirsche, treedoc speichert <i>Prunus avium</i>.</p>
-<h3 id="bestimmung">Vermutet oder bestimmt?</h3>
-<p>Baumbuch und SEPP halten fest, wie sicher eine Sorte bestimmt ist. Das Erhalternetzwerk geht weiter: Es bewahrt den ursprünglichen Namen und vermerkt, ob er korrekt, falsch oder ein Synonym war. Die geprüfte Sorte und den Status trägt nicht der Erhalter selbst ein. treedoc hat dafür kein Feld: Dort sieht jeder Sortenname gesichert aus.</p>
-<h3 id="export">Was gar nicht erst herauskommt</h3>
-<p>Der Export des Baumbuchs enthält keine Vitalität, keine früheren Pflegeprotokolle und keine Fotos. Mundraub und das Erhalternetzwerk bieten keinen Export, den wir kennen. Im Archivformat von treedoc fehlen die Messwerte, also auch Vitalität und Stammumfang. Die gibt es nur über die Schnittstelle. Was bei SEPP herauskommt, hängt vom Format ab: <a href="#austausch-sepp">CSV ohne Koordinaten, GeoJSON ohne lesbare Auswahlwerte</a>.</p></section>
-
-<section id="werte"><h2>Die Wertelisten im Einzelnen</h2>
-<details><summary>Obstarten</summary><p><b>Wie man sie eingibt:</b> Baumbuch, SEPP und treedoc bieten eine Auswahl an, das Erhalternetzwerk ein Suchfeld mit Vorschlägen. Mundraub hat feste Kategorien mit Nummern, das Eingabeformular haben wir nicht gesehen. Mundraub, Baumbuch und SEPP zeigen Trivialnamen, manchmal zwei zusammen wie „Kirschpflaume (Myrobalane)“. treedoc zeigt Trivialnamen und lateinischen Namen nebeneinander und speichert den lateinischen.</p><p><b>Baumbuch:</b> Apfel, Birne, Süßkirsche, Sauerkirsche, Zwetschge, Pflaume, Mirabelle, Reneklode, Walnuss, Quitte, Pfirsich, Aprikose, Speierling, Eberesche, Esskastanie, Haselnuss, Mispel, Kornelkirsche, Bastardkirsche, Kirschpflaume (Myrobalane), Maulbeere, Mandel, Holunder, Weißdorn, Johannisbeere, Stachelbeere, Rosskastanie, Ahorn, Sonstige</p><p><b>Mundraub, Bäume und Nüsse:</b> 4 Apfel, 5 Birne, 6 Kirsche, 7 Mirabelle, 8 Pflaume, 9 Quitte, 10 Aprikose, 11 Maulbeere, 12 andere Obstbäume, 14 Hasel, 15 Walnuss, 16 Esskastanie, 17 andere Nüsse</p><p><b>Mundraub, Sträucher und Kräuter:</b> 18 Brombeere, 19 Walderdbeere, 20 Heidelbeere, 21 Holunder, 22 Himbeere, 23 Johannisbeere, 24 Kornelkirsche, 25 Felsenbirne, 26 Sanddorn, 27 Hagebutte, 28 Schlehe, 29 Weißdorn, 30 andere Sträucher, 31 Bärlauch, 32 Wacholder, 33 Minze, 34 Rosmarin, 35 Waldmeister, 36 Thymian, 37 andere Kräuter</p><p><b>treedoc, 29 Paare:</b> Pawpaw · Asimina triloba, Edelkastanie · Castanea Sativa, Speierling · Cormus domestica, Kornelkirsche · Cornus Mas, Gemeine Hasel · Corylus Avellana, Baumhasel · Corylus colurna, Quitte · Cydonia oblonga, Kaki · Diospyros kaki × virginiana, Feige · Ficus carica, Walnuss · Juglans Regia, Kultur-Apfel · Malus domestica, Mispel · Mespilus Germanica, Maulbeere · Morus, Aprikose · Prunus armeniaca, Süßkirsche · Prunus avium, Kirschpflaume · Prunus cerasifera, Sauerkirsche · Prunus Cerasus, Pflaume · Prunus Domestica, Zwetschge · Prunus domestica subsp. domestica, Reneklode · Prunus domestica subsp. italica, Spilling · Prunus domestica subsp. pomariorum, Zibarte · Prunus domestica subsp. prisca, Mirabelle · Prunus domestica subsp. syriaca, Mandelbaum · Prunus dulcis, Pfirsich · Prunus persica, Haferschlehe · Prunus spinosa, Kultur-Birne · Pyrus communis, Eberesche · Sorbus aucuparia, Elsbeere · Sorbus torminalis</p></details>
-<details><summary>Sorten</summary><p><b>Baumbuch:</b> Eingebaute Liste mit Synonymen, rund 7.100 Namen, davon 6.332 Äpfel. Andere Namen sind erlaubt.</p><p><b>SEPP:</b> Hinterlegte Sortenliste mit Vorschlägen beim Tippen. Synonyme stehen absichtlich einzeln darin. Andere Namen passen in „Arbeitsname“</p><p><b>treedoc:</b> Freitext, dazu Verknüpfung zu obstdoc mit Synonymen und Wikidata-Kennung</p><p><b>Mundraub:</b> Kein Feld auf der geprüften Fundortseite</p><p><b>Erhalternetzwerk:</b> Geprüfte Sorten mit eigener Seite; der ursprüngliche Name ist Freitext</p></details>
-<details><summary>Prüfstatus im Erhalternetzwerk</summary><p><b>Gesehen, nicht unbedingt vollständig:</b></p><p><b>N_0:</b> ungeprüfte Akzession</p><p><b>B_k:</b> Sortenname korrekt</p><p><b>B_f:</b> Sortenname falsch, korrigiert</p><p><b>B_s:</b> Synonym</p><p><b>B_si:</b> unbekannte Sorte identifiziert</p></details>
-<details><summary>Stammform</summary><p><b>Baumbuch:</b> Hochstamm (ab 1,60 m), Halbstamm (1–1,60 m), Niederstamm (unter 1 m), Spalier, Sonderform, Sonstige, unklar</p><p><b>SEPP:</b> Hochstamm, Halbstamm, Niederstamm, Spalier, Sonderform, Sonstige</p><p><b>treedoc, Vorschläge:</b> Hochstamm, Halbstamm, Heister, Busch, Spindel, Säule, Veredelung, Sämling, sonstiges</p><p><b>Erhalternetzwerk:</b> Excel: H Hochstamm, h Halbstamm, B Busch, Sp Spalier. Webformular: B, h, H, Säule, Sp, sonstige</p></details>
-<details><summary>Unterlage</summary><p><b>Erhalternetzwerk, Apfel:</b> Sämling, M7, M9, M26, MM106, MM111, wurzelecht, sonstige</p><p><b>Erhalternetzwerk, Birne:</b> Sämling, Pyrodwarf, Quitte A, Quitte C, wurzelecht, sonstige</p><p><b>Erhalternetzwerk, Kirsche:</b> Sämling, Alkavo, Colt, F 12/1 (in der Vorlage „F/12“), GiSelA 3, 5 und 6, P. mahaleb, wurzelecht, sonstige</p><p><b>Erhalternetzwerk, Pflaume:</b> Sämling, Brompton, Brüssel, Myrobalane, P. mariana, Pershore, St. Julien, St. Julien A, St. Julien GF 522, wurzelecht, sonstige</p><p><b>Baumbuch:</b> Wuchsstärke: unbekannt, schwach, mittelstark, stark wachsend. Typ als Freitext</p><p><b>SEPP:</b> Wuchsstärke: unbekannt, schwach, mittelstark, stark wachsend, s. Bemerkung. Name aus der Sortenliste oder Freitext</p></details>
-<details><summary>Entwicklungsphase</summary><p><b>Baumbuch:</b> Jugendphase, zunehmende Ertragsphase, Vollertragsphase, abnehmende Ertragsphase, Altersphase, Habitatbaum</p><p><b>SEPP:</b> dieselben sechs Stufen; eigene Eingabemasken für Jugend und ab Ertragsphase</p></details>
-<details><summary>Vitalität, zusätzliche Stufen</summary><p><b>SEPP und Baumbuch, beide Skalen:</b> abgängig, abgestorben</p><p><b>SEPP, älterer Baum:</b> −2 gibt es zweimal, einmal „abbauend“ und einmal „mit Sekundärkronenbildung“</p></details>
-<details><summary>Fruchtbehang</summary><p><b>Baumbuch:</b> keine, Früchte vorhanden, wenig, mäßig, viele, sehr viele</p><p><b>TreePhoto:</b> 0 kein Behang, 1 schwach, 2 mittel, 3 stark, 4 Vollbehang</p><p><b>SEPP:</b> dieselben sechs Stufen, vorgegeben ist „keine“; dazu „mit Behang“ (ja/nein)</p></details>
-<details><summary>Sorteneigenschaften</summary><p><b>Kronenhabitus, SEPP und Baumbuch:</b> kompakt, überhängend, kugelig, flachkugelig, hochpyramidal, breitpyramidal</p><p><b>Pflückreife, Baumbuch:</b> sehr früh, früh, mittelfrüh, mittelspät, spät, sehr spät. In SEPP heißen die mittleren Stufen „mittelfrüh mittel“ und „mittelspät spät“</p><p><b>Genussreife, SEPP und Baumbuch:</b> Sommersorte, Herbstsorte, Wintersorte, Dauersorte</p><p><b>Verwendung, SEPP und Baumbuch:</b> Tafel, Wirtschaft, beides, keine; Saft, Most/Cidre, Brand, Dörren, Mus, Kuchen, Tafelobst</p></details>
-<details><summary>Pflegemaßnahmen</summary><p><b>Ab Ertragsphase, SEPP und Baumbuch:</b> Kronenauslichtung, Schlankschnitt, Kroneneinkürzung, Fruchtholzschnitt, Mistelentfernung, Entfernung von Totholz, Schnitt auf lebenden Stummel, Stamm- und Stockaustriebe entfernen, Lichtraumprofilschnitt</p><p><b>Jugend, SEPP und Baumbuch:</b> Aufbauschnitt, Blütenknospen verringern, Stammhöhe anpassen, Austriebe entfernen, Mistelentfernung, Wühlmausbekämpfung, Obstbaumkrebs behandeln, Baumscheibe bearbeiten, Wässerung, Düngung, Anbindung erneuern, Stammschutz erneuern</p><p><b>Wundgröße, SEPP und Baumbuch:</b> unter 5 cm, 5–8 cm, über 8 cm</p><p><b>Pflegeintervall, SEPP:</b> jährlich, 1–2 Jahre, 2–3 Jahre, 3–7 Jahre, 10 Jahre oder mehr, einmalig</p><p><b>treedoc:</b> Notizthemen wie Schnitt, Gießen, Arbeiten; Text frei</p></details>
-<details><summary>Krankheiten und Schädlinge</summary><p><b>Baumbuch:</b> keine, Obstbaumkrebs, Rindenbrand, Feuerbrand, Mehltau, Schorf, Mistel, Birnenverfall, Virusbefall, Wühlmaus, andere Schädlinge</p><p><b>SEPP:</b> Krebs, Rindenbrand, Feuerbrand, Mehltau, andere Schädlinge, Birnenverfall, Virusbefall, jeweils gering, mittel oder stark; Mistelbefall eigens</p><p><b>treedoc:</b> Notizthemen Krankheit, Schädling, Wildschaden, Verletzung</p></details>
-<details><summary>Messgrößen in treedoc</summary><p><b>Schlüssel:</b> hoehe (m), stammumfang (cm), bhd (cm), kronendurchmesser (m), stammlaenge (m), jahrestrieb (cm), ernte_liter (l), ernte_kilo (kg)</p><p><b>Zusätzlich aus TreePhoto:</b> kronenansatz, vitalitaet, fruchtbehang, totholzanteil</p><p><b>Methode:</b> kluppe, messband, umfang_geteilt, geschaetzt, sichtbeurteilung</p></details>
-<details><summary>Standort im Erhalternetzwerk</summary><p><b>Boden:</b> Sand, sandiger Lehm, Lehm, toniger Lehm, Ton</p><p><b>Bodenreaktion:</b> sauer, neutral, kalkhaltig</p><p><b>Humusgehalt:</b> niedrig, mittel, hoch (in Excel „gering“ statt „niedrig“)</p><p><b>Besitz:</b> Pacht, Eigentum</p></details>
+<section id="problem">
+  <h2>Das Problem</h2>
+  <p>
+    Ein Beispiel: Man liest eine Baumliste aus treedoc ins Baumbuch ein. Das Baumbuch nimmt die Datei an.
+    Danach
+  </p>
+  <ul>
+    <li>ist jeder Apfelbaum ein Baum der Obstart „Sonstige“,</li>
+    <li>sind Baumnummer, Stammform und Unterlage weg,</li>
+    <li>gilt jede Sorte nur noch als Vermutung,</li>
+    <li>stehen gerodete Bäume wieder auf der Wiese.</li>
+  </ul>
+  <p>Eine Fehlermeldung gibt es dafür nicht. So ergibt es sich aus dem Programmcode des Imports.</p>
+  <p>
+    Deshalb wird abgetippt, doppelt gepflegt oder gar nicht geteilt. Wer das Programm wechselt, verliert einen
+    Teil der Geschichte seiner Bäume. Und wer eine seltene Sorte sucht, müsste in jedem Bestand einzeln
+    nachsehen.
+  </p>
 </section>
 
-<section id="format"><h2>Woran wir arbeiten</h2>
-<p>Wir entwerfen ein kleines gemeinsames Format, das jedes Programm lesen und schreiben könnte: <a href="format.html"><b>Entwurf des Austauschformats</b></a>. Es ist noch nicht stabil und nicht zum Einbauen gedacht. Für Mehrsortenbäume hat es bisher auch noch keine Lösung.</p>
-<p>Eine erste Anpassung gibt es schon: <a href="anpassungen.html"><b>Was in den Programmen schon angepasst wurde</b></a>.</p>
-<p>Fehlt ein Programm oder stimmt etwas nicht? Hinweise gern <a href="https://github.com/mdornseif/obstbaum-interob/issues">auf GitHub</a>.</p></section>
+<section id="programme">
+  <h2>Sieben Systeme, sieben Zwecke</h2>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">System</th>
+        <th scope="col">Wofür</th>
+        <th scope="col">Daten hinein</th>
+        <th scope="col">Daten heraus</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><a href="https://mundraub.org/map">Mundraub</a></th>
+        <td data-l="Wofür">
+          Öffentliche Karte erntbarer Fundorte, auch Sträucher und Kräuter. Eine App zur Baumerfassung ist
+          geplant
+        </td>
+        <td data-l="Daten hinein">Webformular</td>
+        <td data-l="Daten heraus">–</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://obstbaum.streuobst.bio/">Baumbuch</a></th>
+        <td data-l="Wofür">Notizbuch für Wiesen: Sorte, Pflege, Bonitur. Web, Android, iOS</td>
+        <td data-l="Daten hinein">CSV, GeoJSON</td>
+        <td data-l="Daten heraus">CSV, GeoJSON</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th>
+        <td data-l="Wofür">Sortenerfassung und fachliche Pflege, Pomologen-Verein. Grundlage ist kvwmap</td>
+        <td data-l="Daten hinein">Webformular, Android-App</td>
+        <td data-l="Daten heraus">Shape, GeoJSON, CSV, KML und mehr</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://obstsortenerhalt.de/">Erhalternetzwerk Obstsortenvielfalt</a></th>
+        <td data-l="Wofür">Register, wer welche Sorte erhält, Pomologen-Verein</td>
+        <td data-l="Daten hinein">Webformular, Excel-Vorlagen</td>
+        <td data-l="Daten heraus">–</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://treedoc.schnittsyndikat.de/">treedoc</a></th>
+        <td data-l="Wofür">Fotoarchiv und Messreihen einzelner Bäume, mit OpenStreetMap verknüpft</td>
+        <td data-l="Daten hinein">TreePhoto, Obsidian, OpenStreetMap</td>
+        <td data-l="Daten heraus">
+          JSON (<a href="https://treedoc.foxel.org/store/byAofz9/tree.json">Beispiel</a>,
+          <a href="https://treedoc.foxel.org/schema/tree.schema.json">Schema</a>), CSV,
+          <a href="https://treedoc.schnittsyndikat.de/api/tree/v1/openapi.json">Programmierschnittstelle</a>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">
+          <a href="https://wiki.openstreetmap.org/wiki/DE:Tag:natural%3Dtree">OpenStreetMap</a>
+        </th>
+        <td data-l="Wofür">Offene Weltkarte, keine Obstbaum-App. Jeder kann einzelne Bäume eintragen</td>
+        <td data-l="Daten hinein">Karteneditoren, Programmierschnittstelle</td>
+        <td data-l="Daten heraus">Alles: Programmierschnittstelle, Overpass, Gesamtabzüge</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://qgis.org/">QGIS</a></th>
+        <td data-l="Wofür">Allgemeines Kartenprogramm, kein Obstbaumprogramm. Mit QField auch unterwegs</td>
+        <td data-l="Daten hinein">GeoPackage, Shape, GeoJSON, CSV und mehr</td>
+        <td data-l="Daten heraus">Dieselben Formate</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    „–“ heißt: Wir kennen keinen Export. Was im Einzelnen klappt und was verloren geht, steht im nächsten
+    Abschnitt.
+  </p>
+  <h3 id="austausch">Export- und Importmöglichkeiten</h3>
+  <p>
+    Ein Bestand ist mehr als eine Liste von Bäumen: Dazu gehören die Wiese, frühere Beobachtungen und
+    Pflegeprotokolle, die Sorten und die Fotos. <b>Zwischen den Obstbaumprogrammen kennen wir heute keinen
+    Weg, auf dem das alles zusammen ankommt.</b> Meist kommen nur die Stammdaten heraus, und oft lassen sie
+    sich anderswo nicht einlesen.
+  </p>
+  <p>
+    Wir haben es mit einer echten Wiese ausprobiert: <a href="tests.html"><b>End-to-End-Tests mit treedoc,
+    SEPP und Baumbuch</b></a>, mit Bildschirmfotos.
+  </p>
+  <h4 id="austausch-sepp">SEPP: ausprobiert mit einer Wiese und 31 Bäumen</h4>
+  <p>
+    Am 23.12.2026 haben wir die Streuobstwiese der Naturschule Aggerbogen aus treedoc mit einem normalen Konto
+    nach SEPP gebracht und wieder exportiert.
+  </p>
+  <p><b>Hinein</b></p>
+  <ul>
+    <li>
+      Das Portal nahm unsere GeoJSON-Dateien ohne Fehler an, machte daraus aber nur eine Kartenebene. Der
+      Import in die Themen „Standort“ und „Baum“ ist für unser Konto gesperrt.
+    </li>
+    <li>
+      Es blieb nur das Formular: zuerst die Wiese mit ihrem Umriss, dann jeder Baum einzeln. Jeder Baum muss
+      in der Fläche eines Standorts liegen.
+    </li>
+    <li>
+      Das Pflanzdatum ist Pflicht, und der heutige Tag ist vorgetragen. Aus „gepflanzt 1992“ wurde deshalb der
+      1.1.1992, bei vier Bäumen ohne Jahr blieb der Tag der Eingabe stehen.
+    </li>
+    <li>
+      SEPP füllt außerdem Fruchtbehang („keine“), Pflanzsystem („herkömmlich“) und Bodenzusatzstoffe („kein“)
+      aus. Später sieht das aus, als hätte es jemand festgestellt.
+    </li>
+    <li>Für die Kennung aus treedoc gibt es kein Feld. Sie steht jetzt in der Bemerkung.</li>
+  </ul>
+  <p><b>Heraus</b></p>
+  <p>
+    Das klappt mit einem normalen Konto, auch für alle Bäume auf einmal. Je nach Format fehlt aber etwas
+    anderes. Die
+    <a href="https://github.com/mdornseif/obstbaum-interob/tree/main/examples/echt/nativ/sepp">Dateien liegen
+    bei den Beispielen</a>.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Format</th>
+        <th scope="col">Koordinaten</th>
+        <th scope="col">Auswahlwerte</th>
+        <th scope="col">Was sonst auffällt</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">CSV</th>
+        <td data-l="Koordinaten">fehlen</td>
+        <td data-l="Auswahlwerte">als Text: „Apfel“, „Hochstamm“</td>
+        <td data-l="Was sonst auffällt">
+          Zwei Spalten heißen „RS/Vitalität“, zwei „Bemerkung“. Umlaute in Windows-Kodierung statt UTF-8
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">GeoJSON, KML</th>
+        <td data-l="Koordinaten">vorhanden, bei GeoJSON auf unter 1 cm genau zurückbekommen</td>
+        <td data-l="Auswahlwerte">als Nummer: 1, 1</td>
+        <td data-l="Was sonst auffällt">Eindeutige technische Feldnamen wie <code>baumart_id</code></td>
+      </tr>
+      <tr>
+        <th scope="row">Shape</th>
+        <td data-l="Koordinaten">vorhanden</td>
+        <td data-l="Auswahlwerte">als Nummer</td>
+        <td data-l="Was sonst auffällt">
+          Feldnamen auf zehn Zeichen gekürzt: Aus <code>unterlage_arbeitsname</code> und den Nachbarfeldern
+          werden <code>unterlag_1</code> bis <code>unterlag_6</code>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Vollständig wird es erst, wenn man CSV und GeoJSON exportiert und über die UUID des Baums zusammenführt.
+    Zum Baum gehört die UUID des Standorts, so findet man die Wiese wieder. Pflegeprotokolle, Bonituren und
+    Fotos sind weitere Exporte. Sie stehen in der Auswahl, getestet haben wir sie nicht.
+  </p>
+  <h4>Die anderen Programme</h4>
+  <ul>
+    <li>
+      <b>Baumbuch:</b> Als einziges der Obstbaumprogramme bietet es normalen Nutzern beides an, CSV und
+      GeoJSON hinein und heraus. Es zeigt vor dem Einlesen, was neu ist und was aktualisiert wird, und nennt
+      ausdrücklich den „SEPP-Export“ als Quelle. Im CSV aus SEPP fehlen allerdings die Koordinaten. Der eigene
+      Export enthält nur die Stammdaten und die letzte Pflege. In ein anderes Baumbuch eingelesen, kommen nur
+      die Stammdaten an, und die Bäume bekommen neue Kennungen. Das und den Weg von SEPP und treedoc ins
+      Baumbuch haben wir <a href="tests.html">ausprobiert</a>.
+    </li>
+    <li>
+      <b>treedoc:</b> Heraus kommt eine <code>tree.json</code> je Baum. Ein JSON-Schema beschreibt jedes Feld,
+      und jede Datei wird dagegen geprüft. Dazu gibt es ein CSV je Wiese. Messwerte wie Stammumfang gibt es
+      nur über die Programmierschnittstelle. Hinein geht es nur über TreePhoto, Obsidian und OpenStreetMap.
+      Einen Import für CSV oder GeoJSON gibt es nicht.
+    </li>
+    <li>
+      <b>Erhalternetzwerk:</b> Hinein über Webformulare oder die Excel-Vorlagen. Einen Export kennen wir
+      nicht, nur Webseiten: die eigenen Einträge als Liste, geprüfte Akzessionen auch öffentlich. Koordinaten
+      und fremde Kennungen haben dort kein Feld, wer von dort umzieht, muss jeden Baum neu zuordnen.
+    </li>
+    <li><b>Mundraub:</b> Hinein über ein Webformular. Einen offiziellen Export gibt es nicht.</li>
+    <li>
+      <b>OpenStreetMap:</b> Heraus kommt alles, für jeden und samt früheren Fassungen. Hinein geht es auch
+      über die Programmierschnittstelle, größere Importe müssen aber vorher mit der Gemeinschaft abgesprochen
+      werden. Protokolle und Bonituren gehören nicht dorthin.
+    </li>
+    <li>
+      <b>QGIS:</b> Liest und schreibt fast alles und eignet sich zum Umwandeln und Zusammenführen. Was ein
+      Feld bedeutet, weiß es nicht: Vermutlich hat sich jeder sein eigenes Schema gebaut. Deshalb fehlt QGIS
+      in der Feldtabelle.
+    </li>
+  </ul>
+  <p>
+    Was daraus für einen vollständigen Umzug folgt, steht unter <a href="anpassungen.html#umzug">„Noch
+    offen“</a>.
+  </p>
+  <h3 id="archiv">Wo es am ehesten eine dauerhafte Archivierung gibt</h3>
+  <p>
+    Ein Obstbaum kann über hundert Jahre alt werden. Programme, Vereine und Förderprojekte halten selten so
+    lange, und auch die Menschen, die den Baum kennen, sind irgendwann nicht mehr da. Verloren geht dann vor
+    allem, was man dem Baum nicht ansieht:
+  </p>
+  <ul>
+    <li>
+      <b>Sorte und Herkunft:</b> Welche Sorte auf welcher Unterlage steht und woher die Reiser kamen, lässt
+      sich später nur mühsam oder gar nicht mehr klären. Bei seltenen Sorten kann der einzige bekannte Baum
+      gefällt werden, weil niemand mehr weiß, was dort steht.
+    </li>
+    <li>
+      <b>Der Verlauf:</b> Ob eine Unterlage Trockenheit verträgt oder ein Schnitt geholfen hat, zeigt sich
+      erst nach Jahrzehnten. Eine abgerissene Reihe lässt sich nicht nachholen.
+    </li>
+  </ul>
+  <p>
+    Ein Austauschformat hilft auch hier: Wer seine Daten vollständig mitnehmen kann, verliert sie nicht mit
+    dem Programm. Bei drei der Systeme sind die Aussichten auf dauerhafte Aufbewahrung am besten:
+  </p>
+  <ul>
+    <li>
+      <b>OpenStreetMap:</b> Hier bleiben die Daten vermutlich am längsten öffentlich erhalten. Eine weltweite
+      Gemeinschaft trägt das Projekt, und jeder darf den gesamten Bestand samt früheren Fassungen kopieren.
+      Dafür passt nur wenig zu jedem Baum hinein.
+    </li>
+    <li><b>SEPP:</b> Die wissenschaftliche Archivierung ist ein Ziel, die Öffentlichkeit nicht.</li>
+    <li>
+      <b>treedoc:</b> Öffentliche Langzeitarchivierung ist das Ziel, aber dahinter steht nur eine einzige
+      Person.
+    </li>
+  </ul>
+</section>
 
-<section id="quellen"><h2>Wie sicher die Angaben sind</h2>
-<p>Stand 23.12.2026.</p>
-<table><thead><tr><th scope="col">Programm</th><th scope="col">Grundlage</th><th scope="col">Grenze</th></tr></thead><tbody>
-<tr><th scope="row">Mundraub</th><td data-l="Grundlage">Karte, ein Fundort, <a href="https://github.com/niccokunzmann/mundraub-android/blob/master/docs/api.md">inoffizielle API-Beschreibung</a></td><td data-l="Grenze">Eingabeformular nicht gesehen</td></tr>
-<tr><th scope="row">Baumbuch</th><td data-l="Grundlage">öffentlich ausgelieferter Programmcode der Web-App, <a href="tests.html">eigene Importe und Exporte</a></td><td data-l="Grenze">internes Format, kann sich jederzeit ändern</td></tr>
-<tr><th scope="row">SEPP</th><td data-l="Grundlage">Webportal mit eigenem Konto samt Testeinträgen und Export, Kurzanleitungen und Schulungsvideos, <a href="https://www.kob-bavendorf.de/aktuelle-nachricht/sepp-die-app-fuer-den-streuobstbau.html">KOB mit Projektbericht</a>, Quellcode von <a href="https://github.com/srahn/kvwmap">kvwmap</a> und <a href="https://github.com/pkorduan/kvmobile">kvmobile</a></td><td data-l="Grenze">Export von Pflegeprotokollen, Bonituren und Fotos nicht getestet, App nicht benutzt</td></tr>
-<tr><th scope="row">Erhalternetzwerk</th><td data-l="Grundlage">Webformulare mit eigenem Konto, sieben öffentliche Akzessionen, Glossar, Excel-Vorlagen von 2025</td><td data-l="Grenze">Eingabemasken der Prüfenden nicht gesehen</td></tr>
-<tr><th scope="row">treedoc</th><td data-l="Grundlage">Quellcode, Schema des Archivformats und Schnittstelle</td><td data-l="Grenze">unser eigenes Programm</td></tr>
-</tbody></table></section>
-</body></html>
+<section id="felder">
+  <h2>Welche Felder sich entsprechen</h2>
+  <p>
+    Der gemeinsame Kern ist klein: Obstart, Sorte, Baumnummer, Pflanzjahr, Stammform und Lage. Mundraub, dem
+    Erhalternetzwerk und OpenStreetMap fehlt selbst davon etwas. „–“ heißt: kein solches Feld bekannt.
+  </p>
+  <p>
+    Normale Schrift: Unser <a href="format.html">Formatentwurf</a> kann das Feld abbilden.
+    <span class="fehlt">Bordeauxrot</span>: Dafür hat er noch keinen Platz.
+  </p>
+  <p>
+    <span class="grau">Grau darunter stehen Beispielwerte.</span> Sie sind echt und stammen aus verschiedenen
+    Einträgen, bei SEPP aus Bildschirmfotos des Pomologen-Vereins und eigenen Testeinträgen. Nur die Bäume im
+    Baumbuch sind erfunden. Ein Klick auf den Namen im Tabellenkopf führt zu einem Beispieldatensatz, bei SEPP
+    zu den Bildschirmfotos.
+  </p>
+  <h3 id="kernfelder">Kernfelder: was den Baum ausmacht</h3>
+  <p>
+    Diese Angaben gehören zum Baum selbst. Sie sollten sich theoretisch nie ändern. Wird doch etwas
+    berichtigt, gilt nur der neueste Stand.
+  </p>
+  <table class="breit">
+    <thead>
+      <tr>
+        <th scope="col">Feld</th>
+        <th scope="col"><a href="https://mundraub.org/node/14031">Mundraub</a></th>
+        <th scope="col">
+          <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/synthetisch/nativ-SYNTHETISCH/baumbuch/Beispielbestand_2026-12-22-SYNTHETISCH.csv">Baumbuch</a>
+        </th>
+        <th scope="col"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th>
+        <th scope="col"><a href="https://obstsortenerhalt.de/node/1009">Erhalternetzwerk</a></th>
+        <th scope="col"><a href="https://treedoc.foxel.org/store/byAofz9/">treedoc</a></th>
+        <th scope="col"><a href="https://www.openstreetmap.org/node/12427570574">OpenStreetMap</a></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Kennung</th>
+        <td data-l="Mundraub">Nummer des Fundorts</td>
+        <td data-l="Baumbuch">ID (UUID)</td>
+        <td data-l="SEPP">Baum-UUID und ID-Nr.</td>
+        <td data-l="Erhalternetzwerk">Akzessions-Nr.</td>
+        <td data-l="treedoc">eigene ID, dazu OSM-ID und Akzessions-Nr.</td>
+        <td data-l="OpenStreetMap">
+          Nummer des Knotens, dazu <code>website</code> als Link zur Seite des Baums
+        </td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub">14031</td>
+        <td data-l="Baumbuch">7f0c1c9e-3a52-…</td>
+        <td data-l="SEPP">97de2e47-a991-…; 1-md6</td>
+        <td data-l="Erhalternetzwerk">B-2701</td>
+        <td data-l="treedoc">byAofz9</td>
+        <td data-l="OpenStreetMap">12427570574; https://treedoc.foxel.org/store/JNH5QOo/</td>
+      </tr>
+      <tr>
+        <th scope="row">Baumnummer</th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">Baum-Nr.</td>
+        <td data-l="SEPP">
+          Baumnummer, frei wählbar; <span class="fehlt">ID-Nr., je Konto fortlaufend</span>
+        </td>
+        <td data-l="Erhalternetzwerk">Interne Nummer</td>
+        <td data-l="treedoc"><code>loc_name</code></td>
+        <td data-l="OpenStreetMap"><code>loc_name</code>, manchmal <code>ref</code></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">1</td>
+        <td data-l="SEPP">618; 1</td>
+        <td data-l="Erhalternetzwerk">S96</td>
+        <td data-l="treedoc">618</td>
+        <td data-l="OpenStreetMap">040</td>
+      </tr>
+      <tr>
+        <th scope="row">Lage</th>
+        <td data-l="Mundraub">Koordinaten: WGS84 in Dezimalgrad, Breite vor Länge</td>
+        <td data-l="Baumbuch">
+          Koordinaten und Genauigkeit in m: WGS84 in Dezimalgrad. Im CSV zwei Spalten mit Dezimalkomma. Liest
+          auch ETRS89/<wbr>UTM, Zone 32 und 33
+        </td>
+        <td data-l="SEPP">
+          Koordinaten: Karte in ETRS89/<wbr>UTM Zone 32. Beim Export wählbar, vorgegeben ist WGS84 in
+          Dezimalgrad. Der Baum muss in der Fläche eines Standorts liegen
+        </td>
+        <td data-l="Erhalternetzwerk">keine Koordinaten</td>
+        <td data-l="treedoc">
+          Koordinaten: WGS84 in Dezimalgrad, zwei Felder <code>lat</code> und <code>lon</code>
+        </td>
+        <td data-l="OpenStreetMap">
+          Koordinaten: WGS84 in Dezimalgrad, <code>lat</code> und <code>lon</code> mit höchstens 7
+          Nachkommastellen
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Bezugssystem</th>
+        <td colspan="6" data-l="Regel">
+          In unserem Format sind Koordinaten immer WGS84, das System von GPS, in Dezimalgrad und mit der Länge
+          zuerst. GeoJSON schreibt das so vor. Wer ein anderes benutzt, rechnet beim Export um. Das amtliche
+          ETRS89 (meist als UTM) weicht knapp einen Meter ab, das zählt nur bei genauer Vermessung. Alte
+          Gauß-Krüger-Koordinaten liegen ohne richtige Umrechnung oft über 100 Meter daneben.
+        </td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub">51.11310, 7.14154</td>
+        <td data-l="Baumbuch">51,1131; 7,1415; 2,5</td>
+        <td data-l="SEPP">50.8892370, 7.2484753</td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">50.889237, 7.2484753</td>
+        <td data-l="OpenStreetMap">50.9324767, 7.2271533</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Wiese</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Name der Wiese</span></td>
+        <td data-l="SEPP"><span class="fehlt">Standort, Pflicht: UUID und Name</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Pflanzung</span></td>
+        <td data-l="treedoc"><span class="fehlt">ID, Name und Webadresse des Bongerts</span></td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Beispielwiese</td>
+        <td data-l="SEPP">Meinolfs Wiese</td>
+        <td data-l="Erhalternetzwerk">Spechtsberg (Aggerweide)</td>
+        <td data-l="treedoc">
+          IiVfBD5; Streuobstwiese der Naturschule Aggerbogen;
+          https://treedoc.foxel.org/<wbr>bongert/<wbr>IiVfBD5/
+        </td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row">Obstart</th>
+        <td data-l="Mundraub">Trivialname und interne Nummer</td>
+        <td data-l="Baumbuch">Trivialname</td>
+        <td data-l="SEPP">Trivialname und interne Nummer</td>
+        <td data-l="Erhalternetzwerk">Trivialname</td>
+        <td data-l="treedoc">Trivialname<br> lateinischer Name<br> Wikidata-ID</td>
+        <td data-l="OpenStreetMap">
+          Trivialname: <code>genus:de</code>, <code>taxon:de</code><br> lateinischer Name: <code>genus</code>,
+          <code>species</code>, <code>taxon</code><br> Wikidata-ID: <code>genus:wikidata</code>,
+          <code>species:wikidata</code>, <code>taxon:wikidata</code>
+        </td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub">Birne; 5</td>
+        <td data-l="Baumbuch">Apfel</td>
+        <td data-l="SEPP">Myobalane/<wbr>Kirschpflaume; 24</td>
+        <td data-l="Erhalternetzwerk">Birne</td>
+        <td data-l="treedoc">Kultur-Apfel<br> Malus domestica<br> Q18674606</td>
+        <td data-l="OpenStreetMap">
+          Pflaume; Mirabelle<br> Prunus; Prunus domestica; Prunus domestica subsp. syriaca<br> Q190545;
+          Q44120; Q149741
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Sorte</th>
+        <td data-l="Mundraub">nur Freitext</td>
+        <td data-l="Baumbuch">Sorte</td>
+        <td data-l="SEPP">Sorte aus Liste</td>
+        <td data-l="Erhalternetzwerk">geprüfte Sorte</td>
+        <td data-l="treedoc">Freitext, verknüpft mit obstdoc</td>
+        <td data-l="OpenStreetMap"><code>taxon:cultivar</code></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Schöner aus Boskoop</td>
+        <td data-l="SEPP">Genereuse de Vitry</td>
+        <td data-l="Erhalternetzwerk">Metzer Bratbirne (Grüne Jagdbirne)</td>
+        <td data-l="treedoc">Laxton Superb</td>
+        <td data-l="OpenStreetMap">Mirabelle von Nancy</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Arbeitsname</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Arbeitsname</span></td>
+        <td data-l="SEPP"><span class="fehlt">Arbeitsname</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">„Ursprünglicher Akzessionsname“</span></td>
+        <td data-l="treedoc"><span class="fehlt"><code>name</code>, selbst gewählt</span></td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Zwetschge am Tor</td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk">Carisi</td>
+        <td data-l="treedoc">ScheppeKarl</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row">Bestimmung der Sorte</th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">gesichert, Vermutung, unbestimmt; <span class="fehlt">bestimmt von</span></td>
+        <td data-l="SEPP">Status: Ersterfassung, Bonitur, verdacht, geprüft</td>
+        <td data-l="Erhalternetzwerk">
+          Status, <span class="fehlt">Prüfende, Prüfjahr; Fingerprint vorhanden ja/nein</span>
+        </td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Vermutung</td>
+        <td data-l="SEPP">Ersterfassung</td>
+        <td data-l="Erhalternetzwerk">Sortenname falsch, korrigiert (B_f); 2019</td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt"><a href="#mehrsorten">Mehrere Sorten</a></span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">ja/nein, dazu Sorte der Zwischenveredelung</span></td>
+        <td data-l="SEPP">
+          <span class="fehlt">ja/nein, dazu je Sorte eine eigene Bonitur; Sorte der Zwischenveredelung</span>
+        </td>
+        <td data-l="Erhalternetzwerk">
+          <span class="fehlt">Ein- oder Mehrsortenbaum, Hauptsorte als Freitext</span>
+        </td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP">nein</td>
+        <td data-l="Erhalternetzwerk">MSB</td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row">Pflanzung</th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">Pflanzjahr, <span class="fehlt">Pflanzdatum, geschätztes Alter</span></td>
+        <td data-l="SEPP">
+          Pflanzjahr, <span class="fehlt">Pflanzdatum (Pflicht), geschätztes Alter, „Methusalem“ (über 100
+          Jahre)</span>
+        </td>
+        <td data-l="Erhalternetzwerk">
+          Pflanzjahr, <span class="fehlt">Pflanzungszeitpunkt als Freitext</span>
+        </td>
+        <td data-l="treedoc">Pflanzjahr, <span class="fehlt">Pflanzungszeitpunkt</span></td>
+        <td data-l="OpenStreetMap"><code>start_date</code></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">1998</td>
+        <td data-l="SEPP">1992; 1992-01-01</td>
+        <td data-l="Erhalternetzwerk">2015; Herbst</td>
+        <td data-l="treedoc">1992; Herbst (Oktober-Dezember)</td>
+        <td data-l="OpenStreetMap">2023; 2010-03-31 (aus dem OSM-Wiki)</td>
+      </tr>
+      <tr>
+        <th scope="row">Lebensende</th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">nur über „abgestorben“</td>
+        <td data-l="SEPP">nur über „abgestorben“</td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Abgangsjahr</span></td>
+        <td data-l="treedoc">gerodet <span class="fehlt">mit Datum</span>, Nachfolger</td>
+        <td data-l="OpenStreetMap">Knoten wird gelöscht oder zu <code>natural=tree_stump</code></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">gerodet; 2026-08-02</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row">Stammform</th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">Stammform</td>
+        <td data-l="SEPP">Stammform</td>
+        <td data-l="Erhalternetzwerk">Baumform</td>
+        <td data-l="treedoc"><code>baumform</code>, Freitext</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Hochstamm</td>
+        <td data-l="SEPP">Niederstamm</td>
+        <td data-l="Erhalternetzwerk">H</td>
+        <td data-l="treedoc">Hochstamm</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Unterlage: Name</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Sorte oder Typ, Freitext</span></td>
+        <td data-l="SEPP"><span class="fehlt">Sorte aus Liste oder Arbeitsname</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Name aus Liste, je Obstart eine eigene</span></td>
+        <td data-l="treedoc"><span class="fehlt">Freitext</span></td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Bittenfelder Sämling</td>
+        <td data-l="SEPP">Sämling</td>
+        <td data-l="Erhalternetzwerk">Sämling</td>
+        <td data-l="treedoc">A2</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Unterlage: Wuchsstärke</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">drei Stufen oder unbekannt</span></td>
+        <td data-l="SEPP"><span class="fehlt">steht dort unter „Unterlage“</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">ergibt sich aus der Unterlage</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">stark wachsend</td>
+        <td data-l="SEPP">mittelstark wachsend</td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Unterlage: Obstart</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Auswahl</span></td>
+        <td data-l="SEPP"><span class="fehlt">Auswahl</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Apfel</td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Unterlage: Herkunft</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Freitext</span></td>
+        <td data-l="SEPP"><span class="fehlt">Freitext, dazu Aussaatdatum und Anzuchtsform</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">selbst gezogen</td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Herkunft</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">–</td>
+        <td data-l="SEPP">–</td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Herkunft; Baumschule oder Veredler</span></td>
+        <td data-l="treedoc"><span class="fehlt">Baumschule oder Ursprungsbaum</span></td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk">pometet</td>
+        <td data-l="treedoc">Aatree</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="zeitfelder">Felder mit Zeitpunkt: was jemand festgestellt oder getan hat</h3>
+  <p>
+    Ein Stammumfang von 94 cm sagt nur etwas, wenn man weiß, wann gemessen wurde. Solche Angaben sammeln sich
+    über die Jahre an, ältere bleiben gültig. Wer nur den letzten Wert speichert, verliert den Verlauf.
+  </p>
+  <table class="breit">
+    <thead>
+      <tr>
+        <th scope="col">Feld</th>
+        <th scope="col"><a href="https://mundraub.org/node/14031">Mundraub</a></th>
+        <th scope="col">
+          <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/synthetisch/nativ-SYNTHETISCH/baumbuch/Beispielbestand_2026-12-22-SYNTHETISCH.csv">Baumbuch</a>
+        </th>
+        <th scope="col"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th>
+        <th scope="col"><a href="https://obstsortenerhalt.de/node/1009">Erhalternetzwerk</a></th>
+        <th scope="col"><a href="https://treedoc.foxel.org/store/byAofz9/">treedoc</a></th>
+        <th scope="col"><a href="https://www.openstreetmap.org/node/12427570574">OpenStreetMap</a></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Maße</th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">Stammumfang, Jahreszuwachs</td>
+        <td data-l="SEPP">Brusthöhenumfang am Baum, ohne Messdatum; Jahreszuwachs je Protokoll</td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">Messreihen mit Einheit und Methode</td>
+        <td data-l="OpenStreetMap">
+          <code>height</code>, <code>circumference</code>, <code>diameter_crown</code>, alle in Metern, ohne
+          Messdatum
+        </td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">94 cm</td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">stammumfang 68 cm, messband, 2026-09-19</td>
+        <td data-l="OpenStreetMap">1.5; 0.06</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Entwicklungsphase</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Auswahl, sechs Stufen</span></td>
+        <td data-l="SEPP"><span class="fehlt">Auswahl, sechs Stufen, am Baum und je Protokoll</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Vollertragsphase</td>
+        <td data-l="SEPP">Jugendphase</td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Zustand</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Vitalität je Pflegeprotokoll</span></td>
+        <td data-l="SEPP"><span class="fehlt">Vitalität am Baum und je Protokoll</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Gesundheitsstatus, Freitext</span></td>
+        <td data-l="treedoc"><span class="fehlt">Vitalität als Messreihe</span></td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP">sehr vital; RS 2 = nicht beeinträchtigt (vital)</td>
+        <td data-l="Erhalternetzwerk">Abgängig</td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Pflege</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch"><span class="fehlt">Protokoll, Intervall, Dringlichkeit</span></td>
+        <td data-l="SEPP">
+          <span class="fehlt">Protokoll mit Zustand und Maßnahmen; geplantes Intervall, Zyklus und Jahr der
+          Folgepflege</span>
+        </td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc"><span class="fehlt">Notizen und Aufgaben, Freitext</span></td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">Kronenauslichtung, Fruchtholzschnitt; fällig 2028-03-02</td>
+        <td data-l="SEPP">Aufbauschnitt; unter 5 cm; 1-2 Jahre</td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row">Fotos</th>
+        <td data-l="Mundraub">ein Bild</td>
+        <td data-l="Baumbuch">7 Motive</td>
+        <td data-l="SEPP">Zuordnung, <span class="fehlt">vor und nach Schnitt</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">Motiv, Blickrichtung, Lage</td>
+        <td data-l="OpenStreetMap"><code>image</code>, ein Link</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">Gesamtbaum, 232°, 2026-05-25</td>
+        <td data-l="OpenStreetMap">https://f2.foxel.org/IMG_0346.jpg</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Reiser</span></th>
+        <td data-l="Mundraub">–</td>
+        <td data-l="Baumbuch">
+          <span class="fehlt">Eignung zum Reiserschnitt; Reiser schneiden, geschnitten</span>
+        </td>
+        <td data-l="SEPP">
+          <span class="fehlt">Eignung zum Reiserschnitt; Reiser schneiden, geschnitten</span>
+        </td>
+        <td data-l="Erhalternetzwerk">
+          <span class="fehlt">Reiserabgabe ja/nein; Abgaben mit Jahr, Empfänger, Anzahl</span>
+        </td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Mundraub"></td>
+        <td data-l="Baumbuch">ja</td>
+        <td data-l="SEPP">bedingt</td>
+        <td data-l="Erhalternetzwerk">ja</td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="wiesenfelder">Die Wiese oder Pflanzung selbst</h3>
+  <p>
+    Am Baum steht nur, zu welcher Wiese er gehört. Alles Weitere beschreibt die Wiese und gehört zu einem
+    eigenen Eintrag. In Mundraub gibt es keinen solchen Eintrag. In OpenStreetMap ergibt sich die
+    Zugehörigkeit daraus, dass der Baum in der Fläche liegt, und treedoc leitet sie ebenfalls so ab.
+  </p>
+  <p>Unser Formatentwurf kennt bisher keine Wiesen, deshalb ist hier alles bordeauxrot.</p>
+  <table class="breit">
+    <thead>
+      <tr>
+        <th scope="col">Feld</th>
+        <th scope="col">
+          <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/synthetisch/nativ-SYNTHETISCH/baumbuch/Beispielbestand_2026-12-22-SYNTHETISCH.geojson">Baumbuch</a>
+        </th>
+        <th scope="col"><a href="https://www.pomologen-verein.de/obstbaum-app-sepp/">SEPP</a></th>
+        <th scope="col"><a href="https://obstsortenerhalt.de/node/1009">Erhalternetzwerk</a></th>
+        <th scope="col"><a href="https://treedoc.foxel.org/bongert/IiVfBD5/">treedoc</a></th>
+        <th scope="col"><a href="https://www.openstreetmap.org/way/1463555908">OpenStreetMap</a></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><span class="fehlt">Kennung</span></th>
+        <td data-l="Baumbuch"><span class="fehlt">ID (UUID)</span></td>
+        <td data-l="SEPP"><span class="fehlt">UUID</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">nicht bekannt</span></td>
+        <td data-l="treedoc"><span class="fehlt">eigene ID, dazu die Nummer der OSM-Fläche</span></td>
+        <td data-l="OpenStreetMap"><span class="fehlt">Nummer der Fläche</span></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch">4b0a7a34-7c1b-…</td>
+        <td data-l="SEPP">bd7466af-b1d4-…</td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">IiVfBD5; 1463555908</td>
+        <td data-l="OpenStreetMap">1463555908</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Name</span></th>
+        <td data-l="Baumbuch"><span class="fehlt">Name</span></td>
+        <td data-l="SEPP"><span class="fehlt">Name</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">eigene Bezeichnung</span></td>
+        <td data-l="treedoc"><span class="fehlt">Name, aus OSM</span></td>
+        <td data-l="OpenStreetMap"><span class="fehlt"><code>name</code></span></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch">Beispielwiese</td>
+        <td data-l="SEPP">Meinolfs Wiese</td>
+        <td data-l="Erhalternetzwerk">Spechtsberg (Aggerweide)</td>
+        <td data-l="treedoc">Streuobstwiese der Naturschule Aggerbogen</td>
+        <td data-l="OpenStreetMap">Streuobstwiese der Naturschule Aggerbogen</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Umriss</span></th>
+        <td data-l="Baumbuch"><span class="fehlt">Fläche</span></td>
+        <td data-l="SEPP"><span class="fehlt">Fläche</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc"><span class="fehlt">Fläche, aus OSM</span></td>
+        <td data-l="OpenStreetMap"><span class="fehlt">Fläche</span></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Adresse</span></th>
+        <td data-l="Baumbuch">–</td>
+        <td data-l="SEPP">–</td>
+        <td data-l="Erhalternetzwerk">
+          <span class="fehlt">Straße, Ort, Landkreis, Gemarkung, Flur, Flurstück</span>
+        </td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Größe</span></th>
+        <td data-l="Baumbuch"><span class="fehlt">aus dem Umriss berechnet</span></td>
+        <td data-l="SEPP"><span class="fehlt">Größenklasse, fünf Stufen</span></td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">in ha</span></td>
+        <td data-l="treedoc"><span class="fehlt">aus dem Umriss berechnet</span></td>
+        <td data-l="OpenStreetMap"><span class="fehlt">ergibt sich aus dem Umriss</span></td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP">1000 - 4999m²</td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">0,29 ha</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Boden und Klima</span></th>
+        <td data-l="Baumbuch">–</td>
+        <td data-l="SEPP">–</td>
+        <td data-l="Erhalternetzwerk">
+          <span class="fehlt">Bodenart, Bodenreaktion, Humusgehalt, Niederschlag</span>
+        </td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk">sandiger Lehm; neutral</td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Gelände</span></th>
+        <td data-l="Baumbuch">–</td>
+        <td data-l="SEPP">–</td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Höhe über NN</span></td>
+        <td data-l="treedoc">
+          <span class="fehlt">Höhe, Neigung und Gefällerichtung aus dem Höhenmodell</span>
+        </td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc">74,8 m; 1 %</td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Besitz</span></th>
+        <td data-l="Baumbuch">–</td>
+        <td data-l="SEPP">–</td>
+        <td data-l="Erhalternetzwerk"><span class="fehlt">Pacht oder Eigentum</span></td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch"></td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk">Pacht</td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Art der Fläche</span></th>
+        <td data-l="Baumbuch">–</td>
+        <td data-l="SEPP">–</td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc"><span class="fehlt">OSM-Tags</span></td>
+        <td data-l="OpenStreetMap">
+          <span class="fehlt"><code>landuse=orchard</code>, Streuobst mit
+          <code>orchard=<wbr>meadow_orchard</code></span>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Pflege der Wiese</span></th>
+        <td data-l="Baumbuch"><span class="fehlt">Mahd, Mulchen, Beweidung, Nachmahd, Entbuschung</span></td>
+        <td data-l="SEPP"><span class="fehlt">Pflegezustand in fünf Stufen, dazu Freitext</span></td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr>
+        <th scope="row"><span class="fehlt">Bäume ohne Einzelerfassung</span></th>
+        <td data-l="Baumbuch"><span class="fehlt">Anzahl je Obstart und Sorte</span></td>
+        <td data-l="SEPP">
+          <span class="fehlt">Anzahl je Obstart und Sorte, ältestes und jüngstes Pflanzjahr</span>
+        </td>
+        <td data-l="Erhalternetzwerk">–</td>
+        <td data-l="treedoc">–</td>
+        <td data-l="OpenStreetMap">–</td>
+      </tr>
+      <tr class="bsp">
+        <th scope="row">Beispiel</th>
+        <td data-l="Baumbuch">3 × Birne</td>
+        <td data-l="SEPP"></td>
+        <td data-l="Erhalternetzwerk"></td>
+        <td data-l="treedoc"></td>
+        <td data-l="OpenStreetMap"></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="konflikte">
+  <h2>Wo es klemmt</h2>
+  <h3 id="vitalitaet">Gleiche Zahl, andere Bedeutung: die Vitalität</h3>
+  <p>
+    Eine 2 heißt in SEPP „sehr vital“, in treedoc „Stagnation“. Ohne Angabe der Skala kehrt sich die Bewertung
+    um. Wie sich das vereinheitlichen lässt, ist ungeklärt. Unser Entwurf legt für die Vitalität deshalb noch
+    nichts fest. Dasselbe gilt für den Fruchtbehang.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Zahl</th>
+        <th scope="col">SEPP und Baumbuch, älterer Baum</th>
+        <th scope="col">SEPP und Baumbuch, Jungbaum</th>
+        <th scope="col">TreePhoto und treedoc</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">3</th>
+        <td data-l="SEPP und Baumbuch, älterer Baum">–</td>
+        <td data-l="SEPP und Baumbuch, Jungbaum">–</td>
+        <td data-l="TreePhoto und treedoc">Resignation</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td data-l="SEPP und Baumbuch, älterer Baum">sehr vital</td>
+        <td data-l="SEPP und Baumbuch, Jungbaum">nicht beeinträchtigt (vital)</td>
+        <td data-l="TreePhoto und treedoc">Stagnation</td>
+      </tr>
+      <tr>
+        <th scope="row">1</th>
+        <td data-l="SEPP und Baumbuch, älterer Baum">nicht beeinträchtigt (vital)</td>
+        <td data-l="SEPP und Baumbuch, Jungbaum">gering beeinträchtigt</td>
+        <td data-l="TreePhoto und treedoc">Degeneration</td>
+      </tr>
+      <tr>
+        <th scope="row">0</th>
+        <td data-l="SEPP und Baumbuch, älterer Baum">gering beeinträchtigt</td>
+        <td data-l="SEPP und Baumbuch, Jungbaum">deutlich beeinträchtigt</td>
+        <td data-l="TreePhoto und treedoc">Exploration (vital)</td>
+      </tr>
+      <tr>
+        <th scope="row">−1</th>
+        <td data-l="SEPP und Baumbuch, älterer Baum">deutlich beeinträchtigt</td>
+        <td data-l="SEPP und Baumbuch, Jungbaum">erheblich beeinträchtigt (vergreist)</td>
+        <td data-l="TreePhoto und treedoc">–</td>
+      </tr>
+      <tr>
+        <th scope="row">−2</th>
+        <td data-l="SEPP und Baumbuch, älterer Baum">erheblich beeinträchtigt</td>
+        <td data-l="SEPP und Baumbuch, Jungbaum">erheblich beeinträchtigt</td>
+        <td data-l="TreePhoto und treedoc">–</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="mehrsorten">Ein Baum, mehrere Sorten</h3>
+  <p>
+    Auf einem Baum können mehrere Sorten wachsen, weil jemand Äste umveredelt hat. So lässt sich eine seltene
+    Sorte auf zwei Ästen eines alten Kirschbaums erhalten. Das Erhalternetzwerk sieht das ausdrücklich vor,
+    SEPP ebenfalls, die übrigen Programme gehen davon aus, dass ein Baum genau eine Sorte hat.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Programm</th>
+        <th scope="col">Was es festhalten kann</th>
+        <th scope="col">Was verloren geht</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Mundraub, treedoc</th>
+        <td data-l="Was es festhalten kann">eine Sorte je Baum</td>
+        <td data-l="Was verloren geht">alle weiteren Sorten, außer in Notizen</td>
+      </tr>
+      <tr>
+        <th scope="row">Baumbuch</th>
+        <td data-l="Was es festhalten kann">eine Sorte und ein Häkchen „Mehrsortenbaum“</td>
+        <td data-l="Was verloren geht">welche Sorten es noch sind</td>
+      </tr>
+      <tr>
+        <th scope="row">SEPP</th>
+        <td data-l="Was es festhalten kann">ein Häkchen „Mehrsortenbaum“ und je Sorte eine eigene Bonitur</td>
+        <td data-l="Was verloren geht">wo am Baum welche Sorte wächst. Dafür haben wir kein Feld gesehen</td>
+      </tr>
+      <tr>
+        <th scope="row">Erhalternetzwerk</th>
+        <td data-l="Was es festhalten kann">
+          eine Akzession je veredeltem Gerüstast, „MSB“ und die Hauptsorte
+        </td>
+        <td data-l="Was verloren geht">welche Akzessionen am selben Baum hängen. Dafür gibt es kein Feld</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Damit ist auch unklar, was überhaupt gezählt wird. treedoc, Baumbuch und SEPP führen <b>Bäume</b>. Das
+    Erhalternetzwerk führt <b>Akzessionen</b>. Sein <a href="https://obstsortenerhalt.de/glossar">Glossar</a>
+    erklärt sie als „Erhaltungskultur, bei Obstsorten in der Regel ein Baum, bei Mehrsortenbäumen jeder
+    veredelter Gerüstast“. Ein Baum mit drei Sorten steht dort also dreimal. Wer beide Bestände zusammenführt,
+    bekommt entweder zwei Bäume zu viel oder zwei Sorten zu wenig.
+  </p>
+  <h3 id="kennungen">Jedes Programm nummeriert für sich</h3>
+  <p>
+    Es gibt keine gemeinsame Kennung. Ob zwei Einträge denselben Baum meinen, lässt sich nur aus Lage und
+    Baumnummer raten. Das Erhalternetzwerk führt weder Koordinaten noch fremde Kennungen. Nur treedoc merkt
+    sich fremde Kennungen, nämlich die von OpenStreetMap und die Akzessionsnummer.
+  </p>
+  <h3 id="unterlage">Unterlage: Name oder Wuchsstärke</h3>
+  <p>
+    Das Erhalternetzwerk und treedoc nennen die Unterlage beim Namen („M9“, „Sämling“). In SEPP heißt das Feld
+    „Unterlage“ ebenso, meint aber die Wuchsstärke („mittelstark wachsend“). Der Name steht dort weiter unten
+    bei „Unterlage Details“. Vom Namen kommt man zur Wuchsstärke, zurück nicht. Auch das Baumbuch trennt
+    beides.
+  </p>
+  <h3 id="herkunft">Herkunft: Woher kommt was?</h3>
+  <p>
+    Das Erhalternetzwerk unterscheidet die Herkunft der Sorte („Reiserherkunft“ in der Excel-Vorlage) und wer
+    veredelt oder verkauft hat. In treedoc ist entweder die Baumschule oder der Ursprungsbaum eingetragen. Im
+    Baumbuch meint „Herkunft“ die Unterlage. Das gleiche Wort steht für drei Dinge.
+  </p>
+  <h3 id="listen">Ähnliche Listen, die nicht zusammenpassen</h3>
+  <p>
+    „Sp“ heißt in der Excel-Vorlage des Erhalternetzwerks Spalier. In seinem Webformular steht dasselbe „Sp“
+    ohne Erklärung, und treedoc trägt dort Spindeln ein. Mundraub fasst Kirschen zusammen, das Baumbuch trennt
+    Süß- und Sauerkirsche, treedoc speichert <i>Prunus avium</i>.
+  </p>
+  <h3 id="bestimmung">Vermutet oder bestimmt?</h3>
+  <p>
+    Baumbuch und SEPP halten fest, wie sicher eine Sorte bestimmt ist. Das Erhalternetzwerk geht weiter: Es
+    bewahrt den ursprünglichen Namen und vermerkt, ob er korrekt, falsch oder ein Synonym war. Die geprüfte
+    Sorte und den Status trägt nicht der Erhalter selbst ein. treedoc hat dafür kein Feld: Dort sieht jeder
+    Sortenname gesichert aus.
+  </p>
+  <h3 id="export">Was gar nicht erst herauskommt</h3>
+  <p>
+    Der Export des Baumbuchs enthält keine Vitalität, keine früheren Pflegeprotokolle und keine Fotos.
+    Mundraub und das Erhalternetzwerk bieten keinen Export, den wir kennen. Im Archivformat von treedoc fehlen
+    die Messwerte, also auch Vitalität und Stammumfang. Die gibt es nur über die Schnittstelle. Was bei SEPP
+    herauskommt, hängt vom Format ab: <a href="#austausch-sepp">CSV ohne Koordinaten, GeoJSON ohne lesbare
+    Auswahlwerte</a>.
+  </p>
+</section>
+
+<section id="werte">
+  <h2>Die Wertelisten im Einzelnen</h2>
+  <details>
+    <summary>Obstarten</summary>
+    <p>
+      <b>Wie man sie eingibt:</b> Baumbuch, SEPP und treedoc bieten eine Auswahl an, das Erhalternetzwerk ein
+      Suchfeld mit Vorschlägen. Mundraub hat feste Kategorien mit Nummern, das Eingabeformular haben wir nicht
+      gesehen. Mundraub, Baumbuch und SEPP zeigen Trivialnamen, manchmal zwei zusammen wie „Kirschpflaume
+      (Myrobalane)“. treedoc zeigt Trivialnamen und lateinischen Namen nebeneinander und speichert den
+      lateinischen.
+    </p>
+    <p>
+      <b>Baumbuch:</b> Apfel, Birne, Süßkirsche, Sauerkirsche, Zwetschge, Pflaume, Mirabelle, Reneklode,
+      Walnuss, Quitte, Pfirsich, Aprikose, Speierling, Eberesche, Esskastanie, Haselnuss, Mispel,
+      Kornelkirsche, Bastardkirsche, Kirschpflaume (Myrobalane), Maulbeere, Mandel, Holunder, Weißdorn,
+      Johannisbeere, Stachelbeere, Rosskastanie, Ahorn, Sonstige
+    </p>
+    <p>
+      <b>Mundraub, Bäume und Nüsse:</b> 4 Apfel, 5 Birne, 6 Kirsche, 7 Mirabelle, 8 Pflaume, 9 Quitte, 10
+      Aprikose, 11 Maulbeere, 12 andere Obstbäume, 14 Hasel, 15 Walnuss, 16 Esskastanie, 17 andere Nüsse
+    </p>
+    <p>
+      <b>Mundraub, Sträucher und Kräuter:</b> 18 Brombeere, 19 Walderdbeere, 20 Heidelbeere, 21 Holunder, 22
+      Himbeere, 23 Johannisbeere, 24 Kornelkirsche, 25 Felsenbirne, 26 Sanddorn, 27 Hagebutte, 28 Schlehe, 29
+      Weißdorn, 30 andere Sträucher, 31 Bärlauch, 32 Wacholder, 33 Minze, 34 Rosmarin, 35 Waldmeister, 36
+      Thymian, 37 andere Kräuter
+    </p>
+    <p>
+      <b>treedoc, 29 Paare:</b> Pawpaw · Asimina triloba, Edelkastanie · Castanea Sativa, Speierling · Cormus
+      domestica, Kornelkirsche · Cornus Mas, Gemeine Hasel · Corylus Avellana, Baumhasel · Corylus colurna,
+      Quitte · Cydonia oblonga, Kaki · Diospyros kaki × virginiana, Feige · Ficus carica, Walnuss · Juglans
+      Regia, Kultur-Apfel · Malus domestica, Mispel · Mespilus Germanica, Maulbeere · Morus, Aprikose · Prunus
+      armeniaca, Süßkirsche · Prunus avium, Kirschpflaume · Prunus cerasifera, Sauerkirsche · Prunus Cerasus,
+      Pflaume · Prunus Domestica, Zwetschge · Prunus domestica subsp. domestica, Reneklode · Prunus domestica
+      subsp. italica, Spilling · Prunus domestica subsp. pomariorum, Zibarte · Prunus domestica subsp. prisca,
+      Mirabelle · Prunus domestica subsp. syriaca, Mandelbaum · Prunus dulcis, Pfirsich · Prunus persica,
+      Haferschlehe · Prunus spinosa, Kultur-Birne · Pyrus communis, Eberesche · Sorbus aucuparia, Elsbeere ·
+      Sorbus torminalis
+    </p>
+  </details>
+  <details>
+    <summary>Sorten</summary>
+    <p>
+      <b>Baumbuch:</b> Eingebaute Liste mit Synonymen, rund 7.100 Namen, davon 6.332 Äpfel. Andere Namen sind
+      erlaubt.
+    </p>
+    <p>
+      <b>SEPP:</b> Hinterlegte Sortenliste mit Vorschlägen beim Tippen. Synonyme stehen absichtlich einzeln
+      darin. Andere Namen passen in „Arbeitsname“
+    </p>
+    <p><b>treedoc:</b> Freitext, dazu Verknüpfung zu obstdoc mit Synonymen und Wikidata-Kennung</p>
+    <p><b>Mundraub:</b> Kein Feld auf der geprüften Fundortseite</p>
+    <p><b>Erhalternetzwerk:</b> Geprüfte Sorten mit eigener Seite; der ursprüngliche Name ist Freitext</p>
+  </details>
+  <details>
+    <summary>Prüfstatus im Erhalternetzwerk</summary>
+    <p><b>Gesehen, nicht unbedingt vollständig:</b></p>
+    <p><b>N_0:</b> ungeprüfte Akzession</p>
+    <p><b>B_k:</b> Sortenname korrekt</p>
+    <p><b>B_f:</b> Sortenname falsch, korrigiert</p>
+    <p><b>B_s:</b> Synonym</p>
+    <p><b>B_si:</b> unbekannte Sorte identifiziert</p>
+  </details>
+  <details>
+    <summary>Stammform</summary>
+    <p>
+      <b>Baumbuch:</b> Hochstamm (ab 1,60 m), Halbstamm (1–1,60 m), Niederstamm (unter 1 m), Spalier,
+      Sonderform, Sonstige, unklar
+    </p>
+    <p><b>SEPP:</b> Hochstamm, Halbstamm, Niederstamm, Spalier, Sonderform, Sonstige</p>
+    <p>
+      <b>treedoc, Vorschläge:</b> Hochstamm, Halbstamm, Heister, Busch, Spindel, Säule, Veredelung, Sämling,
+      sonstiges
+    </p>
+    <p>
+      <b>Erhalternetzwerk:</b> Excel: H Hochstamm, h Halbstamm, B Busch, Sp Spalier. Webformular: B, h, H,
+      Säule, Sp, sonstige
+    </p>
+  </details>
+  <details>
+    <summary>Unterlage</summary>
+    <p><b>Erhalternetzwerk, Apfel:</b> Sämling, M7, M9, M26, MM106, MM111, wurzelecht, sonstige</p>
+    <p><b>Erhalternetzwerk, Birne:</b> Sämling, Pyrodwarf, Quitte A, Quitte C, wurzelecht, sonstige</p>
+    <p>
+      <b>Erhalternetzwerk, Kirsche:</b> Sämling, Alkavo, Colt, F 12/1 (in der Vorlage „F/12“), GiSelA 3, 5 und
+      6, P. mahaleb, wurzelecht, sonstige
+    </p>
+    <p>
+      <b>Erhalternetzwerk, Pflaume:</b> Sämling, Brompton, Brüssel, Myrobalane, P. mariana, Pershore, St.
+      Julien, St. Julien A, St. Julien GF 522, wurzelecht, sonstige
+    </p>
+    <p><b>Baumbuch:</b> Wuchsstärke: unbekannt, schwach, mittelstark, stark wachsend. Typ als Freitext</p>
+    <p>
+      <b>SEPP:</b> Wuchsstärke: unbekannt, schwach, mittelstark, stark wachsend, s. Bemerkung. Name aus der
+      Sortenliste oder Freitext
+    </p>
+  </details>
+  <details>
+    <summary>Entwicklungsphase</summary>
+    <p>
+      <b>Baumbuch:</b> Jugendphase, zunehmende Ertragsphase, Vollertragsphase, abnehmende Ertragsphase,
+      Altersphase, Habitatbaum
+    </p>
+    <p><b>SEPP:</b> dieselben sechs Stufen; eigene Eingabemasken für Jugend und ab Ertragsphase</p>
+  </details>
+  <details>
+    <summary>Vitalität, zusätzliche Stufen</summary>
+    <p><b>SEPP und Baumbuch, beide Skalen:</b> abgängig, abgestorben</p>
+    <p>
+      <b>SEPP, älterer Baum:</b> −2 gibt es zweimal, einmal „abbauend“ und einmal „mit Sekundärkronenbildung“
+    </p>
+  </details>
+  <details>
+    <summary>Fruchtbehang</summary>
+    <p><b>Baumbuch:</b> keine, Früchte vorhanden, wenig, mäßig, viele, sehr viele</p>
+    <p><b>TreePhoto:</b> 0 kein Behang, 1 schwach, 2 mittel, 3 stark, 4 Vollbehang</p>
+    <p><b>SEPP:</b> dieselben sechs Stufen, vorgegeben ist „keine“; dazu „mit Behang“ (ja/nein)</p>
+  </details>
+  <details>
+    <summary>Sorteneigenschaften</summary>
+    <p>
+      <b>Kronenhabitus, SEPP und Baumbuch:</b> kompakt, überhängend, kugelig, flachkugelig, hochpyramidal,
+      breitpyramidal
+    </p>
+    <p>
+      <b>Pflückreife, Baumbuch:</b> sehr früh, früh, mittelfrüh, mittelspät, spät, sehr spät. In SEPP heißen
+      die mittleren Stufen „mittelfrüh mittel“ und „mittelspät spät“
+    </p>
+    <p><b>Genussreife, SEPP und Baumbuch:</b> Sommersorte, Herbstsorte, Wintersorte, Dauersorte</p>
+    <p>
+      <b>Verwendung, SEPP und Baumbuch:</b> Tafel, Wirtschaft, beides, keine; Saft, Most/Cidre, Brand, Dörren,
+      Mus, Kuchen, Tafelobst
+    </p>
+  </details>
+  <details>
+    <summary>Pflegemaßnahmen</summary>
+    <p>
+      <b>Ab Ertragsphase, SEPP und Baumbuch:</b> Kronenauslichtung, Schlankschnitt, Kroneneinkürzung,
+      Fruchtholzschnitt, Mistelentfernung, Entfernung von Totholz, Schnitt auf lebenden Stummel, Stamm- und
+      Stockaustriebe entfernen, Lichtraumprofilschnitt
+    </p>
+    <p>
+      <b>Jugend, SEPP und Baumbuch:</b> Aufbauschnitt, Blütenknospen verringern, Stammhöhe anpassen, Austriebe
+      entfernen, Mistelentfernung, Wühlmausbekämpfung, Obstbaumkrebs behandeln, Baumscheibe bearbeiten,
+      Wässerung, Düngung, Anbindung erneuern, Stammschutz erneuern
+    </p>
+    <p><b>Wundgröße, SEPP und Baumbuch:</b> unter 5 cm, 5–8 cm, über 8 cm</p>
+    <p>
+      <b>Pflegeintervall, SEPP:</b> jährlich, 1–2 Jahre, 2–3 Jahre, 3–7 Jahre, 10 Jahre oder mehr, einmalig
+    </p>
+    <p><b>treedoc:</b> Notizthemen wie Schnitt, Gießen, Arbeiten; Text frei</p>
+  </details>
+  <details>
+    <summary>Krankheiten und Schädlinge</summary>
+    <p>
+      <b>Baumbuch:</b> keine, Obstbaumkrebs, Rindenbrand, Feuerbrand, Mehltau, Schorf, Mistel, Birnenverfall,
+      Virusbefall, Wühlmaus, andere Schädlinge
+    </p>
+    <p>
+      <b>SEPP:</b> Krebs, Rindenbrand, Feuerbrand, Mehltau, andere Schädlinge, Birnenverfall, Virusbefall,
+      jeweils gering, mittel oder stark; Mistelbefall eigens
+    </p>
+    <p><b>treedoc:</b> Notizthemen Krankheit, Schädling, Wildschaden, Verletzung</p>
+  </details>
+  <details>
+    <summary>Messgrößen in treedoc</summary>
+    <p>
+      <b>Schlüssel:</b> hoehe (m), stammumfang (cm), bhd (cm), kronendurchmesser (m), stammlaenge (m),
+      jahrestrieb (cm), ernte_liter (l), ernte_kilo (kg)
+    </p>
+    <p><b>Zusätzlich aus TreePhoto:</b> kronenansatz, vitalitaet, fruchtbehang, totholzanteil</p>
+    <p><b>Methode:</b> kluppe, messband, umfang_geteilt, geschaetzt, sichtbeurteilung</p>
+  </details>
+  <details>
+    <summary>Standort im Erhalternetzwerk</summary>
+    <p><b>Boden:</b> Sand, sandiger Lehm, Lehm, toniger Lehm, Ton</p>
+    <p><b>Bodenreaktion:</b> sauer, neutral, kalkhaltig</p>
+    <p><b>Humusgehalt:</b> niedrig, mittel, hoch (in Excel „gering“ statt „niedrig“)</p>
+    <p><b>Besitz:</b> Pacht, Eigentum</p>
+  </details>
+</section>
+
+<section id="format">
+  <h2>Woran wir arbeiten</h2>
+  <p>
+    Wir entwerfen ein kleines gemeinsames Format, das jedes Programm lesen und schreiben könnte:
+    <a href="format.html"><b>Entwurf des Austauschformats</b></a>. Es ist noch nicht stabil und nicht zum
+    Einbauen gedacht. Für Mehrsortenbäume hat es bisher auch noch keine Lösung.
+  </p>
+  <p>
+    Eine erste Anpassung gibt es schon: <a href="anpassungen.html"><b>Was in den Programmen schon angepasst
+    wurde</b></a>.
+  </p>
+  <p>
+    Fehlt ein Programm oder stimmt etwas nicht? Hinweise gern
+    <a href="https://github.com/mdornseif/obstbaum-interob/issues">auf GitHub</a>.
+  </p>
+</section>
+
+<section id="quellen">
+  <h2>Wie sicher die Angaben sind</h2>
+  <p>Stand 23.12.2026.</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Programm</th>
+        <th scope="col">Grundlage</th>
+        <th scope="col">Grenze</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Mundraub</th>
+        <td data-l="Grundlage">
+          Karte, ein Fundort,
+          <a href="https://github.com/niccokunzmann/mundraub-android/blob/master/docs/api.md">inoffizielle
+          API-Beschreibung</a>
+        </td>
+        <td data-l="Grenze">Eingabeformular nicht gesehen</td>
+      </tr>
+      <tr>
+        <th scope="row">Baumbuch</th>
+        <td data-l="Grundlage">
+          öffentlich ausgelieferter Programmcode der Web-App, <a href="tests.html">eigene Importe und
+          Exporte</a>
+        </td>
+        <td data-l="Grenze">internes Format, kann sich jederzeit ändern</td>
+      </tr>
+      <tr>
+        <th scope="row">SEPP</th>
+        <td data-l="Grundlage">
+          Webportal mit eigenem Konto samt Testeinträgen und Export, Kurzanleitungen und Schulungsvideos,
+          <a href="https://www.kob-bavendorf.de/aktuelle-nachricht/sepp-die-app-fuer-den-streuobstbau.html">KOB
+          mit Projektbericht</a>, Quellcode von <a href="https://github.com/srahn/kvwmap">kvwmap</a> und
+          <a href="https://github.com/pkorduan/kvmobile">kvmobile</a>
+        </td>
+        <td data-l="Grenze">
+          Export von Pflegeprotokollen, Bonituren und Fotos nicht getestet, App nicht benutzt
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Erhalternetzwerk</th>
+        <td data-l="Grundlage">
+          Webformulare mit eigenem Konto, sieben öffentliche Akzessionen, Glossar, Excel-Vorlagen von 2025
+        </td>
+        <td data-l="Grenze">Eingabemasken der Prüfenden nicht gesehen</td>
+      </tr>
+      <tr>
+        <th scope="row">treedoc</th>
+        <td data-l="Grundlage">Quellcode, Schema des Archivformats und Schnittstelle</td>
+        <td data-l="Grenze">unser eigenes Programm</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+</body>
+</html>

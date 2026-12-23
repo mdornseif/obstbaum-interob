@@ -1,64 +1,343 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><title>Was schon angepasst wurde – Obstbaumdaten austauschen</title>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Was schon angepasst wurde – Obstbaumdaten austauschen</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Welche Programme ihre Felder und Werte schon angepasst haben, damit sich Obstbaumdaten austauschen lassen.">
-<style>:root{color-scheme:light dark}
-body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 system-ui,sans-serif}
-h1,h2,h3{line-height:1.25;text-wrap:balance}h2{margin-top:3rem}h3{margin-top:2rem}
-.vor{font-size:1.15rem}code{overflow-wrap:anywhere}
-table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.4rem .8rem .4rem 0;border-bottom:1px solid #8886}
-.fehlt{color:light-dark(#7b1e3a,#e39ab0)}.grau,.bsp{color:light-dark(#666,#a5a5a5)}.breit tr:not(.bsp)>*{border-bottom:0;padding-bottom:.1rem}.breit thead tr>*{border-bottom:1px solid #8886!important}.bsp>*{padding-top:0;font-size:.85rem;overflow-wrap:anywhere}.bsp th{font-weight:400}.fehlt a{color:inherit}
-details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;font-weight:600}
-@media(min-width:48rem){.breit{table-layout:fixed}.breit td{overflow-wrap:break-word}.breit th:first-child{width:7.5rem}}
-@media(min-width:80rem){.breit{width:74rem;margin-left:-14rem}}
-@media(max-width:47.99rem){table,tbody,tr,th,td{display:block}thead{display:none}th,td{border:0;padding:.1rem 0}tr{padding:.7rem 0;border-bottom:1px solid #8886}td::before{content:attr(data-l) ": ";font-weight:600}.breit tr:not(.bsp){border-bottom:0;padding-bottom:0}.bsp{padding-top:.3rem}.bsp td:empty{display:none}.bsp td::before{font-weight:400}}
-</style></head><body>
-<header><p><a href="./">Startseite</a></p><h1>Was schon angepasst wurde</h1>
-<p class="vor">Ein gemeinsames Format hilft nur, wenn die Programme dasselbe meinen. Hier steht, was dafür schon geändert wurde.</p></header>
+<style>
+  :root {
+    color-scheme:light dark;
+  }
+  body {
+    max-width:46rem;
+    margin:2rem auto;
+    padding:0 1rem;
+    font:1rem/1.55 system-ui,sans-serif;
+  }
+  h1,h2,h3 {
+    line-height:1.25;
+    text-wrap:balance;
+  }
+  h2 {
+    margin-top:3rem;
+  }
+  h3 {
+    margin-top:2rem;
+  }
+  .vor {
+    font-size:1.15rem;
+  }
+  code {
+    overflow-wrap:anywhere;
+  }
+  table {
+    border-collapse:collapse;
+    width:100%;
+    font-size:.95rem;
+  }
+  th,td {
+    text-align:left;
+    vertical-align:top;
+    padding:.4rem .8rem .4rem 0;
+    border-bottom:1px solid #8886;
+  }
+  .fehlt {
+    color:light-dark(#7b1e3a,#e39ab0);
+  }
+  .grau,.bsp {
+    color:light-dark(#666,#a5a5a5);
+  }
+  .breit tr:not(.bsp)>* {
+    border-bottom:0;
+    padding-bottom:.1rem;
+  }
+  .breit thead tr>* {
+    border-bottom:1px solid #8886!important;
+  }
+  .bsp>* {
+    padding-top:0;
+    font-size:.85rem;
+    overflow-wrap:anywhere;
+  }
+  .bsp th {
+    font-weight:400;
+  }
+  .fehlt a {
+    color:inherit;
+  }
+  details {
+    border-bottom:1px solid #8886;
+    padding:.5rem 0;
+  }
+  summary {
+    cursor:pointer;
+    font-weight:600;
+  }
+  @media(min-width:48rem) {
+    .breit {
+      table-layout:fixed;
+    }
+    .breit td {
+      overflow-wrap:break-word;
+    }
+    .breit th:first-child {
+      width:7.5rem;
+    }
+  }
+  @media(min-width:80rem) {
+    .breit {
+      width:74rem;
+      margin-left:-14rem;
+    }
+  }
+  @media(max-width:47.99rem) {
+    table,tbody,tr,th,td {
+      display:block;
+    }
+    thead {
+      display:none;
+    }
+    th,td {
+      border:0;
+      padding:.1rem 0;
+    }
+    tr {
+      padding:.7rem 0;
+      border-bottom:1px solid #8886;
+    }
+    td::before {
+      content:attr(data-l) ": ";
+      font-weight:600;
+    }
+    .breit tr:not(.bsp) {
+      border-bottom:0;
+      padding-bottom:0;
+    }
+    .bsp {
+      padding-top:.3rem;
+    }
+    .bsp td:empty {
+      display:none;
+    }
+    .bsp td::before {
+      font-weight:400;
+    }
+  }
+</style>
+</head>
 
-<section id="erledigt"><h2>Geändert</h2>
-<p>Bisher haben sich treedoc und TreePhoto, die iPhone-App dazu, angepasst.</p>
-<table><thead><tr><th scope="col">Wann</th><th scope="col">Wo</th><th scope="col">Vorher</th><th scope="col">Jetzt</th></tr></thead><tbody>
-<tr><th scope="row">23.12.2026</th><td data-l="Wo">TreePhoto</td><td data-l="Vorher">Vitalität nach Roloff, 0 bis 3, niedrig ist gut</td><td data-l="Jetzt">Keine Vitalität mehr in der Auswahl. SEPP und Baumbuch zählen andersherum, und welche Skala gelten soll, ist <a href="./#vitalitaet">ungeklärt</a>. In treedoc war noch kein Wert gespeichert. <b>Noch nicht an die Telefone verteilt</b></td></tr>
-<tr><th scope="row">23.12.2026</th><td data-l="Wo">treedoc, Archivformat</td><td data-l="Vorher">Wikidata-ID der Obstart nur, wenn der Baum mit OpenStreetMap verknüpft war</td><td data-l="Jetzt">Eigenes Feld <code>species_wikidata</code>, auch ohne OpenStreetMap. Es fehlt nur, wenn zur eingetragenen Art keine ID bekannt ist</td></tr>
-<tr><th scope="row">23.12.2026</th><td data-l="Wo">treedoc, Archivformat</td><td data-l="Vorher">Der Baum nannte seinen Bongert (die Wiese) nicht</td><td data-l="Jetzt">ID, Name und Webadresse des Bongerts stehen beim Baum: <code>bongert_id</code>, <code>bongert_name</code>, <code>bongert_url</code></td></tr>
-</tbody></table></section>
+<body>
+<header>
+  <p><a href="./">Startseite</a></p>
+  <h1>Was schon angepasst wurde</h1>
+  <p class="vor">
+    Ein gemeinsames Format hilft nur, wenn die Programme dasselbe meinen. Hier steht, was dafür schon geändert
+    wurde.
+  </p>
+</header>
 
-<section id="offen"><h2>Noch offen</h2>
-<ul><li><b>Vitalität:</b> Es gibt keine gemeinsame Skala.</li>
-<li><b>Fruchtbehang:</b> TreePhoto zählt von 0 bis 4, Baumbuch und SEPP benutzen dieselben sechs Wörter. SEPP trägt „keine“ schon vor, ob jemand nachgesehen hat, bleibt also offen. Im Formatentwurf fehlt er deshalb.</li>
-<li><b>Unterlage:</b> Unter diesem Wort stehen vier verschiedene Angaben: Name, Wuchsstärke, Obstart und Herkunft der Unterlage. Der Formatentwurf hat dafür noch kein Feld.
-<ul><li>Das Erhalternetzwerk und treedoc kennen nur den Namen, Baumbuch und SEPP haben alle vier. In SEPP heißt aber nur die Wuchsstärke „Unterlage“, der Rest steht bei „Unterlage Details“.</li>
-<li>Aus dem Namen lässt sich die Wuchsstärke meist ableiten (M9 wächst schwach, A2 stark), umgekehrt nicht.</li>
-<li>Die Obstart steckt oft schon im Namen, etwa bei „Quitte A“ oder „Weißdorn“.</li>
-<li>„Sämling“ ist eine übliche Angabe der Baumschulen. Sie grenzt aus Kernen gezogene Unterlagen von Typenunterlagen wie A2 und MM106 ab, die durch Ableger vermehrt werden und deshalb genetisch gleich sind.</li>
-<li>Auch ein genauerer Name wie „Bittenfelder“ oder „Kirchensaller“ nennt nur die Muttersorte. Die Genetik des einzelnen Sämlings bleibt immer unklar.</li>
-<li>„Wurzelecht“ heißt, dass es keine Unterlage gibt. Es steht trotzdem in den Namenslisten.</li>
-<li>Baumbuch und SEPP kennen außerdem eine Wuchsstärke des ganzen Baums, die man leicht verwechselt.</li>
-<li>Denkbar wären zwei freiwillige Felder: der Name als Freitext und die Wuchsstärke in drei Stufen.</li></ul></li>
-<li><b>Pflanzdatum und geschätztes Alter:</b> Wann ein Baum gepflanzt wurde und wie sicher man das weiß, sind zwei verschiedene Angaben. Kaum ein Programm trennt sie.
-<ul><li>Das Baumbuch hat neben dem Pflanzjahr ein „geschätztes Alter“ in Jahren. Es veraltet, wenn das Jahr der Schätzung nicht dabeisteht. Laut Programmcode rechnet das Baumbuch in einer Ansicht „aktuelles Jahr minus Alter“, das angezeigte Pflanzjahr rückt also jedes Jahr um eins weiter.</li>
-<li>Alter und Pflanzung sind nicht dasselbe: Ein Baum ist bei der Pflanzung meist schon ein paar Jahre alt.</li>
-<li>In OpenStreetMap kann <code>start_date</code> ein Jahr, ein Monat oder ein Tag sein, aber auch ungefähr: <code>~1855</code>, <code>1860s</code>, <code>before 1910</code>. Bei Naturdenkmälern meint es das Alter des Baums, nicht die Pflanzung.</li>
-<li>SEPP verlangt neben dem Pflanzjahr ein genaues Pflanzdatum und trägt den heutigen Tag schon ein. Wer nur das Jahr kennt, muss einen Tag erfinden.</li>
-<li>treedoc und das Erhalternetzwerk ergänzen das Pflanzjahr um die Jahreszeit. Ob das Jahr geschätzt ist, steht dort nirgends.</li>
-<li>Der Formatentwurf kennt nur ein sicheres Pflanzjahr. Geschätzte Angaben gehen verloren, und bei alten Bäumen gibt es oft nur solche.</li></ul></li>
-<li><b>Entwicklungsphase:</b> Sie ist eigentlich eine Beobachtung, denn sie gilt nur für den Zeitpunkt, zu dem jemand sie beurteilt hat.
-<ul><li>Das Baumbuch speichert sie am Baum, ohne eigenes Datum. Ob sie noch stimmt, sieht man ihr nicht an. SEPP hat sie zusätzlich in jedem Pflegeprotokoll, die beiden Angaben können sich also widersprechen.</li>
-<li>Anders als ein geschätztes Alter lässt sie sich nicht weiterrechnen. Jemand muss sie neu beurteilen.</li>
-<li>Das Baumbuch unterscheidet anhand der Phase zwischen Jugend und Ertrag, und SEPP hat dafür eigene Eingabemasken. Eine veraltete Phase kann also zur falschen Maske führen.</li>
-<li>„Habitatbaum“ steht in Baumbuch und SEPP bei den Phasen, beschreibt aber eher Zustand und Zweck als das Alter.</li></ul></li>
-<li id="pflegeintervall"><b>Jährliche Pflege in SEPP:</b> Dahinter stecken zwei verschiedene Dinge.
-<ul><li><b>Das Protokoll blickt zurück.</b> Idealerweise kommt jedes Jahr eines dazu, mit Vitalität, Jahreszuwachs, Krankheiten und Maßnahmen. Ein Import darf ältere deshalb nie überschreiben.</li>
-<li><b>Das Pflegeintervall blickt voraus.</b> „Jährlich“ oder „3–7 Jahre“ ist eine Empfehlung aus einem bestimmten Protokoll. Es heißt nicht, dass jemand jedes Jahr geschnitten hat. Es gilt, bis ein neueres Protokoll etwas anderes sagt.</li>
-<li><b>Es fehlt ein eigenes Datum.</b> In der Suchmaske für Protokolle gibt es kein Feld dafür. Der Tag steht nur als Vorgabe in der Bezeichnung und im Zeitpunkt des Anlegens. Wer alte Protokolle nachträgt, bekommt also das heutige Datum. „Sofort“ oder „zeitnah“ als Zeitpunkt der Maßnahme sagt ohne Datum nichts mehr aus.</li>
-<li>Ein Austauschformat müsste also trennen: was wann festgestellt wurde, was wann getan wurde und was für später geplant ist.</li></ul></li>
-<li id="umzug"><b>Alles auf einmal mitnehmen:</b> Kann man einen ganzen Bestand sinnvoll aus einem Programm holen und in ein anderes bringen? Mit SEPP haben wir das mit einer Wiese und 31 Bäumen <a href="./#austausch-sepp">ausprobiert</a>.
-<ul><li><b>Hinaus geht es weitgehend.</b> Standort und Bäume kamen mit allen Feldern, UUIDs und genauen Koordinaten heraus. Pflegeprotokolle, Bonituren und Fotos sind eigene Dateien, das haben wir noch nicht getestet.</li>
-<li><b>Hinein geht es nicht am Stück.</b> Dateien werden mit einem normalen Konto nur Kartenebenen. Wir mussten jeden Baum einzeln über das Formular anlegen, zuerst die Wiese, dann die Bäume.</li>
-<li><b>Eine einzelne Tabelle reicht nicht.</b> Zu einer Wiese gehören viele Bäume, zu einem Baum viele Protokolle, Sorten und Fotos. Nötig sind mehrere verknüpfte Tabellen, zusammen in einem Paket, etwa als GeoPackage oder ZIP.</li>
-<li><b>Nummern brauchen ihre Bedeutung.</b> SEPP schreibt in GeoJSON 1 statt „Apfel“. Den Text gibt es nur im CSV, dort fehlen dafür die Koordinaten. Ein Austauschformat braucht beides in derselben Datei.</li>
-<li><b>Wiederholen muss möglich sein.</b> Ein zweiter Import darf nichts verdoppeln. Dafür muss das Zielprogramm die fremde Kennung behalten. In SEPP blieb uns dafür nur das Bemerkungsfeld.</li>
-<li><b>Der ehrlichste Test ist der Rundweg:</b> hinaus, hinein, wieder hinaus und vergleichen. Dabei fällt auf, was fehlt oder was das Programm dazuerfunden hat, etwa ein Pflanzdatum.</li></ul></li>
-<li><b>Mundraub, Baumbuch, SEPP und Erhalternetzwerk:</b> Uns ist keine Anpassung bekannt. Hinweise gern <a href="https://github.com/mdornseif/obstbaum-interob/issues">auf GitHub</a>.</li></ul></section>
-</body></html>
+<section id="erledigt">
+  <h2>Geändert</h2>
+  <p>Bisher haben sich treedoc und TreePhoto, die iPhone-App dazu, angepasst.</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Wann</th>
+        <th scope="col">Wo</th>
+        <th scope="col">Vorher</th>
+        <th scope="col">Jetzt</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">TreePhoto</td>
+        <td data-l="Vorher">Vitalität nach Roloff, 0 bis 3, niedrig ist gut</td>
+        <td data-l="Jetzt">
+          Keine Vitalität mehr in der Auswahl. SEPP und Baumbuch zählen andersherum, und welche Skala gelten
+          soll, ist <a href="./#vitalitaet">ungeklärt</a>. In treedoc war noch kein Wert gespeichert. <b>Noch
+          nicht an die Telefone verteilt</b>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, Archivformat</td>
+        <td data-l="Vorher">Wikidata-ID der Obstart nur, wenn der Baum mit OpenStreetMap verknüpft war</td>
+        <td data-l="Jetzt">
+          Eigenes Feld <code>species_wikidata</code>, auch ohne OpenStreetMap. Es fehlt nur, wenn zur
+          eingetragenen Art keine ID bekannt ist
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, Archivformat</td>
+        <td data-l="Vorher">Der Baum nannte seinen Bongert (die Wiese) nicht</td>
+        <td data-l="Jetzt">
+          ID, Name und Webadresse des Bongerts stehen beim Baum: <code>bongert_id</code>,
+          <code>bongert_name</code>, <code>bongert_url</code>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="offen">
+  <h2>Noch offen</h2>
+  <ul>
+    <li><b>Vitalität:</b> Es gibt keine gemeinsame Skala.</li>
+    <li>
+      <b>Fruchtbehang:</b> TreePhoto zählt von 0 bis 4, Baumbuch und SEPP benutzen dieselben sechs Wörter.
+      SEPP trägt „keine“ schon vor, ob jemand nachgesehen hat, bleibt also offen. Im Formatentwurf fehlt er
+      deshalb.
+    </li>
+    <li>
+      <b>Unterlage:</b> Unter diesem Wort stehen vier verschiedene Angaben: Name, Wuchsstärke, Obstart und
+      Herkunft der Unterlage. Der Formatentwurf hat dafür noch kein Feld.
+      <ul>
+        <li>
+          Das Erhalternetzwerk und treedoc kennen nur den Namen, Baumbuch und SEPP haben alle vier. In SEPP
+          heißt aber nur die Wuchsstärke „Unterlage“, der Rest steht bei „Unterlage Details“.
+        </li>
+        <li>
+          Aus dem Namen lässt sich die Wuchsstärke meist ableiten (M9 wächst schwach, A2 stark), umgekehrt
+          nicht.
+        </li>
+        <li>Die Obstart steckt oft schon im Namen, etwa bei „Quitte A“ oder „Weißdorn“.</li>
+        <li>
+          „Sämling“ ist eine übliche Angabe der Baumschulen. Sie grenzt aus Kernen gezogene Unterlagen von
+          Typenunterlagen wie A2 und MM106 ab, die durch Ableger vermehrt werden und deshalb genetisch gleich
+          sind.
+        </li>
+        <li>
+          Auch ein genauerer Name wie „Bittenfelder“ oder „Kirchensaller“ nennt nur die Muttersorte. Die
+          Genetik des einzelnen Sämlings bleibt immer unklar.
+        </li>
+        <li>„Wurzelecht“ heißt, dass es keine Unterlage gibt. Es steht trotzdem in den Namenslisten.</li>
+        <li>
+          Baumbuch und SEPP kennen außerdem eine Wuchsstärke des ganzen Baums, die man leicht verwechselt.
+        </li>
+        <li>
+          Denkbar wären zwei freiwillige Felder: der Name als Freitext und die Wuchsstärke in drei Stufen.
+        </li>
+      </ul>
+    </li>
+    <li>
+      <b>Pflanzdatum und geschätztes Alter:</b> Wann ein Baum gepflanzt wurde und wie sicher man das weiß,
+      sind zwei verschiedene Angaben. Kaum ein Programm trennt sie.
+      <ul>
+        <li>
+          Das Baumbuch hat neben dem Pflanzjahr ein „geschätztes Alter“ in Jahren. Es veraltet, wenn das Jahr
+          der Schätzung nicht dabeisteht. Laut Programmcode rechnet das Baumbuch in einer Ansicht „aktuelles
+          Jahr minus Alter“, das angezeigte Pflanzjahr rückt also jedes Jahr um eins weiter.
+        </li>
+        <li>
+          Alter und Pflanzung sind nicht dasselbe: Ein Baum ist bei der Pflanzung meist schon ein paar Jahre
+          alt.
+        </li>
+        <li>
+          In OpenStreetMap kann <code>start_date</code> ein Jahr, ein Monat oder ein Tag sein, aber auch
+          ungefähr: <code>~1855</code>, <code>1860s</code>, <code>before 1910</code>. Bei Naturdenkmälern
+          meint es das Alter des Baums, nicht die Pflanzung.
+        </li>
+        <li>
+          SEPP verlangt neben dem Pflanzjahr ein genaues Pflanzdatum und trägt den heutigen Tag schon ein. Wer
+          nur das Jahr kennt, muss einen Tag erfinden.
+        </li>
+        <li>
+          treedoc und das Erhalternetzwerk ergänzen das Pflanzjahr um die Jahreszeit. Ob das Jahr geschätzt
+          ist, steht dort nirgends.
+        </li>
+        <li>
+          Der Formatentwurf kennt nur ein sicheres Pflanzjahr. Geschätzte Angaben gehen verloren, und bei
+          alten Bäumen gibt es oft nur solche.
+        </li>
+      </ul>
+    </li>
+    <li>
+      <b>Entwicklungsphase:</b> Sie ist eigentlich eine Beobachtung, denn sie gilt nur für den Zeitpunkt, zu
+      dem jemand sie beurteilt hat.
+      <ul>
+        <li>
+          Das Baumbuch speichert sie am Baum, ohne eigenes Datum. Ob sie noch stimmt, sieht man ihr nicht an.
+          SEPP hat sie zusätzlich in jedem Pflegeprotokoll, die beiden Angaben können sich also widersprechen.
+        </li>
+        <li>
+          Anders als ein geschätztes Alter lässt sie sich nicht weiterrechnen. Jemand muss sie neu beurteilen.
+        </li>
+        <li>
+          Das Baumbuch unterscheidet anhand der Phase zwischen Jugend und Ertrag, und SEPP hat dafür eigene
+          Eingabemasken. Eine veraltete Phase kann also zur falschen Maske führen.
+        </li>
+        <li>
+          „Habitatbaum“ steht in Baumbuch und SEPP bei den Phasen, beschreibt aber eher Zustand und Zweck als
+          das Alter.
+        </li>
+      </ul>
+    </li>
+    <li id="pflegeintervall">
+      <b>Jährliche Pflege in SEPP:</b> Dahinter stecken zwei verschiedene Dinge.
+      <ul>
+        <li>
+          <b>Das Protokoll blickt zurück.</b> Idealerweise kommt jedes Jahr eines dazu, mit Vitalität,
+          Jahreszuwachs, Krankheiten und Maßnahmen. Ein Import darf ältere deshalb nie überschreiben.
+        </li>
+        <li>
+          <b>Das Pflegeintervall blickt voraus.</b> „Jährlich“ oder „3–7 Jahre“ ist eine Empfehlung aus einem
+          bestimmten Protokoll. Es heißt nicht, dass jemand jedes Jahr geschnitten hat. Es gilt, bis ein
+          neueres Protokoll etwas anderes sagt.
+        </li>
+        <li>
+          <b>Es fehlt ein eigenes Datum.</b> In der Suchmaske für Protokolle gibt es kein Feld dafür. Der Tag
+          steht nur als Vorgabe in der Bezeichnung und im Zeitpunkt des Anlegens. Wer alte Protokolle
+          nachträgt, bekommt also das heutige Datum. „Sofort“ oder „zeitnah“ als Zeitpunkt der Maßnahme sagt
+          ohne Datum nichts mehr aus.
+        </li>
+        <li>
+          Ein Austauschformat müsste also trennen: was wann festgestellt wurde, was wann getan wurde und was
+          für später geplant ist.
+        </li>
+      </ul>
+    </li>
+    <li id="umzug">
+      <b>Alles auf einmal mitnehmen:</b> Kann man einen ganzen Bestand sinnvoll aus einem Programm holen und
+      in ein anderes bringen? Mit SEPP haben wir das mit einer Wiese und 31 Bäumen
+      <a href="./#austausch-sepp">ausprobiert</a>.
+      <ul>
+        <li>
+          <b>Hinaus geht es weitgehend.</b> Standort und Bäume kamen mit allen Feldern, UUIDs und genauen
+          Koordinaten heraus. Pflegeprotokolle, Bonituren und Fotos sind eigene Dateien, das haben wir noch
+          nicht getestet.
+        </li>
+        <li>
+          <b>Hinein geht es nicht am Stück.</b> Dateien werden mit einem normalen Konto nur Kartenebenen. Wir
+          mussten jeden Baum einzeln über das Formular anlegen, zuerst die Wiese, dann die Bäume.
+        </li>
+        <li>
+          <b>Eine einzelne Tabelle reicht nicht.</b> Zu einer Wiese gehören viele Bäume, zu einem Baum viele
+          Protokolle, Sorten und Fotos. Nötig sind mehrere verknüpfte Tabellen, zusammen in einem Paket, etwa
+          als GeoPackage oder ZIP.
+        </li>
+        <li>
+          <b>Nummern brauchen ihre Bedeutung.</b> SEPP schreibt in GeoJSON 1 statt „Apfel“. Den Text gibt es
+          nur im CSV, dort fehlen dafür die Koordinaten. Ein Austauschformat braucht beides in derselben
+          Datei.
+        </li>
+        <li>
+          <b>Wiederholen muss möglich sein.</b> Ein zweiter Import darf nichts verdoppeln. Dafür muss das
+          Zielprogramm die fremde Kennung behalten. In SEPP blieb uns dafür nur das Bemerkungsfeld.
+        </li>
+        <li>
+          <b>Der ehrlichste Test ist der Rundweg:</b> hinaus, hinein, wieder hinaus und vergleichen. Dabei
+          fällt auf, was fehlt oder was das Programm dazuerfunden hat, etwa ein Pflanzdatum.
+        </li>
+      </ul>
+    </li>
+    <li>
+      <b>Mundraub, Baumbuch, SEPP und Erhalternetzwerk:</b> Uns ist keine Anpassung bekannt. Hinweise gern
+      <a href="https://github.com/mdornseif/obstbaum-interob/issues">auf GitHub</a>.
+    </li>
+  </ul>
+</section>
+</body>
+</html>

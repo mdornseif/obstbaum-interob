@@ -1,96 +1,522 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><title>End-to-End-Tests – Obstbaumdaten austauschen</title>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>End-to-End-Tests – Obstbaumdaten austauschen</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Eine Streuobstwiese mit 31 Bäumen, wirklich zwischen treedoc, SEPP und Baumbuch übertragen: was ankommt und was verloren geht.">
-<style>:root{color-scheme:light dark}
-body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 system-ui,sans-serif}
-h1,h2,h3{line-height:1.25;text-wrap:balance}h2{margin-top:3rem}h3{margin-top:2rem}
-.vor{font-size:1.15rem}code{overflow-wrap:anywhere}
-table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.4rem .8rem .4rem 0;border-bottom:1px solid #8886}
-.fehlt{color:light-dark(#7b1e3a,#e39ab0)}.grau,.bsp{color:light-dark(#666,#a5a5a5)}.breit tr:not(.bsp)>*{border-bottom:0;padding-bottom:.1rem}.breit thead tr>*{border-bottom:1px solid #8886!important}.bsp>*{padding-top:0;font-size:.85rem;overflow-wrap:anywhere}.bsp th{font-weight:400}.fehlt a{color:inherit}
-details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;font-weight:600}
-@media(min-width:48rem){.breit{table-layout:fixed}.breit td{overflow-wrap:break-word}.breit th:first-child{width:7.5rem}}
-@media(min-width:80rem){.breit{width:74rem;margin-left:-14rem}}
-@media(max-width:47.99rem){table,tbody,tr,th,td{display:block}thead{display:none}th,td{border:0;padding:.1rem 0}tr{padding:.7rem 0;border-bottom:1px solid #8886}td::before{content:attr(data-l) ": ";font-weight:600}.breit tr:not(.bsp){border-bottom:0;padding-bottom:0}.bsp{padding-top:.3rem}.bsp td:empty{display:none}.bsp td::before{font-weight:400}}
-.bilder{display:flex;gap:1rem;overflow-x:auto;margin:1rem 0;padding-bottom:.5rem}figure{margin:0;flex:0 0 14rem}figure img{width:100%;height:auto;border:1px solid #8886;border-radius:.5rem;display:block}figcaption{font-size:.85rem;margin-top:.3rem}
-</style></head><body>
-<header><p><a href="./">Startseite</a></p><h1>End-to-End-Tests</h1>
-<p class="vor">Was kommt an, wenn man eine echte Streuobstwiese von einem Programm ins andere bringt? Wir haben es mit treedoc, SEPP und Baumbuch ausprobiert.</p></header>
+<style>
+  :root {
+    color-scheme:light dark;
+  }
+  body {
+    max-width:46rem;
+    margin:2rem auto;
+    padding:0 1rem;
+    font:1rem/1.55 system-ui,sans-serif;
+  }
+  h1,h2,h3 {
+    line-height:1.25;
+    text-wrap:balance;
+  }
+  h2 {
+    margin-top:3rem;
+  }
+  h3 {
+    margin-top:2rem;
+  }
+  .vor {
+    font-size:1.15rem;
+  }
+  code {
+    overflow-wrap:anywhere;
+  }
+  table {
+    border-collapse:collapse;
+    width:100%;
+    font-size:.95rem;
+  }
+  th,td {
+    text-align:left;
+    vertical-align:top;
+    padding:.4rem .8rem .4rem 0;
+    border-bottom:1px solid #8886;
+  }
+  .fehlt {
+    color:light-dark(#7b1e3a,#e39ab0);
+  }
+  .grau,.bsp {
+    color:light-dark(#666,#a5a5a5);
+  }
+  .breit tr:not(.bsp)>* {
+    border-bottom:0;
+    padding-bottom:.1rem;
+  }
+  .breit thead tr>* {
+    border-bottom:1px solid #8886!important;
+  }
+  .bsp>* {
+    padding-top:0;
+    font-size:.85rem;
+    overflow-wrap:anywhere;
+  }
+  .bsp th {
+    font-weight:400;
+  }
+  .fehlt a {
+    color:inherit;
+  }
+  details {
+    border-bottom:1px solid #8886;
+    padding:.5rem 0;
+  }
+  summary {
+    cursor:pointer;
+    font-weight:600;
+  }
+  @media(min-width:48rem) {
+    .breit {
+      table-layout:fixed;
+    }
+    .breit td {
+      overflow-wrap:break-word;
+    }
+    .breit th:first-child {
+      width:7.5rem;
+    }
+  }
+  @media(min-width:80rem) {
+    .breit {
+      width:74rem;
+      margin-left:-14rem;
+    }
+  }
+  @media(max-width:47.99rem) {
+    table,tbody,tr,th,td {
+      display:block;
+    }
+    thead {
+      display:none;
+    }
+    th,td {
+      border:0;
+      padding:.1rem 0;
+    }
+    tr {
+      padding:.7rem 0;
+      border-bottom:1px solid #8886;
+    }
+    td::before {
+      content:attr(data-l) ": ";
+      font-weight:600;
+    }
+    .breit tr:not(.bsp) {
+      border-bottom:0;
+      padding-bottom:0;
+    }
+    .bsp {
+      padding-top:.3rem;
+    }
+    .bsp td:empty {
+      display:none;
+    }
+    .bsp td::before {
+      font-weight:400;
+    }
+  }
+  .bilder {
+    display:flex;
+    gap:1rem;
+    overflow-x:auto;
+    margin:1rem 0;
+    padding-bottom:.5rem;
+  }
+  figure {
+    margin:0;
+    flex:0 0 14rem;
+  }
+  figure img {
+    width:100%;
+    height:auto;
+    border:1px solid #8886;
+    border-radius:.5rem;
+    display:block;
+  }
+  figcaption {
+    font-size:.85rem;
+    margin-top:.3rem;
+  }
+</style>
+</head>
 
-<section id="ergebnis"><h2>Das Ergebnis</h2>
-<p><b>Ohne Nacharbeit klappt nur Baumbuch nach Baumbuch, und auch dort gehen Pflegeprotokolle und Fotos verloren.</b> Auf allen anderen Wegen mussten wir Dateien umbauen, Daten von Hand eintragen oder hinnehmen, dass Angaben fehlen.</p>
-<table><thead><tr><th scope="col">Weg</th><th scope="col">Ergebnis</th><th scope="col">Was fehlt oder falsch ist</th></tr></thead><tbody><tr><th scope="row"><a href="#treedoc-sepp">treedoc → SEPP</a></th><td data-l="Ergebnis">Nur über das Formular, Baum für Baum</td><td data-l="Was fehlt oder falsch ist">Kein Import für normale Konten. Pflanzdatum teils erfunden</td></tr>
-<tr><th scope="row"><a href="#treedoc-baumbuch">treedoc → Baumbuch</a>, CSV wie es ist</th><td data-l="Ergebnis">32 Bäume, Lage, Sorte und Pflanzjahr stimmen</td><td data-l="Was fehlt oder falsch ist">Baumnummern, Obstarten, Stammform, Unterlage, Wiese. Ein gerodeter Baum gilt als lebend</td></tr>
-<tr><th scope="row"><a href="#treedoc-baumbuch">treedoc → Baumbuch</a>, im Austauschformat</th><td data-l="Ergebnis">32 Bäume, auch Nummern und Obstarten</td><td data-l="Was fehlt oder falsch ist">Unterlage, Wiese, Link zum Original. Ein gerodeter Baum gilt als lebend</td></tr>
-<tr><th scope="row"><a href="#treedoc-baumbuch">treedoc → Baumbuch</a>, umgebaute Datei</th><td data-l="Ergebnis">Wiese und 31 Bäume vollständig</td><td data-l="Was fehlt oder falsch ist">Von dem, was in der Datei stand: nichts</td></tr>
-<tr><th scope="row"><a href="#sepp-baumbuch">SEPP → Baumbuch</a>, CSV wie es ist</th><td data-l="Ergebnis"><b>Abgelehnt</b></td><td data-l="Was fehlt oder falsch ist">Koordinaten fehlen im CSV</td></tr>
-<tr><th scope="row"><a href="#sepp-baumbuch">SEPP → Baumbuch</a>, GeoJSON wie es ist</th><td data-l="Ergebnis">31 Bäume</td><td data-l="Was fehlt oder falsch ist">Alle Obstarten, Stammform, Unterlage, Wiese</td></tr>
-<tr><th scope="row"><a href="#sepp-baumbuch">SEPP → Baumbuch</a>, CSV mit ergänzten Koordinaten</th><td data-l="Ergebnis">31 Bäume mit Obstart und Stammform</td><td data-l="Was fehlt oder falsch ist">Bemerkung, Unterlage, Wiese</td></tr>
-<tr><th scope="row"><a href="#baumbuch-baumbuch">Baumbuch → Baumbuch</a></th><td data-l="Ergebnis">Stammdaten vollständig, mit GeoJSON auch die Wiese</td><td data-l="Was fehlt oder falsch ist">Pflegeprotokolle, Vitalität, Fotos. Neue Kennungen</td></tr>
-<tr><th scope="row">Baumbuch → SEPP</th><td data-l="Ergebnis">Nicht versucht</td><td data-l="Was fehlt oder falsch ist">Der Import ist in SEPP für unser Konto gesperrt</td></tr>
-</tbody></table>
+<body>
+<header>
+  <p><a href="./">Startseite</a></p>
+  <h1>End-to-End-Tests</h1>
+  <p class="vor">
+    Was kommt an, wenn man eine echte Streuobstwiese von einem Programm ins andere bringt? Wir haben es mit
+    treedoc, SEPP und Baumbuch ausprobiert.
+  </p>
+</header>
+
+<section id="ergebnis">
+  <h2>Das Ergebnis</h2>
+  <p>
+    <b>Ohne Nacharbeit klappt nur Baumbuch nach Baumbuch, und auch dort gehen Pflegeprotokolle und Fotos
+    verloren.</b> Auf allen anderen Wegen mussten wir Dateien umbauen, Daten von Hand eintragen oder
+    hinnehmen, dass Angaben fehlen.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Weg</th>
+        <th scope="col">Ergebnis</th>
+        <th scope="col">Was fehlt oder falsch ist</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><a href="#treedoc-sepp">treedoc → SEPP</a></th>
+        <td data-l="Ergebnis">Nur über das Formular, Baum für Baum</td>
+        <td data-l="Was fehlt oder falsch ist">Kein Import für normale Konten. Pflanzdatum teils erfunden</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#treedoc-baumbuch">treedoc → Baumbuch</a>, CSV wie es ist</th>
+        <td data-l="Ergebnis">32 Bäume, Lage, Sorte und Pflanzjahr stimmen</td>
+        <td data-l="Was fehlt oder falsch ist">
+          Baumnummern, Obstarten, Stammform, Unterlage, Wiese. Ein gerodeter Baum gilt als lebend
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#treedoc-baumbuch">treedoc → Baumbuch</a>, im Austauschformat</th>
+        <td data-l="Ergebnis">32 Bäume, auch Nummern und Obstarten</td>
+        <td data-l="Was fehlt oder falsch ist">
+          Unterlage, Wiese, Link zum Original. Ein gerodeter Baum gilt als lebend
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#treedoc-baumbuch">treedoc → Baumbuch</a>, umgebaute Datei</th>
+        <td data-l="Ergebnis">Wiese und 31 Bäume vollständig</td>
+        <td data-l="Was fehlt oder falsch ist">Von dem, was in der Datei stand: nichts</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#sepp-baumbuch">SEPP → Baumbuch</a>, CSV wie es ist</th>
+        <td data-l="Ergebnis"><b>Abgelehnt</b></td>
+        <td data-l="Was fehlt oder falsch ist">Koordinaten fehlen im CSV</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#sepp-baumbuch">SEPP → Baumbuch</a>, GeoJSON wie es ist</th>
+        <td data-l="Ergebnis">31 Bäume</td>
+        <td data-l="Was fehlt oder falsch ist">Alle Obstarten, Stammform, Unterlage, Wiese</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#sepp-baumbuch">SEPP → Baumbuch</a>, CSV mit ergänzten Koordinaten</th>
+        <td data-l="Ergebnis">31 Bäume mit Obstart und Stammform</td>
+        <td data-l="Was fehlt oder falsch ist">Bemerkung, Unterlage, Wiese</td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="#baumbuch-baumbuch">Baumbuch → Baumbuch</a></th>
+        <td data-l="Ergebnis">Stammdaten vollständig, mit GeoJSON auch die Wiese</td>
+        <td data-l="Was fehlt oder falsch ist">Pflegeprotokolle, Vitalität, Fotos. Neue Kennungen</td>
+      </tr>
+      <tr>
+        <th scope="row">Baumbuch → SEPP</th>
+        <td data-l="Ergebnis">Nicht versucht</td>
+        <td data-l="Was fehlt oder falsch ist">Der Import ist in SEPP für unser Konto gesperrt</td>
+      </tr>
+    </tbody>
+  </table>
 </section>
 
-<section id="vorgehen"><h2>So haben wir getestet</h2>
-<ul><li><b>Daten:</b> die Streuobstwiese der Naturschule Aggerbogen aus treedoc, 31 Bäume und ein gerodeter. Drei Bäume (420, 695 und 696) haben auch in treedoc keine Obstart. Dass sie im Baumbuch „Sonstige“ heißen, ist also kein Fehler der Übertragung.</li>
-<li><b>Ablauf im Baumbuch:</b> Jeder Weg begann in einem leeren Baumbuch. Wir haben die Datei ausgewählt, die Vorschau gelesen, den Import <b>wirklich übernommen</b>, den Baum 618 angesehen, alles wieder exportiert und den Export mit den Ausgangsdaten verglichen.</li>
-<li><b>Umgebung:</b> Web-App von Baumbuch, von einem Skript im Browser bedient, ohne Konto. Die Bäume lagen nur in diesem Browser. Den Kartenhintergrund hatten wir abgeschaltet.</li>
-<li><b>SEPP:</b> Webportal mit einem normalen Konto.</li>
-<li><b>Stand:</b> 23.12.2026. Die Programme können sich seitdem geändert haben.</li></ul></section>
+<section id="vorgehen">
+  <h2>So haben wir getestet</h2>
+  <ul>
+    <li>
+      <b>Daten:</b> die Streuobstwiese der Naturschule Aggerbogen aus treedoc, 31 Bäume und ein gerodeter.
+      Drei Bäume (420, 695 und 696) haben auch in treedoc keine Obstart. Dass sie im Baumbuch „Sonstige“
+      heißen, ist also kein Fehler der Übertragung.
+    </li>
+    <li>
+      <b>Ablauf im Baumbuch:</b> Jeder Weg begann in einem leeren Baumbuch. Wir haben die Datei ausgewählt,
+      die Vorschau gelesen, den Import <b>wirklich übernommen</b>, den Baum 618 angesehen, alles wieder
+      exportiert und den Export mit den Ausgangsdaten verglichen.
+    </li>
+    <li>
+      <b>Umgebung:</b> Web-App von Baumbuch, von einem Skript im Browser bedient, ohne Konto. Die Bäume lagen
+      nur in diesem Browser. Den Kartenhintergrund hatten wir abgeschaltet.
+    </li>
+    <li><b>SEPP:</b> Webportal mit einem normalen Konto.</li>
+    <li><b>Stand:</b> 23.12.2026. Die Programme können sich seitdem geändert haben.</li>
+  </ul>
+</section>
 
-<section id="treedoc-sepp"><h2>treedoc → SEPP</h2>
-<p>Unsere GeoJSON-Dateien nahm das Portal an, machte daraus aber nur eine Kartenebene. Der Import in die Themen „Standort“ und „Baum“ ist für unser Konto gesperrt. Deshalb haben wir die Wiese und alle 31 Bäume über die Formulare eingetragen und danach jedes Feld zurückgelesen: Alle Werte stimmten, die Lage auf unter 1 cm.</p>
-<p>Drei Dinge wirken bei jedem weiteren Umzug nach:</p>
-<ul><li><b>Sorte:</b> Wir haben sie als „Arbeitsname“ eingetragen, nicht aus der Sortenliste von SEPP gewählt.</li>
-<li><b>Pflanzdatum:</b> SEPP verlangt einen Tag. Aus „1992“ wurde der 1.1.1992. Bei vier Bäumen ohne bekanntes Jahr blieb der Tag der Eingabe stehen.</li>
-<li><b>Kennung aus treedoc:</b> Dafür gibt es kein Feld, der Link steht in der Bemerkung.</li></ul>
-<p>Zurück kommt alles nur, wenn man zwei Exporte zusammenführt: CSV hat die Texte, GeoJSON die Koordinaten. Mehr dazu unter <a href="./#austausch-sepp">Export- und Importmöglichkeiten</a>. Die <a href="https://github.com/mdornseif/obstbaum-interob/tree/main/examples/echt/nativ/sepp">Exporte liegen bei den Beispielen</a>.</p></section>
+<section id="treedoc-sepp">
+  <h2>treedoc → SEPP</h2>
+  <p>
+    Unsere GeoJSON-Dateien nahm das Portal an, machte daraus aber nur eine Kartenebene. Der Import in die
+    Themen „Standort“ und „Baum“ ist für unser Konto gesperrt. Deshalb haben wir die Wiese und alle 31 Bäume
+    über die Formulare eingetragen und danach jedes Feld zurückgelesen: Alle Werte stimmten, die Lage auf
+    unter 1 cm.
+  </p>
+  <p>Drei Dinge wirken bei jedem weiteren Umzug nach:</p>
+  <ul>
+    <li>
+      <b>Sorte:</b> Wir haben sie als „Arbeitsname“ eingetragen, nicht aus der Sortenliste von SEPP gewählt.
+    </li>
+    <li>
+      <b>Pflanzdatum:</b> SEPP verlangt einen Tag. Aus „1992“ wurde der 1.1.1992. Bei vier Bäumen ohne
+      bekanntes Jahr blieb der Tag der Eingabe stehen.
+    </li>
+    <li><b>Kennung aus treedoc:</b> Dafür gibt es kein Feld, der Link steht in der Bemerkung.</li>
+  </ul>
+  <p>
+    Zurück kommt alles nur, wenn man zwei Exporte zusammenführt: CSV hat die Texte, GeoJSON die Koordinaten.
+    Mehr dazu unter <a href="./#austausch-sepp">Export- und Importmöglichkeiten</a>. Die
+    <a href="https://github.com/mdornseif/obstbaum-interob/tree/main/examples/echt/nativ/sepp">Exporte liegen
+    bei den Beispielen</a>.
+  </p>
+</section>
 
-<section id="treedoc-baumbuch"><h2>treedoc → Baumbuch</h2>
-<p>Drei Dateien mit denselben Bäumen, von unbearbeitet bis angepasst.</p>
-<h3>1. Das CSV aus treedoc, unverändert</h3>
-<p>Datei: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/treedoc/bongert-IiVfBD5-2026-12-22.csv">bongert-IiVfBD5-2026-12-22.csv</a>. Alle 32 Zeilen werden Bäume, aber alle heißen „Sonstige“. Baumbuch kennt die Spalte <code>species</code> nicht. Die Baumnummer steht in <code>loc_name</code>, auch das erkennt es nicht und zählt neu von 1 bis 32. Aus Baum 618 wird Baum 2.</p>
-<div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos"><figure><a href="tests/treedoc-csv-vorschau.webp"><img src="tests/treedoc-csv-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 32 neue Bäume, 32 Bäume ohne erkennbare Obstart werden als Sonstige angelegt"></a><figcaption>Vorschau: Baumbuch sagt vorher, dass es keine Obstart erkennt</figcaption></figure><figure><a href="tests/treedoc-csv-liste.webp"><img src="tests/treedoc-csv-liste.webp" width="720" height="1350" loading="lazy" alt="Liste mit neuen Nummern 1, 2, 3 und der Obstart Sonstige"></a><figcaption>Nach dem Import: neue Nummern, alles „Sonstige“</figcaption></figure></div><h3>2. Unser Austauschformat, unverändert</h3>
-<p>Datei: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/aggerbogen/baeume.geojson">aggerbogen/baeume.geojson</a>. Weil die Felder <code>baumnummer</code>, <code>obstart</code>, <code>sorte</code>, <code>pflanzjahr</code> und <code>stammform</code> heißen, erkennt Baumbuch sie sofort. Die Adresse des Baums (<code>uri</code>), die Unterlage und zwei Stammformen fallen weg.</p>
-<p><b>Der gerodete Baum 643 steht danach als lebender Baum im Bestand.</b> Baumbuch übergeht das Feld <code>status</code>. Die Vorschau führt es nur in der langen Liste „Nicht übernommen“ auf. Beim CSV aus treedoc passiert dasselbe.</p>
-<div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos"><figure><a href="tests/austausch-vorschau.webp"><img src="tests/austausch-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 32 neue Bäume, 3 ohne Obstart, status steht unter Nicht übernommen"></a><figcaption>Vorschau: „status“ steht unter „Nicht übernommen“</figcaption></figure><figure><a href="tests/austausch-baum.webp"><img src="tests/austausch-baum.webp" width="720" height="1350" loading="lazy" alt="Baum 618, Laxton Superb, Apfel, Hochstamm, Pflanzjahr 1992"></a><figcaption>Baum 618 nach dem Import</figcaption></figure></div><h3>3. Eine für Baumbuch umgebaute Datei</h3>
-<p>Datei: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/eingabe-aus-treedoc.geojson">eingabe-aus-treedoc.geojson</a>. Hier haben wir die Feldnamen von Baumbuch benutzt, die Obstarten übersetzt, unbekannte Stammformen auf „Sonstige“ gesetzt, den gerodeten Baum weggelassen und den Link zu treedoc in die Bemerkung geschrieben. Der Umriss der Wiese steht mit in derselben Datei.</p>
-<p>So kommt alles an, was in der Datei steht: Wiese, Nummern, Sorten, Pflanzjahre, Unterlagen und Links, die Lage auf 1 cm genau. Die Bäume werden der Wiese über ihre Lage zugeordnet. Weil die Datei nicht sagt, ob die Sorten gesichert sind, führt Baumbuch sie als „Sorte vermutet“.</p>
-<div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos"><figure><a href="tests/angepasst-vorschau.webp"><img src="tests/angepasst-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 31 neue Bäume und 1 neue Wiese"></a><figcaption>Vorschau: 31 Bäume und die Wiese</figcaption></figure><figure><a href="tests/angepasst-liste.webp"><img src="tests/angepasst-liste.webp" width="720" height="1350" loading="lazy" alt="Liste mit Baumnummern, Obstarten und Wiese"></a><figcaption>Nach dem Import: Nummern, Obstarten und Wiese stimmen</figcaption></figure><figure><a href="tests/angepasst-karte.webp"><img src="tests/angepasst-karte.webp" width="720" height="1350" loading="lazy" alt="Karte ohne Hintergrund mit den Bäumen der Wiese als farbige Punkte"></a><figcaption>Die Bäume auf der Karte, Hintergrund abgeschaltet</figcaption></figure></div></section>
+<section id="treedoc-baumbuch">
+  <h2>treedoc → Baumbuch</h2>
+  <p>Drei Dateien mit denselben Bäumen, von unbearbeitet bis angepasst.</p>
+  <h3>1. Das CSV aus treedoc, unverändert</h3>
+  <p>
+    Datei:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/treedoc/bongert-IiVfBD5-2026-12-22.csv">bongert-IiVfBD5-2026-12-22.csv</a>.
+    Alle 32 Zeilen werden Bäume, aber alle heißen „Sonstige“. Baumbuch kennt die Spalte <code>species</code>
+    nicht. Die Baumnummer steht in <code>loc_name</code>, auch das erkennt es nicht und zählt neu von 1 bis
+    32. Aus Baum 618 wird Baum 2.
+  </p>
+  <div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos">
+    <figure>
+      <a href="tests/treedoc-csv-vorschau.webp"><img src="tests/treedoc-csv-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 32 neue Bäume, 32 Bäume ohne erkennbare Obstart werden als Sonstige angelegt"></a>
+      <figcaption>Vorschau: Baumbuch sagt vorher, dass es keine Obstart erkennt</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/treedoc-csv-liste.webp"><img src="tests/treedoc-csv-liste.webp" width="720" height="1350" loading="lazy" alt="Liste mit neuen Nummern 1, 2, 3 und der Obstart Sonstige"></a>
+      <figcaption>Nach dem Import: neue Nummern, alles „Sonstige“</figcaption>
+    </figure>
+  </div>
+  <h3>2. Unser Austauschformat, unverändert</h3>
+  <p>
+    Datei:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/aggerbogen/baeume.geojson">aggerbogen/baeume.geojson</a>.
+    Weil die Felder <code>baumnummer</code>, <code>obstart</code>, <code>sorte</code>, <code>pflanzjahr</code>
+    und <code>stammform</code> heißen, erkennt Baumbuch sie sofort. Die Adresse des Baums (<code>uri</code>),
+    die Unterlage und zwei Stammformen fallen weg.
+  </p>
+  <p>
+    <b>Der gerodete Baum 643 steht danach als lebender Baum im Bestand.</b> Baumbuch übergeht das Feld
+    <code>status</code>. Die Vorschau führt es nur in der langen Liste „Nicht übernommen“ auf. Beim CSV aus
+    treedoc passiert dasselbe.
+  </p>
+  <div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos">
+    <figure>
+      <a href="tests/austausch-vorschau.webp"><img src="tests/austausch-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 32 neue Bäume, 3 ohne Obstart, status steht unter Nicht übernommen"></a>
+      <figcaption>Vorschau: „status“ steht unter „Nicht übernommen“</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/austausch-baum.webp"><img src="tests/austausch-baum.webp" width="720" height="1350" loading="lazy" alt="Baum 618, Laxton Superb, Apfel, Hochstamm, Pflanzjahr 1992"></a>
+      <figcaption>Baum 618 nach dem Import</figcaption>
+    </figure>
+  </div>
+  <h3>3. Eine für Baumbuch umgebaute Datei</h3>
+  <p>
+    Datei:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/eingabe-aus-treedoc.geojson">eingabe-aus-treedoc.geojson</a>.
+    Hier haben wir die Feldnamen von Baumbuch benutzt, die Obstarten übersetzt, unbekannte Stammformen auf
+    „Sonstige“ gesetzt, den gerodeten Baum weggelassen und den Link zu treedoc in die Bemerkung geschrieben.
+    Der Umriss der Wiese steht mit in derselben Datei.
+  </p>
+  <p>
+    So kommt alles an, was in der Datei steht: Wiese, Nummern, Sorten, Pflanzjahre, Unterlagen und Links, die
+    Lage auf 1 cm genau. Die Bäume werden der Wiese über ihre Lage zugeordnet. Weil die Datei nicht sagt, ob
+    die Sorten gesichert sind, führt Baumbuch sie als „Sorte vermutet“.
+  </p>
+  <div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos">
+    <figure>
+      <a href="tests/angepasst-vorschau.webp"><img src="tests/angepasst-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 31 neue Bäume und 1 neue Wiese"></a>
+      <figcaption>Vorschau: 31 Bäume und die Wiese</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/angepasst-liste.webp"><img src="tests/angepasst-liste.webp" width="720" height="1350" loading="lazy" alt="Liste mit Baumnummern, Obstarten und Wiese"></a>
+      <figcaption>Nach dem Import: Nummern, Obstarten und Wiese stimmen</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/angepasst-karte.webp"><img src="tests/angepasst-karte.webp" width="720" height="1350" loading="lazy" alt="Karte ohne Hintergrund mit den Bäumen der Wiese als farbige Punkte"></a>
+      <figcaption>Die Bäume auf der Karte, Hintergrund abgeschaltet</figcaption>
+    </figure>
+  </div>
+</section>
 
-<section id="sepp-baumbuch"><h2>SEPP → Baumbuch</h2>
-<p>Ausgangspunkt sind die echten Exporte der Bäume, die wir vorher in SEPP eingetragen hatten. Baumbuch nennt den „SEPP-Export“ ausdrücklich als Quelle für den CSV-Import.</p>
-<h3>1. Das CSV aus SEPP, unverändert</h3>
-<p>Datei: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/baeume.csv">baeume.csv</a>. Baumbuch lehnt sie ab. Es sucht Koordinaten, und die schreibt SEPP nicht ins CSV.</p>
-<h3>2. Das GeoJSON aus SEPP, unverändert</h3>
-<p>Dateien: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/standort.geojson">standort.geojson</a> und <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/baeume.geojson">baeume.geojson</a>. Die Datei mit der Wiese lehnt Baumbuch ab, weil kein Baum darin steht. Die 31 Bäume kommen an der richtigen Stelle an, samt Nummer, Pflanzjahr und Bemerkung. Die Obstart fehlt überall: SEPP schreibt <code>baumart_id: 1</code> statt „Apfel“, und Baumbuch kennt die Nummern nicht.</p>
-<div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos"><figure><a href="tests/sepp-csv-abgelehnt.webp"><img src="tests/sepp-csv-abgelehnt.webp" width="720" height="1350" loading="lazy" alt="Fehlermeldung: Keine Koordinaten gefunden"></a><figcaption>CSV: abgelehnt, keine Koordinaten</figcaption></figure><figure><a href="tests/sepp-wiese-abgelehnt.webp"><img src="tests/sepp-wiese-abgelehnt.webp" width="720" height="1350" loading="lazy" alt="Fehlermeldung bei standort.geojson: Keine Koordinaten gefunden"></a><figcaption>GeoJSON der Wiese: ebenfalls abgelehnt</figcaption></figure><figure><a href="tests/sepp-geojson-liste.webp"><img src="tests/sepp-geojson-liste.webp" width="720" height="1350" loading="lazy" alt="Liste: alle Bäume haben die Obstart Sonstige"></a><figcaption>GeoJSON der Bäume: alles „Sonstige“</figcaption></figure></div><h3>3. Das CSV, von uns um Koordinaten ergänzt</h3>
-<p>Datei: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/eingabe-aus-sepp.csv">eingabe-aus-sepp.csv</a>. Wir haben Breite und Länge aus dem GeoJSON über die UUID des Baums angefügt. Jetzt kommen Nummer, Obstart, Stammform, Pflanzjahr und Lage richtig an. Trotzdem geht etwas verloren oder wird missverständlich:</p>
-<ul><li><b>Bemerkung:</b> SEPP hat zwei Spalten dieses Namens. Baumbuch behält die zweite, und die ist hier leer. So verschwinden alle 31 Bemerkungen samt Link zu treedoc, obwohl die Vorschau „Bemerkung“ als erkannt meldet.</li>
-<li><b>Unterlage:</b> Bei 23 Bäumen steht sie in „Arbeitsname Sorte Unterlage“. Diese Spalte übernimmt Baumbuch nicht.</li>
-<li><b>Sorte:</b> Sie kommt als Arbeitsname an, die Bestimmung heißt „unbestimmt“. Das ist richtig übertragen, denn so steht sie in SEPP. Sorten aus der Liste von SEPP haben wir nicht getestet.</li>
-<li><b>Pflanzdatum:</b> Der erfundene 1. Januar und bei vier Bäumen der Tag der Eingabe wandern mit. Im Baumbuch sieht man ihnen nicht mehr an, dass sie nur Notlösungen waren.</li>
-<li><b>Wiese:</b> Sie fehlt, weil sie nicht in der Datei steht.</li></ul>
-<p>Der <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/export-nach-sepp-import.geojson">Export danach</a> zeigt den Stand Feld für Feld.</p>
-<div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos"><figure><a href="tests/sepp-koord-vorschau.webp"><img src="tests/sepp-koord-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 31 neue Bäume, Bemerkung steht unter den erkannten Spalten"></a><figcaption>Vorschau: „Bemerkung“ gilt als erkannt</figcaption></figure><figure><a href="tests/sepp-koord-liste.webp"><img src="tests/sepp-koord-liste.webp" width="720" height="1350" loading="lazy" alt="Liste mit Apfel, Mispel und dem Hinweis Sorte unbestimmt"></a><figcaption>Nach dem Import: Obstarten richtig, Sorte „unbestimmt“</figcaption></figure><figure><a href="tests/sepp-koord-baum.webp"><img src="tests/sepp-koord-baum.webp" width="720" height="1350" loading="lazy" alt="Baum 618, Laxton Superb, Hochstamm, Sorte unbestimmt"></a><figcaption>Baum 618 nach dem Import</figcaption></figure></div></section>
+<section id="sepp-baumbuch">
+  <h2>SEPP → Baumbuch</h2>
+  <p>
+    Ausgangspunkt sind die echten Exporte der Bäume, die wir vorher in SEPP eingetragen hatten. Baumbuch nennt
+    den „SEPP-Export“ ausdrücklich als Quelle für den CSV-Import.
+  </p>
+  <h3>1. Das CSV aus SEPP, unverändert</h3>
+  <p>
+    Datei:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/baeume.csv">baeume.csv</a>.
+    Baumbuch lehnt sie ab. Es sucht Koordinaten, und die schreibt SEPP nicht ins CSV.
+  </p>
+  <h3>2. Das GeoJSON aus SEPP, unverändert</h3>
+  <p>
+    Dateien:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/standort.geojson">standort.geojson</a>
+    und
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/baeume.geojson">baeume.geojson</a>.
+    Die Datei mit der Wiese lehnt Baumbuch ab, weil kein Baum darin steht. Die 31 Bäume kommen an der
+    richtigen Stelle an, samt Nummer, Pflanzjahr und Bemerkung. Die Obstart fehlt überall: SEPP schreibt
+    <code>baumart_id: 1</code> statt „Apfel“, und Baumbuch kennt die Nummern nicht.
+  </p>
+  <div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos">
+    <figure>
+      <a href="tests/sepp-csv-abgelehnt.webp"><img src="tests/sepp-csv-abgelehnt.webp" width="720" height="1350" loading="lazy" alt="Fehlermeldung: Keine Koordinaten gefunden"></a>
+      <figcaption>CSV: abgelehnt, keine Koordinaten</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/sepp-wiese-abgelehnt.webp"><img src="tests/sepp-wiese-abgelehnt.webp" width="720" height="1350" loading="lazy" alt="Fehlermeldung bei standort.geojson: Keine Koordinaten gefunden"></a>
+      <figcaption>GeoJSON der Wiese: ebenfalls abgelehnt</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/sepp-geojson-liste.webp"><img src="tests/sepp-geojson-liste.webp" width="720" height="1350" loading="lazy" alt="Liste: alle Bäume haben die Obstart Sonstige"></a>
+      <figcaption>GeoJSON der Bäume: alles „Sonstige“</figcaption>
+    </figure>
+  </div>
+  <h3>3. Das CSV, von uns um Koordinaten ergänzt</h3>
+  <p>
+    Datei:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/eingabe-aus-sepp.csv">eingabe-aus-sepp.csv</a>.
+    Wir haben Breite und Länge aus dem GeoJSON über die UUID des Baums angefügt. Jetzt kommen Nummer, Obstart,
+    Stammform, Pflanzjahr und Lage richtig an. Trotzdem geht etwas verloren oder wird missverständlich:
+  </p>
+  <ul>
+    <li>
+      <b>Bemerkung:</b> SEPP hat zwei Spalten dieses Namens. Baumbuch behält die zweite, und die ist hier
+      leer. So verschwinden alle 31 Bemerkungen samt Link zu treedoc, obwohl die Vorschau „Bemerkung“ als
+      erkannt meldet.
+    </li>
+    <li>
+      <b>Unterlage:</b> Bei 23 Bäumen steht sie in „Arbeitsname Sorte Unterlage“. Diese Spalte übernimmt
+      Baumbuch nicht.
+    </li>
+    <li>
+      <b>Sorte:</b> Sie kommt als Arbeitsname an, die Bestimmung heißt „unbestimmt“. Das ist richtig
+      übertragen, denn so steht sie in SEPP. Sorten aus der Liste von SEPP haben wir nicht getestet.
+    </li>
+    <li>
+      <b>Pflanzdatum:</b> Der erfundene 1. Januar und bei vier Bäumen der Tag der Eingabe wandern mit. Im
+      Baumbuch sieht man ihnen nicht mehr an, dass sie nur Notlösungen waren.
+    </li>
+    <li><b>Wiese:</b> Sie fehlt, weil sie nicht in der Datei steht.</li>
+  </ul>
+  <p>
+    Der
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/export-nach-sepp-import.geojson">Export
+    danach</a> zeigt den Stand Feld für Feld.
+  </p>
+  <div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos">
+    <figure>
+      <a href="tests/sepp-koord-vorschau.webp"><img src="tests/sepp-koord-vorschau.webp" width="720" height="1350" loading="lazy" alt="Vorschau: 31 neue Bäume, Bemerkung steht unter den erkannten Spalten"></a>
+      <figcaption>Vorschau: „Bemerkung“ gilt als erkannt</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/sepp-koord-liste.webp"><img src="tests/sepp-koord-liste.webp" width="720" height="1350" loading="lazy" alt="Liste mit Apfel, Mispel und dem Hinweis Sorte unbestimmt"></a>
+      <figcaption>Nach dem Import: Obstarten richtig, Sorte „unbestimmt“</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/sepp-koord-baum.webp"><img src="tests/sepp-koord-baum.webp" width="720" height="1350" loading="lazy" alt="Baum 618, Laxton Superb, Hochstamm, Sorte unbestimmt"></a>
+      <figcaption>Baum 618 nach dem Import</figcaption>
+    </figure>
+  </div>
+</section>
 
-<section id="baumbuch-baumbuch"><h2>Baumbuch → Baumbuch</h2>
-<p>Den Bestand aus treedoc haben wir exportiert und in ein zweites, leeres Baumbuch eingelesen, einmal als CSV und einmal als GeoJSON. Alle Stammdaten der 31 Bäume sind danach gleich. Die Wiese kommt nur mit GeoJSON mit.</p>
-<p>Dann haben wir am Baum 618 ein Pflegeprotokoll zum Test eingetragen, mit Vitalität „RS 1“, der Maßnahme „Kronenauslichtung“ und einem Testfoto. Davon überlebt den Umzug nichts:</p>
-<table><thead><tr><th scope="col">Angabe</th><th scope="col">Im Export</th><th scope="col">Im zweiten Baumbuch</th></tr></thead><tbody><tr><th scope="row">Maßnahme und Datum</th><td data-l="Im Export">nur vom letzten Protokoll</td><td data-l="Im zweiten Baumbuch">fehlt</td></tr>
-<tr><th scope="row">Vitalität</th><td data-l="Im Export">fehlt</td><td data-l="Im zweiten Baumbuch">fehlt</td></tr>
-<tr><th scope="row">Foto</th><td data-l="Im Export">nur die Anzahl: 1</td><td data-l="Im zweiten Baumbuch">fehlt</td></tr>
-<tr><th scope="row">Kennung des Baums</th><td data-l="Im Export">vorhanden</td><td data-l="Im zweiten Baumbuch">neu vergeben</td></tr>
-</tbody></table>
-<p>Als Sicherung taugt der Export also nur für die Stammdaten. Dateien: <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/export.geojson">export.geojson</a>, <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/export.csv">export.csv</a>.</p>
-<div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos"><figure><a href="tests/pflege-vorher.webp"><img src="tests/pflege-vorher.webp" width="720" height="1350" loading="lazy" alt="Baum 618 mit Pflegeprotokoll vom 23.12.2026, Kronenauslichtung, RS 1"></a><figcaption>Vorher: Baum 618 mit Pflegeprotokoll</figcaption></figure><figure><a href="tests/pflege-nachher.webp"><img src="tests/pflege-nachher.webp" width="720" height="1350" loading="lazy" alt="Baum 618 im zweiten Baumbuch: 0 Protokolle, 0 Fotos"></a><figcaption>Nachher: 0 Protokolle, 0 Fotos</figcaption></figure></div><h3>Zweimal einlesen</h3>
-<ul><li><b>Der eigene Export im selben Bestand:</b> Baumbuch erkennt alle 31 Bäume an der Kennung und bietet an, sie zu ergänzen. Hier haben wir nur die Vorschau gesehen.</li>
-<li><b>Dieselbe fremde Datei noch einmal:</b> Baumbuch überspringt Bäume derselben Obstart, die weniger als 2 m neben einem vorhandenen stehen. Doppelte entstehen so nicht, geänderte Angaben kommen aber auch nicht an.</li></ul></section>
+<section id="baumbuch-baumbuch">
+  <h2>Baumbuch → Baumbuch</h2>
+  <p>
+    Den Bestand aus treedoc haben wir exportiert und in ein zweites, leeres Baumbuch eingelesen, einmal als
+    CSV und einmal als GeoJSON. Alle Stammdaten der 31 Bäume sind danach gleich. Die Wiese kommt nur mit
+    GeoJSON mit.
+  </p>
+  <p>
+    Dann haben wir am Baum 618 ein Pflegeprotokoll zum Test eingetragen, mit Vitalität „RS 1“, der Maßnahme
+    „Kronenauslichtung“ und einem Testfoto. Davon überlebt den Umzug nichts:
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Angabe</th>
+        <th scope="col">Im Export</th>
+        <th scope="col">Im zweiten Baumbuch</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Maßnahme und Datum</th>
+        <td data-l="Im Export">nur vom letzten Protokoll</td>
+        <td data-l="Im zweiten Baumbuch">fehlt</td>
+      </tr>
+      <tr>
+        <th scope="row">Vitalität</th>
+        <td data-l="Im Export">fehlt</td>
+        <td data-l="Im zweiten Baumbuch">fehlt</td>
+      </tr>
+      <tr>
+        <th scope="row">Foto</th>
+        <td data-l="Im Export">nur die Anzahl: 1</td>
+        <td data-l="Im zweiten Baumbuch">fehlt</td>
+      </tr>
+      <tr>
+        <th scope="row">Kennung des Baums</th>
+        <td data-l="Im Export">vorhanden</td>
+        <td data-l="Im zweiten Baumbuch">neu vergeben</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Als Sicherung taugt der Export also nur für die Stammdaten. Dateien:
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/export.geojson">export.geojson</a>,
+    <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/export.csv">export.csv</a>.
+  </p>
+  <div class="bilder" tabindex="0" role="group" aria-label="Bildschirmfotos">
+    <figure>
+      <a href="tests/pflege-vorher.webp"><img src="tests/pflege-vorher.webp" width="720" height="1350" loading="lazy" alt="Baum 618 mit Pflegeprotokoll vom 23.12.2026, Kronenauslichtung, RS 1"></a>
+      <figcaption>Vorher: Baum 618 mit Pflegeprotokoll</figcaption>
+    </figure>
+    <figure>
+      <a href="tests/pflege-nachher.webp"><img src="tests/pflege-nachher.webp" width="720" height="1350" loading="lazy" alt="Baum 618 im zweiten Baumbuch: 0 Protokolle, 0 Fotos"></a>
+      <figcaption>Nachher: 0 Protokolle, 0 Fotos</figcaption>
+    </figure>
+  </div>
+  <h3>Zweimal einlesen</h3>
+  <ul>
+    <li>
+      <b>Der eigene Export im selben Bestand:</b> Baumbuch erkennt alle 31 Bäume an der Kennung und bietet an,
+      sie zu ergänzen. Hier haben wir nur die Vorschau gesehen.
+    </li>
+    <li>
+      <b>Dieselbe fremde Datei noch einmal:</b> Baumbuch überspringt Bäume derselben Obstart, die weniger als
+      2 m neben einem vorhandenen stehen. Doppelte entstehen so nicht, geänderte Angaben kommen aber auch
+      nicht an.
+    </li>
+  </ul>
+</section>
 
-<section id="ungetestet"><h2>Nicht getestet</h2>
-<ul><li>Mundraub und Erhalternetzwerk: Einen Export kennen wir nicht, eingetragen haben wir dort nichts.</li>
-<li>treedoc als Ziel: Es hat keinen Import für CSV oder GeoJSON.</li>
-<li>SEPP: Export von Pflegeprotokollen, Bonituren und Fotos.</li>
-<li>Baumbuch: Abgleich über ein Konto und die Apps für iPhone und Android.</li></ul>
-<p>Was daraus für einen vollständigen Umzug folgt, steht unter <a href="anpassungen.html#umzug">„Noch offen“</a>.</p></section>
-</body></html>
+<section id="ungetestet">
+  <h2>Nicht getestet</h2>
+  <ul>
+    <li>Mundraub und Erhalternetzwerk: Einen Export kennen wir nicht, eingetragen haben wir dort nichts.</li>
+    <li>treedoc als Ziel: Es hat keinen Import für CSV oder GeoJSON.</li>
+    <li>SEPP: Export von Pflegeprotokollen, Bonituren und Fotos.</li>
+    <li>Baumbuch: Abgleich über ein Konto und die Apps für iPhone und Android.</li>
+  </ul>
+  <p>
+    Was daraus für einen vollständigen Umzug folgt, steht unter <a href="anpassungen.html#umzug">„Noch
+    offen“</a>.
+  </p>
+</section>
+</body>
+</html>

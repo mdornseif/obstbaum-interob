@@ -19,6 +19,7 @@ from jsonschema import Draft202012Validator
 import aus_treedoc
 import build_docs
 import gpkg
+import html_format
 import validate as v
 
 BSP = json.loads((v.ROOT / "examples/synthetisch/komplex-SYNTHETISCH.geojson").read_text("utf-8"))
@@ -244,6 +245,21 @@ class GeoPackage(unittest.TestCase):
         self.db.execute("UPDATE beobachtungen SET wert=95, zeitpunkt='2025-03-02' WHERE merkmal='stammumfang'")
         self.assertEqual(self.db.execute("SELECT wert, zeit_utc FROM verlauf_karte WHERE merkmal='stammumfang'").fetchall(), [(95, "2025-03-02T00:00:00Z")])
         self.assertEqual([b["wert"] for b in self.stand()["beobachtungen"] if b["merkmal"] == "stammumfang"], [95])
+
+
+class Html(unittest.TestCase):
+    def test_lesbar_formatiert(self):
+        """Abhilfe: python3 tools/html_format.py docs/*.html"""
+        for p in sorted((v.ROOT / "docs").glob("*.html")):
+            t = p.read_text("utf-8")
+            self.assertTrue(html_format.formatiere(t) == t, f"{p.name} ist nicht formatiert")
+
+    def test_darstellung_bleibt(self):
+        f = html_format.formatiere
+        self.assertEqual(f("<p>a<b>b</b>c</p><p></p>"), "<p>a<b>b</b>c</p>\n<p></p>\n")
+        self.assertIn("<pre>x\n   y</pre>", f("<div><pre>x\n   y</pre></div>"))
+        with self.assertRaises(ValueError):
+            f("<p><b>offen</p>")
 
 
 class Treedoc(unittest.TestCase):
