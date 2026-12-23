@@ -178,6 +178,57 @@
           <code>bongert_name</code>, <code>bongert_url</code>
         </td>
       </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, GeoJSON</td>
+        <td data-l="Vorher">Kein GeoJSON</td>
+        <td data-l="Jetzt">
+          Je Wiese eine Datei mit Umriss und allen stehenden Bäumen
+          (<a href="https://treedoc.foxel.org/bongert/IiVfBD5/bongert.geojson">Beispiel</a>), dazu eine je
+          Baum (<a href="https://treedoc.foxel.org/store/byAofz9/tree.geojson">Beispiel</a>). Beide sind auf
+          den Archivseiten verlinkt
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, CSV und GeoJSON</td>
+        <td data-l="Vorher">
+          Die Baumnummer hieß im CSV <code>loc_name</code>, die Obstart gab es nur lateinisch
+        </td>
+        <td data-l="Jetzt">
+          <code>baumnummer</code> und <code>obstart</code> („Apfel“). Unter diesen Namen erkennt das Baumbuch
+          beides. Der lateinische Name steht weiter in <code>species</code>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, Archivformat</td>
+        <td data-l="Vorher">Einer Datei war nicht anzusehen, ob der Baum später geändert wurde</td>
+        <td data-l="Jetzt"><code>updated_at</code> nennt die letzte Änderung am Inhalt</td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, Archivformat</td>
+        <td data-l="Vorher">Die Datei nannte nur die ID des Baums</td>
+        <td data-l="Jetzt"><code>url</code> nennt die Archivseite des Baums</td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, Archivformat</td>
+        <td data-l="Vorher">Interne Angaben standen mit in der Datei</td>
+        <td data-l="Jetzt">
+          <code>session_id</code>, <code>cluster_id</code>, <code>cluster_type</code> und
+          <code>vault_file</code> sind entfallen
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">23.12.2026</th>
+        <td data-l="Wo">treedoc, Archivformat</td>
+        <td data-l="Vorher">Lateinische Namen uneinheitlich („Prunus Domestica“), der deutsche fehlte oft</td>
+        <td data-l="Jetzt">
+          Einheitlich „Prunus domestica“. <code>species_de</code> wird ergänzt, wenn die Art bekannt ist
+        </td>
+      </tr>
     </tbody>
   </table>
 </section>
