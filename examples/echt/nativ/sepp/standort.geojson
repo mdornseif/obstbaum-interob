@@ -1,8 +1,120 @@
 {
-"type": "FeatureCollection",
-"name": "kob_standorte",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "kartierergruppe_id": 15, "bezeichnung": "Streuobstwiese der Naturschule Aggerbogen", "einzelbaeume": "", "artvorkommen": "", "flaechenangabe_id": 2, "pflegezustand_id": null, "zustandsbeschreibung": null, "bilder": null, "bemerkung": "Testimport aus treedoc, Bongert IiVfBD5", "status": null, "uuid": "bd7466af-b1d4-440b-8887-08f585415c49", "created_at": "2026-12-23T11:43:23", "created_from": 879, "bilder_updated_at": null, "updated_at_client": null, "updated_at_server": null, "updated_from": null, "user_id": 879, "user_name": "Maximillian Dornseif", "version": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 7.247907640652639, 50.889654427938702 ], [ 7.247569711270051, 50.889349959700603 ], [ 7.247777146468764, 50.889255674400175 ], [ 7.247853803959186, 50.889205921941588 ], [ 7.247903569808476, 50.889160442350487 ], [ 7.247986861958457, 50.88913848947255 ], [ 7.248032062036433, 50.889138898206873 ], [ 7.248076654758266, 50.889125177969547 ], [ 7.248109151981235, 50.88911550310705 ], [ 7.248334911907078, 50.889116373599514 ], [ 7.24842447625329, 50.889116728560637 ], [ 7.248600977400707, 50.889460411925327 ], [ 7.248419030308516, 50.889496893109531 ], [ 7.248471774738054, 50.889618377820554 ], [ 7.248501104601831, 50.889681772675523 ], [ 7.248324350037619, 50.889716263132172 ], [ 7.248211961204219, 50.889513211171675 ], [ 7.24803861637354, 50.889593259616781 ], [ 7.247907640652639, 50.889654427938702 ] ] ] } }
-]
+  "type": "FeatureCollection",
+  "name": "kob_standorte",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kartierergruppe_id": 15,
+        "bezeichnung": "Streuobstwiese der Naturschule Aggerbogen",
+        "einzelbaeume": "",
+        "artvorkommen": "",
+        "flaechenangabe_id": 2,
+        "pflegezustand_id": null,
+        "zustandsbeschreibung": null,
+        "bilder": null,
+        "bemerkung": "Testimport aus treedoc, Bongert IiVfBD5",
+        "status": null,
+        "uuid": "bd7466af-b1d4-440b-8887-08f585415c49",
+        "created_at": "2026-12-23T11:43:23",
+        "created_from": 879,
+        "bilder_updated_at": null,
+        "updated_at_client": null,
+        "updated_at_server": null,
+        "updated_from": null,
+        "user_id": 879,
+        "user_name": "Maximillian Dornseif",
+        "version": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.247907640652639,
+              50.889654427938702
+            ],
+            [
+              7.247569711270051,
+              50.889349959700603
+            ],
+            [
+              7.247777146468764,
+              50.889255674400175
+            ],
+            [
+              7.247853803959186,
+              50.889205921941588
+            ],
+            [
+              7.247903569808476,
+              50.889160442350487
+            ],
+            [
+              7.247986861958457,
+              50.88913848947255
+            ],
+            [
+              7.248032062036433,
+              50.889138898206873
+            ],
+            [
+              7.248076654758266,
+              50.889125177969547
+            ],
+            [
+              7.248109151981235,
+              50.88911550310705
+            ],
+            [
+              7.248334911907078,
+              50.889116373599514
+            ],
+            [
+              7.24842447625329,
+              50.889116728560637
+            ],
+            [
+              7.248600977400707,
+              50.889460411925327
+            ],
+            [
+              7.248419030308516,
+              50.889496893109531
+            ],
+            [
+              7.248471774738054,
+              50.889618377820554
+            ],
+            [
+              7.248501104601831,
+              50.889681772675523
+            ],
+            [
+              7.248324350037619,
+              50.889716263132172
+            ],
+            [
+              7.248211961204219,
+              50.889513211171675
+            ],
+            [
+              7.24803861637354,
+              50.889593259616781
+            ],
+            [
+              7.247907640652639,
+              50.889654427938702
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

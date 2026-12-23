@@ -1,6 +1,6 @@
 # Echte Exporte aus SEPP
 
-Exportiert am 23.12.2026 aus dem Webportal mit einem normalen Konto. Die Dateien sind unverändert, nur umbenannt.
+Exportiert am 23.12.2026 aus dem Webportal mit einem normalen Konto. Die Dateien sind umbenannt, die GeoJSON-Dateien außerdem zur besseren Lesbarkeit eingerückt. Am Inhalt ist nichts geändert.
 
 Der Standort und die 31 Bäume sind dieselben wie in `../treedoc/`. Wir haben sie vorher über die Formulare von SEPP eingetragen. Es sind also **echte Bäume, aber Testeinträge**, keine Erfassung vor Ort in SEPP.
 
