@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="kob_baum" id="kob_baum">
+	<SimpleField name="standort_uuid" type="string"></SimpleField>
+	<SimpleField name="id_nr" type="int"></SimpleField>
+	<SimpleField name="baumart_id" type="int"></SimpleField>
+	<SimpleField name="baumnummer" type="string"></SimpleField>
+	<SimpleField name="lfdnr" type="string"></SimpleField>
+	<SimpleField name="beschriftung" type="string"></SimpleField>
+	<SimpleField name="baumform_id" type="int"></SimpleField>
+	<SimpleField name="veredelungsstelle_id" type="int"></SimpleField>
+	<SimpleField name="unterlage_id" type="int"></SimpleField>
+	<SimpleField name="entwicklungsphase_id" type="int"></SimpleField>
+	<SimpleField name="vitalitaet_jungbaum_id" type="int"></SimpleField>
+	<SimpleField name="vitalitaet_altbaum_id" type="int"></SimpleField>
+	<SimpleField name="pflanzjahr" type="int"></SimpleField>
+	<SimpleField name="altersschaetzung" type="string"></SimpleField>
+	<SimpleField name="bilder" type="string"></SimpleField>
+	<SimpleField name="bemerkung" type="string"></SimpleField>
+	<SimpleField name="zwischenveredelung_id" type="int"></SimpleField>
+	<SimpleField name="methusalem" type="int"></SimpleField>
+	<SimpleField name="brusthoehenumfang" type="int"></SimpleField>
+	<SimpleField name="veredelungsdatum" type="string"></SimpleField>
+	<SimpleField name="mehrsortenbaum" type="int"></SimpleField>
+	<SimpleField name="sorte_id" type="int"></SimpleField>
+	<SimpleField name="arbeitsname" type="string"></SimpleField>
+	<SimpleField name="sortenbemerkung" type="string"></SimpleField>
+	<SimpleField name="veredelung_genetik" type="string"></SimpleField>
+	<SimpleField name="mit_behang" type="int"></SimpleField>
+	<SimpleField name="fruchtbehang_id" type="int"></SimpleField>
+	<SimpleField name="fruchtprobe_genommen" type="int"></SimpleField>
+	<SimpleField name="blattprobe_genommen" type="int"></SimpleField>
+	<SimpleField name="kronenhabitus_ids" type="string"></SimpleField>
+	<SimpleField name="wuchsstaerke_id" type="int"></SimpleField>
+	<SimpleField name="wiedervorlage" type="int"></SimpleField>
+	<SimpleField name="reiserschnitteignung_id" type="int"></SimpleField>
+	<SimpleField name="reiser_schneiden" type="int"></SimpleField>
+	<SimpleField name="reiser_geschnitten" type="int"></SimpleField>
+	<SimpleField name="anzahl_kerne" type="int"></SimpleField>
+	<SimpleField name="baumbonituren" type="string"></SimpleField>
+	<SimpleField name="bekanntheit_id" type="int"></SimpleField>
+	<SimpleField name="verwendungstyp_id" type="int"></SimpleField>
+	<SimpleField name="verwendung_ids" type="string"></SimpleField>
+	<SimpleField name="pflueckreife_id" type="int"></SimpleField>
+	<SimpleField name="ertragseigenschaft_ids" type="string"></SimpleField>
+	<SimpleField name="genussreife_id" type="int"></SimpleField>
+	<SimpleField name="alternanz_id" type="string"></SimpleField>
+	<SimpleField name="baumpflege" type="string"></SimpleField>
+	<SimpleField name="unterlage_baumart_id" type="int"></SimpleField>
+	<SimpleField name="unterlage_sorte_id" type="int"></SimpleField>
+	<SimpleField name="unterlage_arbeitsname" type="string"></SimpleField>
+	<SimpleField name="unterlage_herkunft" type="string"></SimpleField>
+	<SimpleField name="aussaatdatum" type="string"></SimpleField>
+	<SimpleField name="anzuchtsform_id" type="int"></SimpleField>
+	<SimpleField name="pflanzsystem_id" type="int"></SimpleField>
+	<SimpleField name="pflanzdatum" type="string"></SimpleField>
+	<SimpleField name="mehrfachpflanzungen" type="int"></SimpleField>
+	<SimpleField name="bodenzusatzstoff_ids" type="string"></SimpleField>
+	<SimpleField name="unterlage_genetik" type="string"></SimpleField>
+	<SimpleField name="unterlage_bemerkungen" type="string"></SimpleField>
+	<SimpleField name="datum_erfassung" type="string"></SimpleField>
+	<SimpleField name="kontakt" type="string"></SimpleField>
+	<SimpleField name="status" type="int"></SimpleField>
+	<SimpleField name="kartierergruppe_id" type="int"></SimpleField>
+	<SimpleField name="standort" type="string"></SimpleField>
+	<SimpleField name="label" type="string"></SimpleField>
+	<SimpleField name="uuid" type="string"></SimpleField>
+	<SimpleField name="created_at" type="string"></SimpleField>
+	<SimpleField name="bilder_updated_at" type="string"></SimpleField>
+	<SimpleField name="updated_at_client" type="string"></SimpleField>
+	<SimpleField name="updated_at_server" type="string"></SimpleField>
+	<SimpleField name="user_name" type="string"></SimpleField>
+	<SimpleField name="user_id" type="int"></SimpleField>
+	<SimpleField name="version" type="float"></SimpleField>
+</Schema>
+<Folder><name>kob_baum</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">1</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">618</SimpleData>
+		<SimpleData name="lfdnr">1-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 618 Laxton Superb (1-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/byAofz9/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Laxton Superb</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">618 Laxton Superb</SimpleData>
+		<SimpleData name="uuid">97de2e47-a991-437a-85a5-94ef749a9795</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:43:48</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24847527462622,50.8892370149139</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">2</SimpleData>
+		<SimpleData name="baumart_id">0</SimpleData>
+		<SimpleData name="baumnummer">420</SimpleData>
+		<SimpleData name="lfdnr">2-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 420 Keulemann (2-md6)</SimpleData>
+		<SimpleData name="pflanzjahr">2026</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/e99yd/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 2026 bekannt.
+Pflanzzeit: Herbst (Oktober-Dezember).</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Keulemann</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">420 Keulemann</SimpleData>
+		<SimpleData name="uuid">967d8dec-3c95-4431-8287-d8264c885e64</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:43:58</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.2478596457466,50.8892510672147</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">3</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">619</SimpleData>
+		<SimpleData name="lfdnr">3-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 619 Kardinal Bea (3-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/Npx3WqT/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Kardinal Bea</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">619 Kardinal Bea</SimpleData>
+		<SimpleData name="uuid">b27895d5-5601-4959-a4a5-a28af70cf1d5</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:01</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24852425718946,50.8893640191351</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">4</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">620</SimpleData>
+		<SimpleData name="lfdnr">4-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 620 Cox Orange (4-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/5Wockju/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Cox Orange</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">620 Cox Orange</SimpleData>
+		<SimpleData name="uuid">496d0f41-11b2-432f-9dea-9d07dbe8173c</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:04</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24842330736468,50.8893411894318</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">5</SimpleData>
+		<SimpleData name="baumart_id">16</SimpleData>
+		<SimpleData name="baumnummer">621</SimpleData>
+		<SimpleData name="lfdnr">5-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 621 Mispel (5-md6)</SimpleData>
+		<SimpleData name="baumform_id">3</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/XtREhYw/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.
+Baumform in treedoc: Busch.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Mispel</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">621 Mispel</SimpleData>
+		<SimpleData name="uuid">90d5b010-c336-40c9-be32-d601a40d794f</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:06</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24844792148478,50.8894393184737</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">6</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">622</SimpleData>
+		<SimpleData name="lfdnr">6-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 622 Laxton Superb (6-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/UbYTxJl/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Laxton Superb</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">622 Laxton Superb</SimpleData>
+		<SimpleData name="uuid">7f7cd98b-0ab1-420b-b3c1-f08e5773eef7</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:09</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24827166879616,50.8892595905864</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">7</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">623</SimpleData>
+		<SimpleData name="lfdnr">7-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 623 Peter Broich (Kaiser Willhelm) (7-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/JzTQA5A/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Peter Broich (Kaiser Willhelm)</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">623 Peter Broich (Kaiser Willhelm)</SimpleData>
+		<SimpleData name="uuid">24446dc8-eb09-41e7-b5ae-04bc8f028ac5</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:12</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24831105741097,50.8893504767927</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">8</SimpleData>
+		<SimpleData name="baumart_id">4</SimpleData>
+		<SimpleData name="baumnummer">624</SimpleData>
+		<SimpleData name="lfdnr">8-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 624 Kirsche (8-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/kn9mxvD/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Kirsche</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">624 Kirsche</SimpleData>
+		<SimpleData name="uuid">1f3278b0-eefe-415a-a4e2-0472cf57c700</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:15</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24837412083997,50.8894697781167</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">9</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">625</SimpleData>
+		<SimpleData name="lfdnr">9-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 625 Goldparmäne (9-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/rPsKzBsoL9WH/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Goldparmäne</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">625 Goldparmäne</SimpleData>
+		<SimpleData name="uuid">685cace5-c860-47ff-900f-1a5056e4176c</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:18</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24812793848211,50.8892097674639</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">10</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">626</SimpleData>
+		<SimpleData name="lfdnr">10-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 626 Rheinischer Winterrambur (10-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/gOkIhiw/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Rheinischer Winterrambur</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">626 Rheinischer Winterrambur</SimpleData>
+		<SimpleData name="uuid">8e327f3d-2844-4701-9ea8-b37da407578c</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:21</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24817392546069,50.8892801575906</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">11</SimpleData>
+		<SimpleData name="baumart_id">3</SimpleData>
+		<SimpleData name="baumnummer">627</SimpleData>
+		<SimpleData name="lfdnr">11-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 627  (11-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/qIVf9wf/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">627 </SimpleData>
+		<SimpleData name="uuid">144d7563-f32d-464b-9cce-5078572fc3a8</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:24</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24818502776094,50.8893707991158</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">12</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">628</SimpleData>
+		<SimpleData name="lfdnr">12-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 628 Roter Berlepsch (12-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/ShJ6geM/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Roter Berlepsch</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">628 Roter Berlepsch</SimpleData>
+		<SimpleData name="uuid">20c7925d-0a08-41ae-bdda-dbadf848493d</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:27</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24811936276,50.8894155904886</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">13</SimpleData>
+		<SimpleData name="baumart_id">3</SimpleData>
+		<SimpleData name="baumnummer">629</SimpleData>
+		<SimpleData name="lfdnr">13-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 629  (13-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/Zr6BjhG/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">629 </SimpleData>
+		<SimpleData name="uuid">acd3140d-cca1-48e3-ae4e-90f632a93d5c</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:30</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24823053226535,50.8894502654365</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">14</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">630</SimpleData>
+		<SimpleData name="lfdnr">14-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 630 Jakob Fischer (14-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/NGlaxj7NJ3Va/
+Testimport aus treedoc.
+Pflanzdatum unbekannt, eingetragen ist die Vorgabe der Maske.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Jakob Fischer</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/12/23</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">630 Jakob Fischer</SimpleData>
+		<SimpleData name="uuid">114b915f-a321-4f37-9500-767f805170b4</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:33</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24807203856551,50.8894793636811</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">15</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">631</SimpleData>
+		<SimpleData name="lfdnr">15-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 631 Riesenboiken (15-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/iGIMnZa/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Riesenboiken</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">631 Riesenboiken</SimpleData>
+		<SimpleData name="uuid">9b512c91-94d2-45b3-9c7a-0469377c7302</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:36</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24805084738259,50.8893089779878</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">16</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">632</SimpleData>
+		<SimpleData name="lfdnr">16-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 632 Winterrambur (16-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/EslXa3C/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Winterrambur</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">632 Winterrambur</SimpleData>
+		<SimpleData name="uuid">5529739d-ec59-40e8-82d8-b4e4aaf8c9cc</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:39</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24805564876909,50.8893666985683</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">17</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">633</SimpleData>
+		<SimpleData name="lfdnr">17-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 633 Berlepsch (17-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/LZwIvSP/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Berlepsch</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">633 Berlepsch</SimpleData>
+		<SimpleData name="uuid">cc88f8d3-21fe-4333-82c8-9441ef707c49</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:42</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24797855995127,50.8894317336782</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">18</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">634</SimpleData>
+		<SimpleData name="lfdnr">18-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 634 Laxton Superb (18-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/IBagH60/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Laxton Superb</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">634 Laxton Superb</SimpleData>
+		<SimpleData name="uuid">c7b4bc18-87f0-423d-b4b1-c80e2f583f0d</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:44</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24793695314699,50.8894909160132</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">19</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">635</SimpleData>
+		<SimpleData name="lfdnr">19-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 635 Roter Boskoop (19-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/KqFxomE/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Roter Boskoop</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">635 Roter Boskoop</SimpleData>
+		<SimpleData name="uuid">28067a33-f6e4-47f1-babf-f7ecc5f594f8</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:48</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.2479114529006,50.8893292792584</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">20</SimpleData>
+		<SimpleData name="baumart_id">2</SimpleData>
+		<SimpleData name="baumnummer">636</SimpleData>
+		<SimpleData name="lfdnr">20-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 636 Köstliche von Charneux (20-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/KqFxomu/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Köstliche von Charneux</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">636 Köstliche von Charneux</SimpleData>
+		<SimpleData name="uuid">395e0702-bbae-45a7-bb11-3b738ceeaf1b</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:51</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24791415712084,50.8893936235708</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">21</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">637</SimpleData>
+		<SimpleData name="lfdnr">21-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 637 Zuccalmaglios Renette (21-md6)</SimpleData>
+		<SimpleData name="baumform_id">3</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/h8z4Odv/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Zuccalmaglios Renette</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">637 Zuccalmaglios Renette</SimpleData>
+		<SimpleData name="uuid">239bc187-f87a-406e-9936-8b2a1ec01289</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:53</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24786721338362,50.8894434624274</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">22</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">638</SimpleData>
+		<SimpleData name="lfdnr">22-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 638 Laxton Superb (22-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/bSdnh1oInRKC/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Laxton Superb</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">638 Laxton Superb</SimpleData>
+		<SimpleData name="uuid">afbe8a26-5750-4fa4-9321-e50c9fc9f469</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:56</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24783555660623,50.8895254577937</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">23</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">639</SimpleData>
+		<SimpleData name="lfdnr">23-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 639 Klarapfel (23-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/rF4mbakPn8YK/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Klarapfel</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">639 Klarapfel</SimpleData>
+		<SimpleData name="uuid">76ae6b3e-743a-4bbd-9cf5-ee8d4f616815</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:44:59</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24779285647837,50.889318235408</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">24</SimpleData>
+		<SimpleData name="baumart_id">2</SimpleData>
+		<SimpleData name="baumnummer">640</SimpleData>
+		<SimpleData name="lfdnr">24-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 640 Köstliche von Charneux (24-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/m4pdq/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Köstliche von Charneux</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">640 Köstliche von Charneux</SimpleData>
+		<SimpleData name="uuid">f3060809-c0ef-47e9-b798-c7ae5fdb2a18</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:02</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24775350604434,50.8894044321358</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">25</SimpleData>
+		<SimpleData name="baumart_id">1</SimpleData>
+		<SimpleData name="baumnummer">641</SimpleData>
+		<SimpleData name="lfdnr">25-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 641 Pome d'Or (25-md6)</SimpleData>
+		<SimpleData name="baumform_id">3</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/YwzrJMGQlS5z/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Pome d'Or</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">641 Pome d'Or</SimpleData>
+		<SimpleData name="uuid">f9861fb3-ca90-4973-8923-cafd3150f73a</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:06</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24772793648985,50.8894606175118</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">26</SimpleData>
+		<SimpleData name="baumart_id">4</SimpleData>
+		<SimpleData name="baumnummer">642</SimpleData>
+		<SimpleData name="lfdnr">26-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 642  (26-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">1992</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/GRLzRDRH0K58/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 1992 bekannt.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="unterlage_arbeitsname">Sämling</SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">1992/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">642 </SimpleData>
+		<SimpleData name="uuid">fbc1d648-3623-444f-a7f6-c703865bee94</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:08</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24764263176515,50.8893429604538</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">27</SimpleData>
+		<SimpleData name="baumart_id">2</SimpleData>
+		<SimpleData name="baumnummer">664</SimpleData>
+		<SimpleData name="lfdnr">27-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 664 Sämling Gellerts Butterbirne (27-md6)</SimpleData>
+		<SimpleData name="pflanzjahr">2026</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/9y4tg/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 2026 bekannt.
+Pflanzzeit: Sommerhalbjahr.
+Baumform in treedoc: Sämling.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Sämling Gellerts Butterbirne</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">664 Sämling Gellerts Butterbirne</SimpleData>
+		<SimpleData name="uuid">4869316d-da89-4f47-a670-ff7145398fed</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:11</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24827775451704,50.8894119423295</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">28</SimpleData>
+		<SimpleData name="baumart_id">0</SimpleData>
+		<SimpleData name="baumnummer">695</SimpleData>
+		<SimpleData name="lfdnr">28-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 695 Sämling (28-md6)</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/VtKeoSv/
+Testimport aus treedoc.
+Pflanzdatum unbekannt, eingetragen ist die Vorgabe der Maske.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Sämling</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/12/23</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">695 Sämling</SimpleData>
+		<SimpleData name="uuid">49162d0e-ad21-46d5-a799-9980879deb33</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:14</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.2484803234798,50.8896596065309</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">29</SimpleData>
+		<SimpleData name="baumart_id">0</SimpleData>
+		<SimpleData name="baumnummer">696</SimpleData>
+		<SimpleData name="lfdnr">29-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 696 Pomme d‘Or (29-md6)</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/E8ocZgH/
+Testimport aus treedoc.
+Pflanzdatum unbekannt, eingetragen ist die Vorgabe der Maske.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Pomme d‘Or</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/12/23</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">696 Pomme d‘Or</SimpleData>
+		<SimpleData name="uuid">6d8c5314-c4ff-4585-aca2-9bb615d24b71</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:17</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.2483610955129,50.8896123098769</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">30</SimpleData>
+		<SimpleData name="baumart_id">2</SimpleData>
+		<SimpleData name="baumnummer">734</SimpleData>
+		<SimpleData name="lfdnr">30-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 734 Herrenhäuser Christbirne (30-md6)</SimpleData>
+		<SimpleData name="baumform_id">1</SimpleData>
+		<SimpleData name="pflanzjahr">2026</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/g2rg9/
+Testimport aus treedoc.
+Vom Pflanzdatum ist nur das Jahr 2026 bekannt.
+Pflanzzeit: Herbst (Oktober-Dezember).</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Herrenhäuser Christbirne</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/01/01</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">734 Herrenhäuser Christbirne</SimpleData>
+		<SimpleData name="uuid">88144274-5874-4d31-8f57-1d0374fccd32</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:20</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.2481431886282,50.889133011794</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#kob_baum">
+		<SimpleData name="standort_uuid">bd7466af-b1d4-440b-8887-08f585415c49</SimpleData>
+		<SimpleData name="id_nr">31</SimpleData>
+		<SimpleData name="baumart_id">2</SimpleData>
+		<SimpleData name="baumnummer">751</SimpleData>
+		<SimpleData name="lfdnr">31-md6</SimpleData>
+		<SimpleData name="beschriftung">Streuobstwiese der Naturschule Aggerbogen, 751 Nägelsche Birne (31-md6)</SimpleData>
+		<SimpleData name="bemerkung">https://treedoc.foxel.org/store/mf7ef/
+Testimport aus treedoc.
+Pflanzdatum unbekannt, eingetragen ist die Vorgabe der Maske.</SimpleData>
+		<SimpleData name="methusalem">0</SimpleData>
+		<SimpleData name="mehrsortenbaum">0</SimpleData>
+		<SimpleData name="arbeitsname">Nägelsche Birne</SimpleData>
+		<SimpleData name="mit_behang">0</SimpleData>
+		<SimpleData name="fruchtbehang_id">1</SimpleData>
+		<SimpleData name="fruchtprobe_genommen">0</SimpleData>
+		<SimpleData name="blattprobe_genommen">0</SimpleData>
+		<SimpleData name="wiedervorlage">0</SimpleData>
+		<SimpleData name="reiser_schneiden">0</SimpleData>
+		<SimpleData name="reiser_geschnitten">0</SimpleData>
+		<SimpleData name="baumbonituren"></SimpleData>
+		<SimpleData name="baumpflege"></SimpleData>
+		<SimpleData name="pflanzsystem_id">1</SimpleData>
+		<SimpleData name="pflanzdatum">2026/12/23</SimpleData>
+		<SimpleData name="mehrfachpflanzungen">0</SimpleData>
+		<SimpleData name="bodenzusatzstoff_ids">[1]</SimpleData>
+		<SimpleData name="status">0</SimpleData>
+		<SimpleData name="kartierergruppe_id">15</SimpleData>
+		<SimpleData name="standort">Streuobstwiese der Naturschule Aggerbogen</SimpleData>
+		<SimpleData name="label">751 Nägelsche Birne</SimpleData>
+		<SimpleData name="uuid">b2b45847-4311-44d9-9550-e410cc4d5b70</SimpleData>
+		<SimpleData name="created_at">2026/12/23 11:45:23</SimpleData>
+		<SimpleData name="user_name">Maximillian Dornseif</SimpleData>
+		<SimpleData name="user_id">879</SimpleData>
+		<SimpleData name="version">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>7.24803474027479,50.8891546770836</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

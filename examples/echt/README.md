@@ -11,6 +11,7 @@ So öffnet man sie in QField und QGIS: [Anleitung](../README.md).
   - `aggerbogen-measurements.json`: Messwerte aus der Schnittstelle, weil sie nicht im Archiv stehen
   - `bongert-….csv`: CSV der Oberfläche
   - `fotoauswahl.json`: welche Fotos im Austauschpaket stehen
+- `nativ/sepp/`: dieselben Bäume als [Export aus SEPP](nativ/sepp/README.md), in das wir sie zum Test eingetragen haben
 
 So ist `aggerbogen/` entstanden:
 
