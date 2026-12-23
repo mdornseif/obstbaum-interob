@@ -15,34 +15,33 @@
   "vault_file": "Baum 631 - Riesenboiken.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700342,
-    "lat": 50.889309,
-    "lon": 7.2480509,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.889309,
+  "lon": 7.2480509,
+  "location_source": "osm",
+  "osm_id": 13424700342,
+  "osm_lat": 50.889309,
+  "osm_lon": 7.2480509,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "taxon:cultivar": "Riesenboiken",
-      "website": "https://treedoc.foxel.org/store/iGIMnZa/"
-    }
+    "species:wikidata": "Q18674606",
+    "taxon:cultivar": "Riesenboiken",
+    "website": "https://treedoc.foxel.org/store/iGIMnZa/"
   },
-  "estimate": {
-    "lat": 50.88930875555034,
-    "lon": 7.248063164738317,
-    "error_m": 1.1344853169221158,
-    "rays": 24,
-    "altitude": 77.62768319208564
-  },
-  "location": {
-    "lat": 50.889309,
-    "lon": 7.2480509,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88930875555034,
+  "estimate_lon": 7.248063164738317,
+  "estimate_error_m": 1.1344853169221158,
+  "estimate_rays": 24,
+  "estimate_altitude": 77.62768319208564,
   "photos": [
     {
       "id": "zQN0GHBuZqoJ",
@@ -620,6 +619,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

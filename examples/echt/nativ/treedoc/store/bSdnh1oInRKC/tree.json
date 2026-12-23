@@ -15,34 +15,33 @@
   "vault_file": "Baum 638 - Laxton.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13878231570,
-    "lat": 50.8895255,
-    "lon": 7.2478356,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8895255,
+  "lon": 7.2478356,
+  "location_source": "osm",
+  "osm_id": 13878231570,
+  "osm_lat": 50.8895255,
+  "osm_lon": 7.2478356,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "taxon:cultivar": "Laxton Superb",
-      "website": "https://treedoc.foxel.org/store/bSdnh1oInRKC/"
-    }
+    "species:wikidata": "Q18674606",
+    "taxon:cultivar": "Laxton Superb",
+    "website": "https://treedoc.foxel.org/store/bSdnh1oInRKC/"
   },
-  "estimate": {
-    "lat": 50.88952617219947,
-    "lon": 7.247823096168604,
-    "error_m": 1.1850585442902672,
-    "rays": 14,
-    "altitude": 76.65561922180932
-  },
-  "location": {
-    "lat": 50.8895255,
-    "lon": 7.2478356,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88952617219947,
+  "estimate_lon": 7.247823096168604,
+  "estimate_error_m": 1.1850585442902672,
+  "estimate_rays": 14,
+  "estimate_altitude": 76.65561922180932,
   "photos": [
     {
       "id": "rBPaooUUObzd",
@@ -485,6 +484,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

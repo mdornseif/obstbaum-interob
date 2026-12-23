@@ -15,36 +15,36 @@
   "herkunft": "Wurzel-AG",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
-  "osm": {
-    "id": 14069900796,
-    "lat": 50.8894119,
-    "lon": 7.2482778,
+  "status": "aktiv",
+  "vorgaenger_tree_id": "odzzry4qL8K",
+  "species_wikidata": "Q146281",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894119,
+  "lon": 7.2482778,
+  "location_source": "osm",
+  "osm_id": 14069900796,
+  "osm_lat": 50.8894119,
+  "osm_lon": 7.2482778,
+  "osm_species": "Pyrus communis",
+  "osm_tags": {
+    "genus": "Pyrus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "664",
+    "natural": "tree",
     "species": "Pyrus communis",
-    "tags": {
-      "genus": "Pyrus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "664",
-      "natural": "tree",
-      "species": "Pyrus communis",
-      "species:wikidata": "Q146281",
-      "start_date": "2026",
-      "taxon:cultivar": "Sämling Gellerts Butterbirne",
-      "website": "https://treedoc.foxel.org/store/9y4tg/"
-    }
+    "species:wikidata": "Q146281",
+    "start_date": "2026",
+    "taxon:cultivar": "Sämling Gellerts Butterbirne",
+    "website": "https://treedoc.foxel.org/store/9y4tg/"
   },
-  "estimate": {
-    "lat": 50.889409398426295,
-    "lon": 7.248282330812541,
-    "error_m": 1.054678713810609,
-    "rays": 20,
-    "altitude": 76.28036812201609
-  },
-  "location": {
-    "lat": 50.8894119,
-    "lon": 7.2482778,
-    "source": "osm"
-  },
+  "estimate_lat": 50.889409398426295,
+  "estimate_lon": 7.248282330812541,
+  "estimate_error_m": 1.054678713810609,
+  "estimate_rays": 20,
+  "estimate_altitude": 76.28036812201609,
   "photos": [
     {
       "id": "2w8dU2wFRulL",
@@ -671,7 +671,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv",
-  "vorgaenger_tree_id": "odzzry4qL8K"
+  ]
 }

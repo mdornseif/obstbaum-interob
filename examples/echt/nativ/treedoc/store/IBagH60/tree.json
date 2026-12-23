@@ -15,38 +15,37 @@
   "vault_file": "Baum 634 - Laxton.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700340,
-    "lat": 50.8894909,
-    "lon": 7.2479369,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894909,
+  "lon": 7.2479369,
+  "location_source": "osm",
+  "osm_id": 13424700340,
+  "osm_lat": 50.8894909,
+  "osm_lon": 7.2479369,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "diameter_crown": "8.39",
+    "genus": "Malus",
+    "height": "12.51",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "634",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "diameter_crown": "8.39",
-      "genus": "Malus",
-      "height": "12.51",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "634",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Laxton Superb",
-      "website": "https://treedoc.foxel.org/store/IBagH60/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Laxton Superb",
+    "website": "https://treedoc.foxel.org/store/IBagH60/"
   },
-  "estimate": {
-    "lat": 50.88948523600595,
-    "lon": 7.247918621045924,
-    "error_m": 1.3009176337459565,
-    "rays": 13,
-    "altitude": 77.07960406678865
-  },
-  "location": {
-    "lat": 50.8894909,
-    "lon": 7.2479369,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88948523600595,
+  "estimate_lon": 7.247918621045924,
+  "estimate_error_m": 1.3009176337459565,
+  "estimate_rays": 13,
+  "estimate_altitude": 77.07960406678865,
   "photos": [
     {
       "id": "9ULtVzaPTnzD",
@@ -303,6 +302,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

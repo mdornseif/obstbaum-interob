@@ -1,6 +1,6 @@
 # Echte Daten: Streuobstwiese der Naturschule Aggerbogen
 
-31 Bäume und ein gerodeter, 103 Messungen und 34 Fotos. Abgerufen aus treedoc am 22.12.2026 (Bongert `IiVfBD5`).
+31 Bäume und ein gerodeter, 103 Messungen und 34 Fotos. Abgerufen aus treedoc am 22.12.2026 (Bongert `IiVfBD5`), die Archivdateien am 23.12.2026 in der neuen, flachen Form.
 
 So öffnet man sie in QField und QGIS: [Anleitung](../README.md).
 

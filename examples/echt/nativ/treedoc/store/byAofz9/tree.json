@@ -14,39 +14,38 @@
   "unterlage": "Sämling",
   "vault_file": "Baum 618 - Bohnapfel.md",
   "species": "Malus domestica",
-  "osm": {
-    "id": 13366604056,
-    "lat": 50.889237,
-    "lon": 7.2484753,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.889237,
+  "lon": 7.2484753,
+  "location_source": "osm",
+  "osm_id": 13366604056,
+  "osm_lat": 50.889237,
+  "osm_lon": 7.2484753,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "denotation": "agricultural",
+    "diameter_crown": "7",
+    "genus": "Malus",
+    "height": "7",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "618",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "denotation": "agricultural",
-      "diameter_crown": "7",
-      "genus": "Malus",
-      "height": "7",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "618",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Rheinischer Bohnapfel",
-      "website": "https://treedoc.foxel.org/store/byAofz9/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Rheinischer Bohnapfel",
+    "website": "https://treedoc.foxel.org/store/byAofz9/"
   },
-  "estimate": {
-    "lat": 50.88924626237752,
-    "lon": 7.248477703817438,
-    "error_m": 1.466315529457743,
-    "rays": 16,
-    "altitude": 77.0018848236883
-  },
-  "location": {
-    "lat": 50.889237,
-    "lon": 7.2484753,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88924626237752,
+  "estimate_lon": 7.248477703817438,
+  "estimate_error_m": 1.466315529457743,
+  "estimate_rays": 16,
+  "estimate_altitude": 77.0018848236883,
   "photos": [
     {
       "id": "ksHqJa6ZrJYW",
@@ -492,6 +491,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

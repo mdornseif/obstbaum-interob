@@ -15,34 +15,33 @@
   "vault_file": "Baum 639 - Klarapfel.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13878231571,
-    "lat": 50.8893182,
-    "lon": 7.2477928,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8893182,
+  "lon": 7.2477928,
+  "location_source": "osm",
+  "osm_id": 13878231571,
+  "osm_lat": 50.8893182,
+  "osm_lon": 7.2477928,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "taxon:cultivar": "Klarapfel",
-      "website": "https://treedoc.foxel.org/store/rF4mbakPn8YK/"
-    }
+    "species:wikidata": "Q18674606",
+    "taxon:cultivar": "Klarapfel",
+    "website": "https://treedoc.foxel.org/store/rF4mbakPn8YK/"
   },
-  "estimate": {
-    "lat": 50.88933114072432,
-    "lon": 7.247787646751121,
-    "error_m": 0.9049209919564923,
-    "rays": 18,
-    "altitude": 76.61448983047157
-  },
-  "location": {
-    "lat": 50.8893182,
-    "lon": 7.2477928,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88933114072432,
+  "estimate_lon": 7.247787646751121,
+  "estimate_error_m": 0.9049209919564923,
+  "estimate_rays": 18,
+  "estimate_altitude": 76.61448983047157,
   "photos": [
     {
       "id": "mYlySqbJdzEU",
@@ -516,6 +515,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

@@ -10,18 +10,18 @@
   "pflanzjahr": 2026,
   "pflanzungszeitpunkt": "Herbst (Oktober-Dezember)",
   "baumschule": "Aatree",
-  "estimate": {
-    "lat": 50.88925110838087,
-    "lon": 7.2478596759283445,
-    "error_m": 14.000000000000002,
-    "rays": 0,
-    "altitude": 75.93367897349715
-  },
-  "location": {
-    "lat": 50.88925110838087,
-    "lon": 7.2478596759283445,
-    "source": "estimate"
-  },
+  "status": "aktiv",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.88925110838087,
+  "lon": 7.2478596759283445,
+  "location_source": "estimate",
+  "estimate_lat": 50.88925110838087,
+  "estimate_lon": 7.2478596759283445,
+  "estimate_error_m": 14.000000000000002,
+  "estimate_rays": 0,
+  "estimate_altitude": 75.93367897349715,
   "photos": [
     {
       "id": "5798CtE3cFg7",
@@ -321,6 +321,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

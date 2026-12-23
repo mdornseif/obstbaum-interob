@@ -7,34 +7,32 @@
   "confidence": "green",
   "sorte": "Sämling",
   "loc_name": "695",
-  "osm": {
-    "id": 14204792228,
-    "lat": 50.88965964968497,
-    "lon": 7.248480381042108,
-    "tags": {
-      "denotation": "agricultural",
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "695",
-      "natural": "tree",
-      "website": "https://treedoc.foxel.org/store/VtKeoSv/"
-    }
+  "status": "aktiv",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.88965964968497,
+  "lon": 7.248480381042108,
+  "location_source": "operator",
+  "location_set_at": "2026-10-08T08:31:15Z",
+  "location_set_by": "mdornseif",
+  "osm_id": 14204792228,
+  "osm_lat": 50.88965964968497,
+  "osm_lon": 7.248480381042108,
+  "osm_tags": {
+    "denotation": "agricultural",
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "695",
+    "natural": "tree",
+    "website": "https://treedoc.foxel.org/store/VtKeoSv/"
   },
-  "estimate": {
-    "lat": 50.8895462,
-    "lon": 7.2482765,
-    "error_m": 0,
-    "rays": 0,
-    "altitude": 75.65806564074009
-  },
-  "location": {
-    "lat": 50.88965964968497,
-    "lon": 7.248480381042108,
-    "source": "operator",
-    "set_at": "2026-10-08T08:31:15Z",
-    "set_by": "mdornseif"
-  },
+  "estimate_lat": 50.8895462,
+  "estimate_lon": 7.2482765,
+  "estimate_error_m": 0,
+  "estimate_rays": 0,
+  "estimate_altitude": 75.65806564074009,
   "photos": [
     {
       "id": "l5TcqMM6r0ky",
@@ -298,6 +296,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

@@ -15,36 +15,35 @@
   "vault_file": "Baum 623 - Peter Broich.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700330,
-    "lat": 50.8893505,
-    "lon": 7.2483111,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8893505,
+  "lon": 7.2483111,
+  "location_source": "osm",
+  "osm_id": 13424700330,
+  "osm_lat": 50.8893505,
+  "osm_lon": 7.2483111,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "623",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "623",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Peter Broich (Kaiser Willhelm)",
-      "website": "https://treedoc.foxel.org/store/JzTQA5A/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Peter Broich (Kaiser Willhelm)",
+    "website": "https://treedoc.foxel.org/store/JzTQA5A/"
   },
-  "estimate": {
-    "lat": 50.88934831622205,
-    "lon": 7.24831697449774,
-    "error_m": 0.7176445136071683,
-    "rays": 18,
-    "altitude": 76.12227883422747
-  },
-  "location": {
-    "lat": 50.8893505,
-    "lon": 7.2483111,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88934831622205,
+  "estimate_lon": 7.24831697449774,
+  "estimate_error_m": 0.7176445136071683,
+  "estimate_rays": 18,
+  "estimate_altitude": 76.12227883422747,
   "photos": [
     {
       "id": "kyoL2GApLyj",
@@ -473,6 +472,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

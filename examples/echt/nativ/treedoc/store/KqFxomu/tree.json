@@ -15,33 +15,32 @@
   "vault_file": "Baum 636 - Köstliche.md",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
-  "osm": {
-    "id": 13424700338,
-    "lat": 50.8893936,
-    "lon": 7.2479141,
+  "status": "aktiv",
+  "species_wikidata": "Q146281",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8893936,
+  "lon": 7.2479141,
+  "location_source": "osm",
+  "osm_id": 13424700338,
+  "osm_lat": 50.8893936,
+  "osm_lon": 7.2479141,
+  "osm_species": "Pyrus communis",
+  "osm_tags": {
+    "genus": "Pyrus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Pyrus communis",
-    "tags": {
-      "genus": "Pyrus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Pyrus communis",
-      "species:wikidata": "Q146281",
-      "taxon:cultivar": "Köstliche von Charneux",
-      "website": "https://treedoc.foxel.org/store/KqFxomu/"
-    }
+    "species:wikidata": "Q146281",
+    "taxon:cultivar": "Köstliche von Charneux",
+    "website": "https://treedoc.foxel.org/store/KqFxomu/"
   },
-  "estimate": {
-    "lat": 50.8893885160247,
-    "lon": 7.247902580513576,
-    "error_m": 0.44506575656369135,
-    "rays": 7
-  },
-  "location": {
-    "lat": 50.8893936,
-    "lon": 7.2479141,
-    "source": "osm"
-  },
+  "estimate_lat": 50.8893885160247,
+  "estimate_lon": 7.247902580513576,
+  "estimate_error_m": 0.44506575656369135,
+  "estimate_rays": 7,
   "photos": [
     {
       "id": "Ol6AWSRGtnNw",
@@ -148,6 +147,5 @@
       "width": 3024,
       "height": 4032
     }
-  ],
-  "status": "aktiv"
+  ]
 }

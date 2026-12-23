@@ -14,38 +14,37 @@
   "baumschule": "C. Pfeffer",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
-  "osm": {
-    "id": 14505742309,
-    "lat": 50.889133,
-    "lon": 7.2481432,
+  "status": "aktiv",
+  "species_wikidata": "Q146281",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.889133017943315,
+  "lon": 7.248143237614491,
+  "location_source": "operator",
+  "location_set_at": "2026-12-20T10:54:50Z",
+  "location_set_by": "mdornseif",
+  "osm_id": 14505742309,
+  "osm_lat": 50.889133,
+  "osm_lon": 7.2481432,
+  "osm_species": "Pyrus communis",
+  "osm_tags": {
+    "genus": "Pyrus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "734",
+    "natural": "tree",
     "species": "Pyrus communis",
-    "tags": {
-      "genus": "Pyrus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "734",
-      "natural": "tree",
-      "species": "Pyrus communis",
-      "species:wikidata": "Q146281",
-      "start_date": "2026",
-      "taxon:cultivar": "Herrenhäuser Christbirne",
-      "website": "https://treedoc.foxel.org/store/g2rg9/"
-    }
+    "species:wikidata": "Q146281",
+    "start_date": "2026",
+    "taxon:cultivar": "Herrenhäuser Christbirne",
+    "website": "https://treedoc.foxel.org/store/g2rg9/"
   },
-  "estimate": {
-    "lat": 50.931835747004264,
-    "lon": 7.2269497244929095,
-    "error_m": 5.672408100962889,
-    "rays": 0,
-    "altitude": 76.31095058963172
-  },
-  "location": {
-    "lat": 50.889133017943315,
-    "lon": 7.248143237614491,
-    "source": "operator",
-    "set_at": "2026-12-20T10:54:50Z",
-    "set_by": "mdornseif"
-  },
+  "estimate_lat": 50.931835747004264,
+  "estimate_lon": 7.2269497244929095,
+  "estimate_error_m": 5.672408100962889,
+  "estimate_rays": 0,
+  "estimate_altitude": 76.31095058963172,
   "photos": [
     {
       "id": "R3tR25XU9ujy",
@@ -192,6 +191,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

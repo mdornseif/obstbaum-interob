@@ -15,38 +15,37 @@
   "vault_file": "Baum 640 - Köstliche.md",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
-  "osm": {
-    "id": 13994405359,
-    "lat": 50.8894044,
-    "lon": 7.2477535,
+  "status": "aktiv",
+  "species_wikidata": "Q146281",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894044,
+  "lon": 7.2477535,
+  "location_source": "osm",
+  "osm_id": 13994405359,
+  "osm_lat": 50.8894044,
+  "osm_lon": 7.2477535,
+  "osm_species": "Pyrus communis",
+  "osm_tags": {
+    "diameter_crown": "4.5",
+    "genus": "Pyrus",
+    "height": "12.5",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "640",
+    "natural": "tree",
     "species": "Pyrus communis",
-    "tags": {
-      "diameter_crown": "4.5",
-      "genus": "Pyrus",
-      "height": "12.5",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "640",
-      "natural": "tree",
-      "species": "Pyrus communis",
-      "species:wikidata": "Q146281",
-      "start_date": "1992",
-      "taxon:cultivar": "Köstliche von Charneux",
-      "website": "https://treedoc.foxel.org/store/m4pdq/"
-    }
+    "species:wikidata": "Q146281",
+    "start_date": "1992",
+    "taxon:cultivar": "Köstliche von Charneux",
+    "website": "https://treedoc.foxel.org/store/m4pdq/"
   },
-  "estimate": {
-    "lat": 50.8894308599175,
-    "lon": 7.247776180948562,
-    "error_m": 1.531341433098339,
-    "rays": 23,
-    "altitude": 77.7052568989806
-  },
-  "location": {
-    "lat": 50.8894044,
-    "lon": 7.2477535,
-    "source": "osm"
-  },
+  "estimate_lat": 50.8894308599175,
+  "estimate_lon": 7.247776180948562,
+  "estimate_error_m": 1.531341433098339,
+  "estimate_rays": 23,
+  "estimate_altitude": 77.7052568989806,
   "photos": [
     {
       "id": "CGj4eQ142Yvk",
@@ -610,6 +609,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

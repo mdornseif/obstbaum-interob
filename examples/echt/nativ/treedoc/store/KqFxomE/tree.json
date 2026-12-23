@@ -15,38 +15,37 @@
   "vault_file": "Baum 635 - Boskoop.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700341,
-    "lat": 50.8893293,
-    "lon": 7.2479114,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8893293,
+  "lon": 7.2479114,
+  "location_source": "osm",
+  "osm_id": 13424700341,
+  "osm_lat": 50.8893293,
+  "osm_lon": 7.2479114,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "diameter_crown": "7",
+    "genus": "Malus",
+    "height": "9",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "635",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "diameter_crown": "7",
-      "genus": "Malus",
-      "height": "9",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "635",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Roter Boskoop",
-      "website": "https://treedoc.foxel.org/store/KqFxomE/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Roter Boskoop",
+    "website": "https://treedoc.foxel.org/store/KqFxomE/"
   },
-  "estimate": {
-    "lat": 50.88932492400202,
-    "lon": 7.247919856354145,
-    "error_m": 3.4350118555543188,
-    "rays": 22,
-    "altitude": 76.25372602494335
-  },
-  "location": {
-    "lat": 50.8893293,
-    "lon": 7.2479114,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88932492400202,
+  "estimate_lon": 7.247919856354145,
+  "estimate_error_m": 3.4350118555543188,
+  "estimate_rays": 22,
+  "estimate_altitude": 76.25372602494335,
   "photos": [
     {
       "id": "Q4LyBsQVXupu",
@@ -631,6 +630,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

@@ -15,34 +15,33 @@
   "vault_file": "Baum 625 - Goldparmäne.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13999782661,
-    "lat": 50.8892098,
-    "lon": 7.248128,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8892098,
+  "lon": 7.248128,
+  "location_source": "osm",
+  "osm_id": 13999782661,
+  "osm_lat": 50.8892098,
+  "osm_lon": 7.248128,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "taxon:cultivar": "Goldparmäne",
-      "website": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/"
-    }
+    "species:wikidata": "Q18674606",
+    "taxon:cultivar": "Goldparmäne",
+    "website": "https://treedoc.foxel.org/store/rPsKzBsoL9WH/"
   },
-  "estimate": {
-    "lat": 50.88920761149121,
-    "lon": 7.248126979177676,
-    "error_m": 1.4829851297413952,
-    "rays": 7,
-    "altitude": 76.97752045057715
-  },
-  "location": {
-    "lat": 50.8892098,
-    "lon": 7.248128,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88920761149121,
+  "estimate_lon": 7.248126979177676,
+  "estimate_error_m": 1.4829851297413952,
+  "estimate_rays": 7,
+  "estimate_altitude": 76.97752045057715,
   "photos": [
     {
       "id": "AVinf30GxyhW",
@@ -394,6 +393,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

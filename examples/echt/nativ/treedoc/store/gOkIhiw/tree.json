@@ -14,37 +14,36 @@
   "unterlage": "Sämling",
   "vault_file": "Baum 626 - Winterrambur.md",
   "species": "Malus domestica",
-  "osm": {
-    "id": 13366604058,
-    "lat": 50.8892802,
-    "lon": 7.2481739,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8892802,
+  "lon": 7.2481739,
+  "location_source": "osm",
+  "osm_id": 13366604058,
+  "osm_lat": 50.8892802,
+  "osm_lon": 7.2481739,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "denotation": "agricultural",
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "626",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "denotation": "agricultural",
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "626",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Winterrambour",
-      "website": "https://treedoc.foxel.org/store/gOkIhiw/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Winterrambour",
+    "website": "https://treedoc.foxel.org/store/gOkIhiw/"
   },
-  "estimate": {
-    "lat": 50.88929448356213,
-    "lon": 7.248172382732684,
-    "error_m": 1.3928662088456927,
-    "rays": 23,
-    "altitude": 76.89327694680541
-  },
-  "location": {
-    "lat": 50.8892802,
-    "lon": 7.2481739,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88929448356213,
+  "estimate_lon": 7.248172382732684,
+  "estimate_error_m": 1.3928662088456927,
+  "estimate_rays": 23,
+  "estimate_altitude": 76.89327694680541,
   "photos": [
     {
       "id": "LQv5hDMdU8to",
@@ -534,6 +533,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

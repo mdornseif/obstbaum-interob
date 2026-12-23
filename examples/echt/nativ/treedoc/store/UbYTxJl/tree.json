@@ -14,39 +14,38 @@
   "unterlage": "Sämling",
   "vault_file": "Baum 622 - Laxton.md",
   "species": "Malus domestica",
-  "osm": {
-    "id": 13366604057,
-    "lat": 50.8892596,
-    "lon": 7.2482717,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8892596,
+  "lon": 7.2482717,
+  "location_source": "osm",
+  "osm_id": 13366604057,
+  "osm_lat": 50.8892596,
+  "osm_lon": 7.2482717,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "denotation": "agricultural",
+    "diameter_crown": "6",
+    "genus": "Malus",
+    "height": "5.5",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "622",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "denotation": "agricultural",
-      "diameter_crown": "6",
-      "genus": "Malus",
-      "height": "5.5",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "622",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Laxton Superb",
-      "website": "https://treedoc.foxel.org/store/UbYTxJl/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Laxton Superb",
+    "website": "https://treedoc.foxel.org/store/UbYTxJl/"
   },
-  "estimate": {
-    "lat": 50.88927042470383,
-    "lon": 7.2482806213764475,
-    "error_m": 0.95602886675709,
-    "rays": 26,
-    "altitude": 77.20891593181175
-  },
-  "location": {
-    "lat": 50.8892596,
-    "lon": 7.2482717,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88927042470383,
+  "estimate_lon": 7.2482806213764475,
+  "estimate_error_m": 0.95602886675709,
+  "estimate_rays": 26,
+  "estimate_altitude": 77.20891593181175,
   "photos": [
     {
       "id": "Y50ouCWxXprC",
@@ -681,6 +680,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

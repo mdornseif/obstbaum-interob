@@ -12,17 +12,19 @@
   "vault_file": "Baum 643 - Pflaume.md",
   "species": "Prunus Domestica",
   "species_de": "Pflaume",
-  "estimate": {
-    "lat": 50.889413168284605,
-    "lon": 7.248287444301986,
-    "error_m": 0.713002205215645,
-    "rays": 15
-  },
-  "location": {
-    "lat": 50.889413168284605,
-    "lon": 7.248287444301986,
-    "source": "estimate"
-  },
+  "status": "gerodet",
+  "gerodet_am": "2026-08-02",
+  "species_wikidata": "Q44120",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.889413168284605,
+  "lon": 7.248287444301986,
+  "location_source": "estimate",
+  "estimate_lat": 50.889413168284605,
+  "estimate_lon": 7.248287444301986,
+  "estimate_error_m": 0.713002205215645,
+  "estimate_rays": 15,
   "photos": [
     {
       "id": "UXIWyBQIBC6m",
@@ -250,7 +252,5 @@
       "width": 3024,
       "height": 4032
     }
-  ],
-  "status": "gerodet",
-  "gerodet_am": "2026-08-02"
+  ]
 }

@@ -14,34 +14,33 @@
   "vault_file": "Baum 621 - Mispel.md",
   "species": "Mespilus Germanica",
   "species_de": "Mispel",
-  "osm": {
-    "id": 13424700333,
-    "lat": 50.8894393,
-    "lon": 7.2484479,
+  "status": "aktiv",
+  "species_wikidata": "Q146186",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894393,
+  "lon": 7.2484479,
+  "location_source": "osm",
+  "osm_id": 13424700333,
+  "osm_lat": 50.8894393,
+  "osm_lon": 7.2484479,
+  "osm_species": "Mespilus Germanica",
+  "osm_tags": {
+    "genus": "Mespilus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Mespilus Germanica",
-    "tags": {
-      "genus": "Mespilus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Mespilus Germanica",
-      "species:wikidata": "Q146186",
-      "taxon:cultivar": "Mispel",
-      "website": "https://treedoc.foxel.org/store/XtREhYw/"
-    }
+    "species:wikidata": "Q146186",
+    "taxon:cultivar": "Mispel",
+    "website": "https://treedoc.foxel.org/store/XtREhYw/"
   },
-  "estimate": {
-    "lat": 50.8894393,
-    "lon": 7.2484479,
-    "error_m": 0,
-    "rays": 0,
-    "altitude": 75.55052441312
-  },
-  "location": {
-    "lat": 50.8894393,
-    "lon": 7.2484479,
-    "source": "osm"
-  },
+  "estimate_lat": 50.8894393,
+  "estimate_lon": 7.2484479,
+  "estimate_error_m": 0,
+  "estimate_rays": 0,
+  "estimate_altitude": 75.55052441312,
   "photos": [
     {
       "id": "mL3MseF3N5qP",
@@ -487,6 +486,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

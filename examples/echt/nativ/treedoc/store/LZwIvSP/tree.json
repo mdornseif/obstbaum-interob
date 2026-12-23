@@ -15,34 +15,33 @@
   "vault_file": "Baum 633 - Kurzstiel.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700337,
-    "lat": 50.8894317,
-    "lon": 7.2479785,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894317,
+  "lon": 7.2479785,
+  "location_source": "osm",
+  "osm_id": 13424700337,
+  "osm_lat": 50.8894317,
+  "osm_lon": 7.2479785,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "taxon:cultivar": "Königlicher Kurzstil",
-      "website": "https://treedoc.foxel.org/store/LZwIvSP/"
-    }
+    "species:wikidata": "Q18674606",
+    "taxon:cultivar": "Königlicher Kurzstil",
+    "website": "https://treedoc.foxel.org/store/LZwIvSP/"
   },
-  "estimate": {
-    "lat": 50.889438896968414,
-    "lon": 7.247990472640694,
-    "error_m": 1.093267008687922,
-    "rays": 14,
-    "altitude": 77.62670859391801
-  },
-  "location": {
-    "lat": 50.8894317,
-    "lon": 7.2479785,
-    "source": "osm"
-  },
+  "estimate_lat": 50.889438896968414,
+  "estimate_lon": 7.247990472640694,
+  "estimate_error_m": 1.093267008687922,
+  "estimate_rays": 14,
+  "estimate_altitude": 77.62670859391801,
   "photos": [
     {
       "id": "ZCDThSG9rBkE",
@@ -402,6 +401,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

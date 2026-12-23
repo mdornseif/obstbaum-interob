@@ -14,36 +14,35 @@
   "vault_file": "Baum 624 - Peter Broich.md",
   "species": "Prunus avium",
   "species_de": "Süßkirsche",
-  "osm": {
-    "id": 13424700334,
-    "lat": 50.8894698,
-    "lon": 7.2483741,
+  "status": "aktiv",
+  "species_wikidata": "Q165137",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894698,
+  "lon": 7.2483741,
+  "location_source": "osm",
+  "osm_id": 13424700334,
+  "osm_lat": 50.8894698,
+  "osm_lon": 7.2483741,
+  "osm_species": "Prunus avium",
+  "osm_tags": {
+    "genus": "Prunus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "624",
+    "natural": "tree",
     "species": "Prunus avium",
-    "tags": {
-      "genus": "Prunus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "624",
-      "natural": "tree",
-      "species": "Prunus avium",
-      "species:wikidata": "Q165137",
-      "start_date": "1992",
-      "taxon:cultivar": "?",
-      "website": "https://treedoc.foxel.org/store/kn9mxvD/"
-    }
+    "species:wikidata": "Q165137",
+    "start_date": "1992",
+    "taxon:cultivar": "?",
+    "website": "https://treedoc.foxel.org/store/kn9mxvD/"
   },
-  "estimate": {
-    "lat": 50.88943238586882,
-    "lon": 7.248358132374658,
-    "error_m": 2.1150261955898246,
-    "rays": 6,
-    "altitude": 76.65913287770084
-  },
-  "location": {
-    "lat": 50.8894698,
-    "lon": 7.2483741,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88943238586882,
+  "estimate_lon": 7.248358132374658,
+  "estimate_error_m": 2.1150261955898246,
+  "estimate_rays": 6,
+  "estimate_altitude": 76.65913287770084,
   "photos": [
     {
       "id": "pQ1sr0Pt1Bi0",
@@ -231,6 +230,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

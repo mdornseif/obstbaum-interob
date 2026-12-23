@@ -9,18 +9,19 @@
   "loc_name": "751",
   "species": "Pyrus communis",
   "species_de": "Kultur-Birne",
-  "estimate": {
-    "lat": 50.889154709002135,
-    "lon": 7.248034793841652,
-    "error_m": 1.167460395373208,
-    "rays": 4,
-    "altitude": 75.51146170981228
-  },
-  "location": {
-    "lat": 50.889154709002135,
-    "lon": 7.248034793841652,
-    "source": "estimate"
-  },
+  "status": "aktiv",
+  "species_wikidata": "Q146281",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.889154709002135,
+  "lon": 7.248034793841652,
+  "location_source": "estimate",
+  "estimate_lat": 50.889154709002135,
+  "estimate_lon": 7.248034793841652,
+  "estimate_error_m": 1.167460395373208,
+  "estimate_rays": 4,
+  "estimate_altitude": 75.51146170981228,
   "photos": [
     {
       "id": "qTcwEur2ObAI",
@@ -263,6 +264,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

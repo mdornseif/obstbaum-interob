@@ -15,36 +15,35 @@
   "vault_file": "Baum 641 -Pomme d'Or.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13882592434,
-    "lat": 50.8894606,
-    "lon": 7.247728,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894606,
+  "lon": 7.247728,
+  "location_source": "osm",
+  "osm_id": 13882592434,
+  "osm_lat": 50.8894606,
+  "osm_lon": 7.247728,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "641",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "641",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Pome d'Or",
-      "website": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Pome d'Or",
+    "website": "https://treedoc.foxel.org/store/YwzrJMGQlS5z/"
   },
-  "estimate": {
-    "lat": 50.88946086232373,
-    "lon": 7.24776116808666,
-    "error_m": 1.3994486162083053,
-    "rays": 18,
-    "altitude": 77.65590990043711
-  },
-  "location": {
-    "lat": 50.8894606,
-    "lon": 7.247728,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88946086232373,
+  "estimate_lon": 7.24776116808666,
+  "estimate_error_m": 1.3994486162083053,
+  "estimate_rays": 18,
+  "estimate_altitude": 77.65590990043711,
   "photos": [
     {
       "id": "HTSgXXPC5nk7",
@@ -521,6 +520,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

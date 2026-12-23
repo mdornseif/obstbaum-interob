@@ -12,33 +12,32 @@
   "vault_file": "Baum 627 - Pflaume.md",
   "species": "Prunus Domestica",
   "species_de": "Pflaume",
-  "osm": {
-    "id": 13424700329,
-    "lat": 50.8893708,
-    "lon": 7.248185,
+  "status": "aktiv",
+  "species_wikidata": "Q44120",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8893708,
+  "lon": 7.248185,
+  "location_source": "osm",
+  "osm_id": 13424700329,
+  "osm_lat": 50.8893708,
+  "osm_lon": 7.248185,
+  "osm_species": "Prunus Domestica",
+  "osm_tags": {
+    "denotation": "agricultural",
+    "genus": "Prunus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
     "species": "Prunus Domestica",
-    "tags": {
-      "denotation": "agricultural",
-      "genus": "Prunus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "natural": "tree",
-      "species": "Prunus Domestica",
-      "species:wikidata": "Q44120"
-    }
+    "species:wikidata": "Q44120"
   },
-  "estimate": {
-    "lat": 50.889363869579675,
-    "lon": 7.248176350423744,
-    "error_m": 1.29226714238223,
-    "rays": 10,
-    "altitude": 77.31634623520077
-  },
-  "location": {
-    "lat": 50.8893708,
-    "lon": 7.248185,
-    "source": "osm"
-  },
+  "estimate_lat": 50.889363869579675,
+  "estimate_lon": 7.248176350423744,
+  "estimate_error_m": 1.29226714238223,
+  "estimate_rays": 10,
+  "estimate_altitude": 77.31634623520077,
   "photos": [
     {
       "id": "lNYG8KVFfqd8",
@@ -335,6 +334,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

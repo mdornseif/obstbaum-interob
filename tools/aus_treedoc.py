@@ -48,13 +48,12 @@ def baum(t):
     sorte = t.get("sorte")
     if sorte in {a["obstart"] for a in ARTEN}:  # treedoc trägt hier manchmal nur die Obstart ein
         sorte = None
-    ort, est = t["location"], t.get("estimate", {})
     return eintrag(
-        [ort["lon"], ort["lat"]], uri=baum_uri(t["id"]),
+        [t["lon"], t["lat"]] if "lat" in t else None, uri=baum_uri(t["id"]),
         vorgaenger=baum_uri(t["vorgaenger_tree_id"]) if t.get("vorgaenger_tree_id") else None,
         baumnummer=t.get("loc_name"), status="gerodet" if t.get("status") == "gerodet" else "stehend",
         geaendert=t["saved_at"],
-        lage_genauigkeit_m=round(est["error_m"], 1) if ort.get("source") == "estimate" and est.get("error_m", 999) < 999 else None,
+        lage_genauigkeit_m=round(t["estimate_error_m"], 1) if t.get("location_source") == "estimate" and t["estimate_error_m"] < 999 else None,
         obstart=name, obstart_lat=art["obstart_lat"] if art else t.get("species"), obstart_ids=art["obstart_ids"] if art else None,
         sorte=sorte, sorte_ids=[f"obstdoc:{t['obstdoc_id']}"] if sorte and t.get("obstdoc_id") else None,
         pflanzjahr=t.get("pflanzjahr"), stammform=STAMMFORM.get(t.get("baumform")),

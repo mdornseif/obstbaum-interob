@@ -15,38 +15,37 @@
   "vault_file": "Baum 628 - Kurzstiel.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700336,
-    "lat": 50.8894156,
-    "lon": 7.2481193,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894156,
+  "lon": 7.2481193,
+  "location_source": "osm",
+  "osm_id": 13424700336,
+  "osm_lat": 50.8894156,
+  "osm_lon": 7.2481193,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "diameter_crown": "5.61",
+    "genus": "Malus",
+    "height": "6.8",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "628",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "diameter_crown": "5.61",
-      "genus": "Malus",
-      "height": "6.8",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "628",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Roter Berlepsch",
-      "website": "https://treedoc.foxel.org/store/ShJ6geM/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Roter Berlepsch",
+    "website": "https://treedoc.foxel.org/store/ShJ6geM/"
   },
-  "estimate": {
-    "lat": 50.88942436145171,
-    "lon": 7.248128532235873,
-    "error_m": 1.1155292436961999,
-    "rays": 8,
-    "altitude": 76.77976578213274
-  },
-  "location": {
-    "lat": 50.8894156,
-    "lon": 7.2481193,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88942436145171,
+  "estimate_lon": 7.248128532235873,
+  "estimate_error_m": 1.1155292436961999,
+  "estimate_rays": 8,
+  "estimate_altitude": 76.77976578213274,
   "photos": [
     {
       "id": "tl7mQlvH77eq",
@@ -400,6 +399,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

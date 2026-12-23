@@ -15,36 +15,35 @@
   "vault_file": "Baum 637 - Zuccalmaglio.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700339,
-    "lat": 50.8894435,
-    "lon": 7.2478672,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.8894435,
+  "lon": 7.2478672,
+  "location_source": "osm",
+  "osm_id": 13424700339,
+  "osm_lat": 50.8894435,
+  "osm_lon": 7.2478672,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "637",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "637",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Zuggamalios Renette",
-      "website": "https://treedoc.foxel.org/store/h8z4Odv/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Zuggamalios Renette",
+    "website": "https://treedoc.foxel.org/store/h8z4Odv/"
   },
-  "estimate": {
-    "lat": 50.88942931827962,
-    "lon": 7.247842357135129,
-    "error_m": 1.3132136500798388,
-    "rays": 21,
-    "altitude": 77.68490362707526
-  },
-  "location": {
-    "lat": 50.8894435,
-    "lon": 7.2478672,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88942931827962,
+  "estimate_lon": 7.247842357135129,
+  "estimate_error_m": 1.3132136500798388,
+  "estimate_rays": 21,
+  "estimate_altitude": 77.68490362707526,
   "photos": [
     {
       "id": "V3uR18z7RBqE",
@@ -733,6 +732,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

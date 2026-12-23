@@ -8,34 +8,32 @@
   "sorte": "Pomme d‘Or",
   "loc_name": "696",
   "obstdoc_id": "w531ckxerw",
-  "osm": {
-    "id": 14204792227,
-    "lat": 50.88961227422183,
-    "lon": 7.248361031291065,
-    "tags": {
-      "denotation": "agricultural",
-      "genus": "Malus",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "696",
-      "natural": "tree",
-      "website": "https://treedoc.foxel.org/store/E8ocZgH/"
-    }
+  "status": "aktiv",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.88961227422183,
+  "lon": 7.248361031291065,
+  "location_source": "operator",
+  "location_set_at": "2026-10-08T08:31:31Z",
+  "location_set_by": "mdornseif",
+  "osm_id": 14204792227,
+  "osm_lat": 50.88961227422183,
+  "osm_lon": 7.248361031291065,
+  "osm_tags": {
+    "denotation": "agricultural",
+    "genus": "Malus",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "696",
+    "natural": "tree",
+    "website": "https://treedoc.foxel.org/store/E8ocZgH/"
   },
-  "estimate": {
-    "lat": 50.8896283,
-    "lon": 7.2483655,
-    "error_m": 0,
-    "rays": 0,
-    "altitude": 76.83255836360456
-  },
-  "location": {
-    "lat": 50.88961227422183,
-    "lon": 7.248361031291065,
-    "source": "operator",
-    "set_at": "2026-10-08T08:31:31Z",
-    "set_by": "mdornseif"
-  },
+  "estimate_lat": 50.8896283,
+  "estimate_lon": 7.2483655,
+  "estimate_error_m": 0,
+  "estimate_rays": 0,
+  "estimate_altitude": 76.83255836360456,
   "photos": [
     {
       "id": "vG33StRpkTi1",
@@ -494,6 +492,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }

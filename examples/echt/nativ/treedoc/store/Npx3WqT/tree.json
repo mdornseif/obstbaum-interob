@@ -15,38 +15,37 @@
   "vault_file": "Baum 619 - Gewürzuiken.md",
   "species": "Malus domestica",
   "species_de": "Kultur-Apfel",
-  "osm": {
-    "id": 13424700332,
-    "lat": 50.889364,
-    "lon": 7.2485243,
+  "status": "aktiv",
+  "species_wikidata": "Q18674606",
+  "bongert_id": "IiVfBD5",
+  "bongert_name": "Streuobstwiese der Naturschule Aggerbogen",
+  "bongert_url": "https://treedoc.foxel.org/bongert/IiVfBD5/",
+  "lat": 50.889364,
+  "lon": 7.2485243,
+  "location_source": "osm",
+  "osm_id": 13424700332,
+  "osm_lat": 50.889364,
+  "osm_lon": 7.2485243,
+  "osm_species": "Malus domestica",
+  "osm_tags": {
+    "diameter_crown": "6",
+    "genus": "Malus",
+    "height": "9",
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "loc_name": "619",
+    "natural": "tree",
     "species": "Malus domestica",
-    "tags": {
-      "diameter_crown": "6",
-      "genus": "Malus",
-      "height": "9",
-      "leaf_cycle": "deciduous",
-      "leaf_type": "broadleaved",
-      "loc_name": "619",
-      "natural": "tree",
-      "species": "Malus domestica",
-      "species:wikidata": "Q18674606",
-      "start_date": "1992",
-      "taxon:cultivar": "Kardinal Bea",
-      "website": "https://treedoc.foxel.org/store/Npx3WqT/"
-    }
+    "species:wikidata": "Q18674606",
+    "start_date": "1992",
+    "taxon:cultivar": "Kardinal Bea",
+    "website": "https://treedoc.foxel.org/store/Npx3WqT/"
   },
-  "estimate": {
-    "lat": 50.88935709641339,
-    "lon": 7.248552750533211,
-    "error_m": 1.4810434702744044,
-    "rays": 24,
-    "altitude": 76.74590700864792
-  },
-  "location": {
-    "lat": 50.889364,
-    "lon": 7.2485243,
-    "source": "osm"
-  },
+  "estimate_lat": 50.88935709641339,
+  "estimate_lon": 7.248552750533211,
+  "estimate_error_m": 1.4810434702744044,
+  "estimate_rays": 24,
+  "estimate_altitude": 76.74590700864792,
   "photos": [
     {
       "id": "UWdNFdnlI3ZK",
@@ -591,6 +590,5 @@
       "width": 4032,
       "height": 3024
     }
-  ],
-  "status": "aktiv"
+  ]
 }
