@@ -274,7 +274,7 @@
           ],
           "x-entsprechung": {
             "Baumbuch": "Genauigkeit (m)",
-            "SEPP": "nicht bekannt",
+            "SEPP": "–",
             "treedoc": "estimate.error_m, nur bei Quelle estimate",
             "Mundraub": "–",
             "OpenStreetMap": "–"
@@ -337,7 +337,7 @@
           "minLength": 1,
           "x-entsprechung": {
             "Baumbuch": "–",
-            "SEPP": "nicht bekannt",
+            "SEPP": "–",
             "treedoc": "species",
             "Mundraub": "–",
             "OpenStreetMap": "species, sonst taxon oder genus"
@@ -402,7 +402,7 @@
           },
           "x-entsprechung": {
             "Baumbuch": "Bestimmung: Vermutung wird vermutet",
-            "SEPP": "Stand der Sortenbestimmung",
+            "SEPP": "Status: Ersterfassung, Bonitur, verdacht, geprüft",
             "treedoc": "–",
             "Mundraub": "–",
             "OpenStreetMap": "–"

@@ -26,9 +26,9 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 
 <section id="offen"><h2>Noch offen</h2>
 <ul><li><b>Vitalität:</b> Es gibt keine gemeinsame Skala.</li>
-<li><b>Fruchtbehang:</b> TreePhoto zählt von 0 bis 4, das Baumbuch benutzt sechs Wörter. Im Formatentwurf fehlt er deshalb.</li>
+<li><b>Fruchtbehang:</b> TreePhoto zählt von 0 bis 4, Baumbuch und SEPP benutzen dieselben sechs Wörter. SEPP trägt „keine“ schon vor, ob jemand nachgesehen hat, bleibt also offen. Im Formatentwurf fehlt er deshalb.</li>
 <li><b>Unterlage:</b> Unter diesem Wort stehen vier verschiedene Angaben: Name, Wuchsstärke, Obstart und Herkunft der Unterlage. Der Formatentwurf hat dafür noch kein Feld.
-<ul><li>Das Erhalternetzwerk und treedoc kennen nur den Namen, SEPP zeigt nur die Wuchsstärke, das Baumbuch hat alle vier.</li>
+<ul><li>Das Erhalternetzwerk und treedoc kennen nur den Namen, Baumbuch und SEPP haben alle vier. In SEPP heißt aber nur die Wuchsstärke „Unterlage“, der Rest steht bei „Unterlage Details“.</li>
 <li>Aus dem Namen lässt sich die Wuchsstärke meist ableiten (M9 wächst schwach, A2 stark), umgekehrt nicht.</li>
 <li>Die Obstart steckt oft schon im Namen, etwa bei „Quitte A“ oder „Weißdorn“.</li>
 <li>„Sämling“ ist eine übliche Angabe der Baumschulen. Sie grenzt aus Kernen gezogene Unterlagen von Typenunterlagen wie A2 und MM106 ab, die durch Ableger vermehrt werden und deshalb genetisch gleich sind.</li>
@@ -40,12 +40,25 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 <ul><li>Das Baumbuch hat neben dem Pflanzjahr ein „geschätztes Alter“ in Jahren. Es veraltet, wenn das Jahr der Schätzung nicht dabeisteht. Laut Programmcode rechnet das Baumbuch in einer Ansicht „aktuelles Jahr minus Alter“, das angezeigte Pflanzjahr rückt also jedes Jahr um eins weiter.</li>
 <li>Alter und Pflanzung sind nicht dasselbe: Ein Baum ist bei der Pflanzung meist schon ein paar Jahre alt.</li>
 <li>In OpenStreetMap kann <code>start_date</code> ein Jahr, ein Monat oder ein Tag sein, aber auch ungefähr: <code>~1855</code>, <code>1860s</code>, <code>before 1910</code>. Bei Naturdenkmälern meint es das Alter des Baums, nicht die Pflanzung.</li>
+<li>SEPP verlangt neben dem Pflanzjahr ein genaues Pflanzdatum und trägt den heutigen Tag schon ein. Wer nur das Jahr kennt, muss einen Tag erfinden.</li>
 <li>treedoc und das Erhalternetzwerk ergänzen das Pflanzjahr um die Jahreszeit. Ob das Jahr geschätzt ist, steht dort nirgends.</li>
 <li>Der Formatentwurf kennt nur ein sicheres Pflanzjahr. Geschätzte Angaben gehen verloren, und bei alten Bäumen gibt es oft nur solche.</li></ul></li>
 <li><b>Entwicklungsphase:</b> Sie ist eigentlich eine Beobachtung, denn sie gilt nur für den Zeitpunkt, zu dem jemand sie beurteilt hat.
-<ul><li>Das Baumbuch speichert sie am Baum, ohne eigenes Datum. Auch in SEPP haben wir sie bisher nur am Baum gesehen. Ob sie noch stimmt, sieht man ihr nicht an.</li>
+<ul><li>Das Baumbuch speichert sie am Baum, ohne eigenes Datum. Ob sie noch stimmt, sieht man ihr nicht an. SEPP hat sie zusätzlich in jedem Pflegeprotokoll, die beiden Angaben können sich also widersprechen.</li>
 <li>Anders als ein geschätztes Alter lässt sie sich nicht weiterrechnen. Jemand muss sie neu beurteilen.</li>
 <li>Das Baumbuch unterscheidet anhand der Phase zwischen Jugend und Ertrag, und SEPP hat dafür eigene Eingabemasken. Eine veraltete Phase kann also zur falschen Maske führen.</li>
-<li>„Habitatbaum“ steht im Baumbuch bei den Phasen, beschreibt aber eher Zustand und Zweck als das Alter.</li></ul></li>
+<li>„Habitatbaum“ steht in Baumbuch und SEPP bei den Phasen, beschreibt aber eher Zustand und Zweck als das Alter.</li></ul></li>
+<li id="pflegeintervall"><b>Jährliche Pflege in SEPP:</b> Dahinter stecken zwei verschiedene Dinge.
+<ul><li><b>Das Protokoll blickt zurück.</b> Idealerweise kommt jedes Jahr eines dazu, mit Vitalität, Jahreszuwachs, Krankheiten und Maßnahmen. Ein Import darf ältere deshalb nie überschreiben.</li>
+<li><b>Das Pflegeintervall blickt voraus.</b> „Jährlich“ oder „3–7 Jahre“ ist eine Empfehlung aus einem bestimmten Protokoll. Es heißt nicht, dass jemand jedes Jahr geschnitten hat. Es gilt, bis ein neueres Protokoll etwas anderes sagt.</li>
+<li><b>Es fehlt ein eigenes Datum.</b> In der Suchmaske für Protokolle gibt es kein Feld dafür. Der Tag steht nur als Vorgabe in der Bezeichnung und im Zeitpunkt des Anlegens. Wer alte Protokolle nachträgt, bekommt also das heutige Datum. „Sofort“ oder „zeitnah“ als Zeitpunkt der Maßnahme sagt ohne Datum nichts mehr aus.</li>
+<li>Ein Austauschformat müsste also trennen: was wann festgestellt wurde, was wann getan wurde und was für später geplant ist.</li></ul></li>
+<li id="umzug"><b>Alles auf einmal mitnehmen:</b> Kann man einen ganzen Bestand sinnvoll aus einem Programm holen und in ein anderes bringen? Mit SEPP haben wir das mit einer Wiese und 31 Bäumen ausprobiert.
+<ul><li><b>Hinaus geht es weitgehend.</b> Standort und Bäume kamen mit allen Feldern, UUIDs und genauen Koordinaten heraus. Pflegeprotokolle, Bonituren und Fotos sind eigene Dateien, das haben wir noch nicht getestet.</li>
+<li><b>Hinein geht es nicht am Stück.</b> Dateien werden mit einem normalen Konto nur Kartenebenen. Wir mussten jeden Baum einzeln über das Formular anlegen, zuerst die Wiese, dann die Bäume.</li>
+<li><b>Eine einzelne Tabelle reicht nicht.</b> Zu einer Wiese gehören viele Bäume, zu einem Baum viele Protokolle, Sorten und Fotos. Nötig sind mehrere verknüpfte Tabellen, zusammen in einem Paket, etwa als GeoPackage oder ZIP.</li>
+<li><b>Nummern brauchen ihre Liste.</b> SEPP schreibt 1 statt „Apfel“. Die Liste der Obstarten lässt sich mit exportieren, für Stammform oder Vitalität haben wir keine gefunden.</li>
+<li><b>Wiederholen muss möglich sein.</b> Ein zweiter Import darf nichts verdoppeln. Dafür muss das Zielprogramm die fremde Kennung behalten. In SEPP blieb uns dafür nur das Bemerkungsfeld.</li>
+<li><b>Der ehrlichste Test ist der Rundweg:</b> hinaus, hinein, wieder hinaus und vergleichen. Dabei fällt auf, was fehlt oder was das Programm dazuerfunden hat, etwa ein Pflanzdatum.</li></ul></li>
 <li><b>Mundraub, Baumbuch, SEPP und Erhalternetzwerk:</b> Uns ist keine Anpassung bekannt. Hinweise gern <a href="https://github.com/mdornseif/obstbaum-interob/issues">auf GitHub</a>.</li></ul></section>
 </body></html>

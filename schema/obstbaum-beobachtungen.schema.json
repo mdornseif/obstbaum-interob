@@ -128,7 +128,7 @@
           ],
           "x-entsprechung": {
             "Baumbuch": "datum der Pflege; bei Bonituren nur das Jahr",
-            "SEPP": "Datum des Protokolls",
+            "SEPP": "kein eigenes Feld; Zeitpunkt des Anlegens oder Text der Bezeichnung",
             "treedoc": "measured_at, observed_at",
             "Mundraub": "–"
           },
