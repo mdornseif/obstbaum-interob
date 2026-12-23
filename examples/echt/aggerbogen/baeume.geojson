@@ -54,8 +54,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G08"
+        "treedoc_position": "G08",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -86,8 +86,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "E08"
+        "treedoc_position": "E08",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -118,8 +118,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "F07"
+        "treedoc_position": "F07",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -146,8 +146,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Busch",
-        "unterlage": "Sämling",
-        "treedoc_position": "D07"
+        "treedoc_position": "D07",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -178,8 +178,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G07"
+        "treedoc_position": "G07",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -210,8 +210,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "F06"
+        "treedoc_position": "F06",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -238,8 +238,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "D06"
+        "treedoc_position": "D06",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -270,8 +270,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "H06"
+        "treedoc_position": "H06",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -302,8 +302,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G06"
+        "treedoc_position": "G06",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -361,8 +361,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "E04"
+        "treedoc_position": "E04",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -419,8 +419,8 @@
           "obstdoc:2g6j2e4b88"
         ],
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "D03"
+        "treedoc_position": "D03",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -451,8 +451,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G04"
+        "treedoc_position": "G04",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -483,8 +483,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "F04"
+        "treedoc_position": "F04",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -515,8 +515,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "E03"
+        "treedoc_position": "E03",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -547,8 +547,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "D02"
+        "treedoc_position": "D02",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -579,8 +579,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G03"
+        "treedoc_position": "G03",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -611,8 +611,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "F03"
+        "treedoc_position": "F03",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -643,8 +643,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Sonstige",
-        "unterlage": "Sämling",
-        "treedoc_position": "E02"
+        "treedoc_position": "E02",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -675,8 +675,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "D01"
+        "treedoc_position": "D01",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -707,8 +707,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G02"
+        "treedoc_position": "G02",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -739,8 +739,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "F01"
+        "treedoc_position": "F01",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -771,8 +771,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Sonstige",
-        "unterlage": "Sämling",
-        "treedoc_position": "E01"
+        "treedoc_position": "E01",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {
@@ -799,8 +799,8 @@
         ],
         "pflanzjahr": 1992,
         "stammform": "Hochstamm",
-        "unterlage": "Sämling",
-        "treedoc_position": "G01"
+        "treedoc_position": "G01",
+        "treedoc_unterlage": "Sämling"
       }
     },
     {

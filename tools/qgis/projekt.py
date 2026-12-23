@@ -40,8 +40,7 @@ EINHEITEN = {"stammumfang": "cm", "hoehe": "m", "bhd": "cm", "kronendurchmesser"
 NAMEN = {"uri": "Kennung (URI)", "weitere_uris": "Weitere Kennungen dieses Baums (eine je Zeile)", "vorgaenger": "Vorgänger", "baumnummer": "Baumnummer",
          "status": "Status", "geaendert": "Zuletzt geändert", "lage_genauigkeit_m": "Genauigkeit der Lage (m)", "obstart": "Obstart",
          "obstart_lat": "Botanischer Name", "obstart_ids": "IDs der Obstart (eine je Zeile)", "sorte": "Sorte", "sorte_bestimmung": "Bestimmung der Sorte",
-         "sorte_ids": "IDs der Sorte (eine je Zeile)", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "unterlage": "Unterlage",
-         "unterlage_wuchsstaerke": "Wuchsstärke der Unterlage", "weitere_felder": "Weitere Felder",
+         "sorte_ids": "IDs der Sorte (eine je Zeile)", "pflanzjahr": "Pflanzjahr", "stammform": "Stammform", "weitere_felder": "Weitere Felder",
          "baum": "Baum", "zeitpunkt": "Zeitpunkt (leer = jetzt)", "merkmal": "Merkmal", "wert": "Wert", "stufe": "Stufe in Worten",
          "einheit": "Einheit", "methode": "Methode", "beobachter": "Beobachtet von",
          "fotos": "Belegfotos (eine URI je Zeile)", "bemerkung": "Bemerkung", "datei": "Bild",
@@ -49,7 +48,7 @@ NAMEN = {"uri": "Kennung (URI)", "weitere_uris": "Weitere Kennungen dieses Baums
          "urheber": "Fotografiert von", "sha1": "SHA-1", "zeit_utc": "Zeit (UTC)", "links": "Links zu den IDs"}
 VERSTECKT = {"fid", "weitere_felder", "zeit_utc", "sha1"}
 FEST = {"uri", "geaendert", "links"}
-FORM = {"baeume": [("Baum", ["baumnummer", "obstart", "sorte", "sorte_bestimmung", "pflanzjahr", "stammform", "unterlage", "unterlage_wuchsstaerke", "status"]), ("Verlauf", "beobachtungen"),
+FORM = {"baeume": [("Baum", ["baumnummer", "obstart", "sorte", "sorte_bestimmung", "pflanzjahr", "stammform", "status"]), ("Verlauf", "beobachtungen"),
                    ("Fotos", "fotos"), ("Technik", ["lage_genauigkeit_m", "obstart_lat", "geaendert", "uri", "vorgaenger", "weitere_uris", "obstart_ids", "sorte_ids", "links"])],
         "beobachtungen": [("Beobachtung", ["baum", "merkmal", "wert", "einheit", "stufe", "zeitpunkt", "bemerkung"]),
                           ("Technik", ["methode", "beobachter", "fotos", "uri"])],
