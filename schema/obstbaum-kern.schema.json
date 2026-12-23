@@ -8,6 +8,7 @@
     "Fremde URIs und unbekannte zusätzliche Felder werden beim Import bewahrt und wieder ausgegeben. Geht das nicht, meldet die App den Verlust.",
     "Eine URI muss nicht erreichbar sein. Ein Import darf nicht davon abhängen, dass sie sich öffnen lässt.",
     "Eine URI macht Daten nicht öffentlich. Die Seite dahinter darf eine Anmeldung verlangen.",
+    "Koordinaten sind immer WGS84, Länge vor Breite. Das gilt für Bäume und Fotos. Wer ein anderes Bezugssystem benutzt, zum Beispiel ETRS89/UTM oder Gauß-Krüger, rechnet beim Export um.",
     "Fehlende Angaben werden weggelassen, nicht als null, 0 oder leerer Text geschrieben.",
     "Jedes Textfeld hat eine Höchstlänge in Zeichen, sie steht beim Feld. Für zusätzliche Felder sind es 10000. Listen haben höchstens 100 Einträge.",
     "obstart gilt immer. Passt obstart_lat oder obstart_ids nicht dazu, werden sie beim Import nicht übernommen. Nur bei Sonstige bestimmt zuerst obstart_ids, dann obstart_lat die Art. unbekannt bleibt unbekannt.",
