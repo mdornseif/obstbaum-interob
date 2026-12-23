@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Was schon angepasst wurde – Obstbaumdaten austauschen</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Welche Programme ihre Felder und Werte schon angeglichen haben, damit sich Obstbaumdaten austauschen lassen.">
+<meta name="description" content="Welche Programme ihre Felder und Werte schon angepasst haben, damit sich Obstbaumdaten austauschen lassen.">
 <style>:root{color-scheme:light dark}
 body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.55 system-ui,sans-serif}
 h1,h2,h3{line-height:1.25;text-wrap:balance}h2{margin-top:3rem}h3{margin-top:2rem}
@@ -17,14 +17,9 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 <p class="vor">Ein gemeinsames Format hilft nur, wenn die Programme dasselbe meinen. Hier steht, was dafür schon geändert wurde.</p></header>
 
 <section id="erledigt"><h2>Geändert</h2>
-<p>Bisher betrifft das nur unsere eigenen Programme: treedoc, die zugehörige iPhone-App TreePhoto und die Sortendatenbank obstdoc.</p>
+<p>Bisher gibt es eine Anpassung, und zwar in TreePhoto, der iPhone-App zu treedoc.</p>
 <table><thead><tr><th scope="col">Wann</th><th scope="col">Wo</th><th scope="col">Vorher</th><th scope="col">Jetzt</th></tr></thead><tbody>
 <tr><th scope="row">23.12.2026</th><td data-l="Wo">TreePhoto</td><td data-l="Vorher">Vitalität nach Roloff, 0 bis 3, niedrig ist gut</td><td data-l="Jetzt">Keine Vitalität mehr in der Auswahl. SEPP und Baumbuch zählen andersherum, und welche Skala gelten soll, ist <a href="./#vitalitaet">ungeklärt</a>. In treedoc war noch kein Wert gespeichert. <b>Noch nicht an die Telefone verteilt</b></td></tr>
-<tr><th scope="row">22.12.2026</th><td data-l="Wo">obstdoc, treedoc</td><td data-l="Vorher">Eine von 1191 Sorten, die Herrenhäuser Christbirne, hatte ihren Namen als ID</td><td data-l="Jetzt">Alle Sorten haben eine ID aus 10 zufälligen Zeichen</td></tr>
-<tr><th scope="row">04.10.2026</th><td data-l="Wo">TreePhoto, treedoc</td><td data-l="Vorher">Die Ernte hieß je nach Version <code>ertrag</code> oder <code>erntemenge</code>. <code>ertrag</code> konnte Kilogramm oder Liter bedeuten</td><td data-l="Jetzt"><code>ernte_kilo</code> und <code>ernte_liter</code>, die Einheit steckt im Namen. treedoc übersetzt, was ältere Versionen der App noch schicken. Fehlt bei <code>ertrag</code> die Einheit, wird nicht geraten</td></tr>
-<tr><th scope="row">24.08.2026</th><td data-l="Wo">TreePhoto</td><td data-l="Vorher">Eigene kurze Liste mit sechs Tätigkeiten als Fotothema</td><td data-l="Jetzt">Die App holt die Fotothemen von treedoc, beide benutzen dieselbe Liste</td></tr>
-<tr><th scope="row">19.08.2026</th><td data-l="Wo">treedoc</td><td data-l="Vorher">Dieselbe Messgröße hieß je nach Eingabeweg anders: <code>hoehe</code> aus der App, <code>height</code> aus der Weboberfläche</td><td data-l="Jetzt">Überall dieselben deutschen Namen: <code>hoehe</code>, <code>stammumfang</code>, <code>kronendurchmesser</code>, <code>stammlaenge</code></td></tr>
-<tr><th scope="row">08.08.2026</th><td data-l="Wo">treedoc zu OpenStreetMap</td><td data-l="Vorher">Die Rasterposition eines Baums stand in <code>ref</code>, das für amtliche Nummern gedacht ist</td><td data-l="Jetzt"><code>ref</code> wird beim nächsten Aktualisieren des Baums entfernt. Die Baumnummer steht in <code>loc_name</code></td></tr>
 </tbody></table></section>
 
 <section id="offen"><h2>Noch offen</h2>
