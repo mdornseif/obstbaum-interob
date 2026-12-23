@@ -57,8 +57,8 @@ def baum(t):
         lage_genauigkeit_m=round(t["estimate_error_m"], 1) if t.get("location_source") == "estimate" and t["estimate_error_m"] < 999 else None,
         obstart=name, obstart_lat=art["obstart_lat"] if art else t.get("species"), obstart_ids=art["obstart_ids"] if art else None,
         sorte=sorte, sorte_ids=[f"obstdoc:{t['obstdoc_id']}"] if sorte and t.get("obstdoc_id") else None,
-        pflanzjahr=t.get("pflanzjahr"), stammform=STAMMFORM.get(t.get("baumform")),
-        treedoc_position=t.get("position"), treedoc_unterlage=t.get("unterlage"), treedoc_gerodet_am=t.get("gerodet_am"),
+        pflanzjahr=t.get("pflanzjahr"), stammform=STAMMFORM.get(t.get("baumform")), unterlage=t.get("unterlage"),
+        treedoc_position=t.get("position"), treedoc_gerodet_am=t.get("gerodet_am"),
         treedoc_pflanzungszeitpunkt=t.get("pflanzungszeitpunkt"), treedoc_baumschule=t.get("baumschule"), treedoc_herkunft=t.get("herkunft"))
 
 

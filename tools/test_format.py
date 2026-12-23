@@ -103,7 +103,7 @@ class Format(unittest.TestCase):
         for f in ({"obstart": "Apfl"}, {"status": "aktiv"}, {"baumnummer": 17}, {"pflanzjahr": "1998"},
                   {"geaendert": "2026-12-22"}, {"uri": "abc123"}, {"sorte": ""}, {"sorte": None},
                   {"uri": "https://example.org/anderer"}, {"weitere_uris": [BSP["features"][0]["id"]]},
-                  {"sorte_bestimmung": "unbestimmt"}):
+                  {"sorte_bestimmung": "unbestimmt"}, {"unterlage_wuchsstaerke": "stark wachsend"}):
             self.assertTrue(self.mit(**f)[0], f)
         self.assertTrue(self.mit(weg=["sorte"])[0])
 

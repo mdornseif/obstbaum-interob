@@ -33,6 +33,8 @@
         ],
         "pflanzjahr": 1998,
         "stammform": "Hochstamm",
+        "unterlage": "Bittenfelder",
+        "unterlage_wuchsstaerke": "stark",
         "treedoc_position": "A02",
         "synthetisch": true
       }

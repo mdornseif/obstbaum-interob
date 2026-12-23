@@ -37,7 +37,9 @@
           "wikidata:Q504565"
         ],
         "pflanzjahr": 1998,
-        "stammform": "Hochstamm"
+        "stammform": "Hochstamm",
+        "unterlage": "Bittenfelder",
+        "unterlage_wuchsstaerke": "stark"
       }
     },
     {

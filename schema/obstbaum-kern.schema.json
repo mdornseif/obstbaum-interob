@@ -480,6 +480,49 @@
             "Mundraub": "–",
             "OpenStreetMap": "–"
           }
+        },
+        "unterlage": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "Name der Unterlage, auf die veredelt wurde. Sämling, wenn nur bekannt ist, dass sie aus einem Kern gezogen wurde. wurzelecht, wenn der Baum ohne Unterlage auf eigener Wurzel steht. Eine reine Wuchsstärke gehört nicht hierher.",
+          "examples": [
+            "A2",
+            "Bittenfelder"
+          ],
+          "x-entsprechung": {
+            "Baumbuch": "Sorte/Typ der Unterlage",
+            "SEPP": "nicht gesehen",
+            "Erhalternetzwerk": "Unterlage",
+            "treedoc": "unterlage",
+            "Mundraub": "–",
+            "OpenStreetMap": "–"
+          }
+        },
+        "unterlage_wuchsstaerke": {
+          "type": "string",
+          "description": "Wie stark die Unterlage wächst, nicht der ganze Baum. Für Programme, die den Namen der Unterlage nicht kennen. Aus dem Namen muss niemand sie ableiten. Unbekannt heißt: Feld weglassen.",
+          "examples": [
+            "stark"
+          ],
+          "enum": [
+            "schwach",
+            "mittelstark",
+            "stark"
+          ],
+          "x-werte": {
+            "schwach": "Im Baumbuch „schwach wachsend“",
+            "mittelstark": "In Baumbuch und SEPP „mittelstark wachsend“",
+            "stark": "Im Baumbuch „stark wachsend“"
+          },
+          "x-entsprechung": {
+            "Baumbuch": "Wuchsstärke Unterlage",
+            "SEPP": "Unterlage",
+            "Erhalternetzwerk": "–",
+            "treedoc": "–",
+            "Mundraub": "–",
+            "OpenStreetMap": "–"
+          }
         }
       },
       "dependentRequired": {
