@@ -12,6 +12,7 @@ So öffnet man sie in QField und QGIS: [Anleitung](../README.md).
   - `bongert-….csv`: CSV der Oberfläche
   - `fotoauswahl.json`: welche Fotos im Austauschpaket stehen
 - `nativ/sepp/`: dieselben Bäume als [Export aus SEPP](nativ/sepp/README.md), in das wir sie zum Test eingetragen haben
+- `nativ/baumbuch/`: [Testdateien und Exporte](nativ/baumbuch/README.md) aus Baumbuch
 
 So ist `aggerbogen/` entstanden:
 

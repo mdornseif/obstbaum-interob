@@ -202,8 +202,9 @@ def build(schlicht=False):
 
 def site(ziel):
     ziel.mkdir(parents=True, exist_ok=True)
-    for n in ("index.html", "anpassungen.html"):  # von Hand geschrieben
+    for n in ("index.html", "anpassungen.html", "tests.html"):  # von Hand geschrieben
         shutil.copy(ROOT / "docs" / n, ziel)
+    shutil.copytree(ROOT / "docs/tests", ziel / "tests", dirs_exist_ok=True)  # Bildschirmfotos
     (ziel / "format.html").write_text(build(schlicht=True), "utf-8")
     for p in DATEIEN:
         shutil.copy(ROOT / p, ziel)

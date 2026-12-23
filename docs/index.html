@@ -38,6 +38,7 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 <p>„–“ heißt: Wir kennen keinen Export. Was im Einzelnen klappt und was verloren geht, steht im nächsten Abschnitt.</p>
 <h3 id="austausch">Export- und Importmöglichkeiten</h3>
 <p>Ein Bestand ist mehr als eine Liste von Bäumen: Dazu gehören die Wiese, frühere Beobachtungen und Pflegeprotokolle, die Sorten und die Fotos. <b>Zwischen den Obstbaumprogrammen kennen wir heute keinen Weg, auf dem das alles zusammen ankommt.</b> Meist kommen nur die Stammdaten heraus, und oft lassen sie sich anderswo nicht einlesen.</p>
+<p>Wir haben es mit einer echten Wiese ausprobiert: <a href="tests.html"><b>End-to-End-Tests mit treedoc, SEPP und Baumbuch</b></a>, mit Bildschirmfotos.</p>
 <h4 id="austausch-sepp">SEPP: ausprobiert mit einer Wiese und 31 Bäumen</h4>
 <p>Am 23.12.2026 haben wir die Streuobstwiese der Naturschule Aggerbogen aus treedoc mit einem normalen Konto nach SEPP gebracht und wieder exportiert.</p>
 <p><b>Hinein</b></p>
@@ -55,7 +56,7 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 </tbody></table>
 <p>Vollständig wird es erst, wenn man CSV und GeoJSON exportiert und über die UUID des Baums zusammenführt. Zum Baum gehört die UUID des Standorts, so findet man die Wiese wieder. Pflegeprotokolle, Bonituren und Fotos sind weitere Exporte. Sie stehen in der Auswahl, getestet haben wir sie nicht.</p>
 <h4>Die anderen Programme</h4>
-<ul><li><b>Baumbuch:</b> Als einziges der Obstbaumprogramme bietet es normalen Nutzern beides an, CSV und GeoJSON hinein und heraus. Es zeigt vor dem Einlesen, was neu ist und was aktualisiert wird, und nennt ausdrücklich den „SEPP-Export“ als Quelle. Im CSV aus SEPP fehlen allerdings die Koordinaten. Der eigene Export enthält nur die Stammdaten und die letzte Pflege. Laut Programmcode verwirft der Import Kennungen, die er nicht kennt. Selbst eingelesen haben wir dort noch nichts.</li>
+<ul><li><b>Baumbuch:</b> Als einziges der Obstbaumprogramme bietet es normalen Nutzern beides an, CSV und GeoJSON hinein und heraus. Es zeigt vor dem Einlesen, was neu ist und was aktualisiert wird, und nennt ausdrücklich den „SEPP-Export“ als Quelle. Im CSV aus SEPP fehlen allerdings die Koordinaten. Der eigene Export enthält nur die Stammdaten und die letzte Pflege. In ein anderes Baumbuch eingelesen, kommen nur die Stammdaten an, und die Bäume bekommen neue Kennungen. Das und den Weg von SEPP und treedoc ins Baumbuch haben wir <a href="tests.html">ausprobiert</a>.</li>
 <li><b>treedoc:</b> Heraus kommt eine <code>tree.json</code> je Baum. Ein JSON-Schema beschreibt jedes Feld, und jede Datei wird dagegen geprüft. Dazu gibt es ein CSV je Wiese. Messwerte wie Stammumfang gibt es nur über die Programmierschnittstelle. Hinein geht es nur über TreePhoto, Obsidian und OpenStreetMap. Einen Import für CSV oder GeoJSON gibt es nicht.</li>
 <li><b>Erhalternetzwerk:</b> Hinein über Webformulare oder die Excel-Vorlagen. Einen Export kennen wir nicht, nur Webseiten: die eigenen Einträge als Liste, geprüfte Akzessionen auch öffentlich. Koordinaten und fremde Kennungen haben dort kein Feld, wer von dort umzieht, muss jeden Baum neu zuordnen.</li>
 <li><b>Mundraub:</b> Hinein über ein Webformular. Einen offiziellen Export gibt es nicht.</li>
@@ -212,7 +213,7 @@ details{border-bottom:1px solid #8886;padding:.5rem 0}summary{cursor:pointer;fon
 <p>Stand 23.12.2026.</p>
 <table><thead><tr><th scope="col">Programm</th><th scope="col">Grundlage</th><th scope="col">Grenze</th></tr></thead><tbody>
 <tr><th scope="row">Mundraub</th><td data-l="Grundlage">Karte, ein Fundort, <a href="https://github.com/niccokunzmann/mundraub-android/blob/master/docs/api.md">inoffizielle API-Beschreibung</a></td><td data-l="Grenze">Eingabeformular nicht gesehen</td></tr>
-<tr><th scope="row">Baumbuch</th><td data-l="Grundlage">öffentlich ausgelieferter Programmcode der Web-App</td><td data-l="Grenze">internes Format, kann sich jederzeit ändern</td></tr>
+<tr><th scope="row">Baumbuch</th><td data-l="Grundlage">öffentlich ausgelieferter Programmcode der Web-App, <a href="tests.html">eigene Importe und Exporte</a></td><td data-l="Grenze">internes Format, kann sich jederzeit ändern</td></tr>
 <tr><th scope="row">SEPP</th><td data-l="Grundlage">Webportal mit eigenem Konto samt Testeinträgen und Export, Kurzanleitungen und Schulungsvideos, <a href="https://www.kob-bavendorf.de/aktuelle-nachricht/sepp-die-app-fuer-den-streuobstbau.html">KOB mit Projektbericht</a>, Quellcode von <a href="https://github.com/srahn/kvwmap">kvwmap</a> und <a href="https://github.com/pkorduan/kvmobile">kvmobile</a></td><td data-l="Grenze">Export von Pflegeprotokollen, Bonituren und Fotos nicht getestet, App nicht benutzt</td></tr>
 <tr><th scope="row">Erhalternetzwerk</th><td data-l="Grundlage">Webformulare mit eigenem Konto, sieben öffentliche Akzessionen, Glossar, Excel-Vorlagen von 2025</td><td data-l="Grenze">Eingabemasken der Prüfenden nicht gesehen</td></tr>
 <tr><th scope="row">treedoc</th><td data-l="Grundlage">Quellcode, Schema des Archivformats und Schnittstelle</td><td data-l="Grenze">unser eigenes Programm</td></tr>
