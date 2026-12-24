@@ -97,7 +97,7 @@
           "x-entsprechung": {
             "Baumbuch": "id von Pflege oder Bonitur, je Merkmal eine eigene nötig",
             "SEPP": "uuid des Protokolls, je Merkmal eine eigene nötig",
-            "treedoc": "id von Messwert oder Notiz",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 2000
@@ -112,7 +112,7 @@
           "x-entsprechung": {
             "Baumbuch": "baumId (intern)",
             "SEPP": "Zuordnung zum Baum",
-            "treedoc": "tree_id",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 2000
@@ -129,7 +129,7 @@
           "x-entsprechung": {
             "Baumbuch": "datum der Pflege; bei Bonituren nur das Jahr",
             "SEPP": "kein eigenes Feld; Zeitpunkt des Anlegens oder Text der Bezeichnung",
-            "treedoc": "measured_at, observed_at",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 40
@@ -145,7 +145,7 @@
           "x-entsprechung": {
             "Baumbuch": "Feldname, etwa Stammumfang",
             "SEPP": "Beschriftung des Feldes",
-            "treedoc": "quantity; beim Foto state für jahresphase",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 200
@@ -160,7 +160,7 @@
           "x-entsprechung": {
             "Baumbuch": "Zahl",
             "SEPP": "Zahl",
-            "treedoc": "value",
+            "treedoc": "–",
             "Mundraub": "–"
           }
         },
@@ -174,7 +174,7 @@
           "x-entsprechung": {
             "Baumbuch": "Text der Auswahl",
             "SEPP": "Text der Auswahl",
-            "treedoc": "state am Foto",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 200
@@ -190,7 +190,7 @@
           "x-entsprechung": {
             "Baumbuch": "aus der Beschriftung",
             "SEPP": "nicht bekannt",
-            "treedoc": "unit",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 200
@@ -206,7 +206,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "–",
-            "treedoc": "method",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 200
@@ -221,7 +221,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "nicht bekannt",
-            "treedoc": "created_by",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 200
@@ -244,7 +244,7 @@
           "x-entsprechung": {
             "Baumbuch": "umgekehrt: das Foto zeigt auf die Pflege",
             "SEPP": "Fotos am Protokoll",
-            "treedoc": "photo_id",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxItems": 100
@@ -259,7 +259,7 @@
           "x-entsprechung": {
             "Baumbuch": "Beschreibung",
             "SEPP": "Bemerkung",
-            "treedoc": "note",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 10000

@@ -34,6 +34,8 @@ def typ(f):
     if f.get("type") == "array":
         m = (f.get("items") or {}).get("pattern", "")
         return "Liste von URIs" if m.startswith("^(https?") else "Liste von IDs" if m else "Liste"
+    if f.get("pattern", "").startswith("^(https?://\\S+|"):
+        return "Webadresse oder relativer Pfad"
     if f.get("pattern", "").startswith("^(https?"):
         return "URI"
     if f.get("pattern", "").startswith(r"^\d{4}"):

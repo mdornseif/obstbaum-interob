@@ -153,16 +153,20 @@
 <section id="problem">
   <h2>Das Problem</h2>
   <p>
-    Ein Beispiel: Man liest eine Baumliste aus treedoc ins Baumbuch ein. Das Baumbuch nimmt die Datei an.
-    Danach
+    Ein Beispiel aus <a href="tests.html#treedoc-baumbuch">unseren Tests</a>: Wir haben die Baumliste einer
+    Wiese als CSV aus treedoc ins Baumbuch eingelesen, so wie treedoc sie bis zum 22.12.2026 schrieb. Das
+    Baumbuch nahm die Datei an. Danach
   </p>
   <ul>
-    <li>ist jeder Apfelbaum ein Baum der Obstart „Sonstige“,</li>
-    <li>sind Baumnummer, Stammform und Unterlage weg,</li>
-    <li>gilt jede Sorte nur noch als Vermutung,</li>
-    <li>stehen gerodete Bäume wieder auf der Wiese.</li>
+    <li>war jeder Apfelbaum ein Baum der Obstart „Sonstige“,</li>
+    <li>waren Baumnummer, Stammform und Unterlage weg,</li>
+    <li>stand der gerodete Baum wieder auf der Wiese.</li>
   </ul>
-  <p>Eine Fehlermeldung gibt es dafür nicht. So ergibt es sich aus dem Programmcode des Imports.</p>
+  <p>
+    Abgelehnt wurde nichts. Hinweise gab es nur in der Vorschau vor dem Einlesen. Seit dem 23.12.2026 schreibt
+    treedoc Baumnummer und Obstart unter Namen, die das Baumbuch erkennt
+    (<a href="anpassungen.html">Anpassungen</a>). Ob damit mehr ankommt, haben wir noch nicht getestet.
+  </p>
   <p>
     Deshalb wird abgetippt, doppelt gepflegt oder gar nicht geteilt. Wer das Programm wechselt, verliert einen
     Teil der Geschichte seiner Bäume. Und wer eine seltene Sorte sucht, müsste in jedem Bestand einzeln
@@ -464,7 +468,7 @@
           Baumnummer, frei wählbar; <span class="fehlt">ID-Nr., je Konto fortlaufend</span>
         </td>
         <td data-l="Erhalternetzwerk">Interne Nummer</td>
-        <td data-l="treedoc"><code>loc_name</code></td>
+        <td data-l="treedoc"><code>baumnummer</code></td>
         <td data-l="OpenStreetMap"><code>loc_name</code>, manchmal <code>ref</code></td>
       </tr>
       <tr class="bsp">
@@ -854,7 +858,7 @@
         <td data-l="Baumbuch"><span class="fehlt">Vitalität je Pflegeprotokoll</span></td>
         <td data-l="SEPP"><span class="fehlt">Vitalität am Baum und je Protokoll</span></td>
         <td data-l="Erhalternetzwerk"><span class="fehlt">Gesundheitsstatus, Freitext</span></td>
-        <td data-l="treedoc"><span class="fehlt">Vitalität als Messreihe</span></td>
+        <td data-l="treedoc">–</td>
         <td data-l="OpenStreetMap">–</td>
       </tr>
       <tr class="bsp">
@@ -1115,9 +1119,11 @@
   <h2>Wo es klemmt</h2>
   <h3 id="vitalitaet">Gleiche Zahl, andere Bedeutung: die Vitalität</h3>
   <p>
-    Eine 2 heißt in SEPP „sehr vital“, in treedoc „Stagnation“. Ohne Angabe der Skala kehrt sich die Bewertung
-    um. Wie sich das vereinheitlichen lässt, ist ungeklärt. Unser Entwurf legt für die Vitalität deshalb noch
-    nichts fest. Dasselbe gilt für den Fruchtbehang.
+    Eine 2 heißt in SEPP „sehr vital“, in TreePhoto hieß sie bis zum 22.12.2026 „Stagnation“. Ohne Angabe der
+    Skala kehrt sich die Bewertung um. TreePhoto bietet die Vitalität deshalb seit dem 23.12.2026 nicht mehr
+    an (<a href="anpassungen.html">Anpassungen</a>), in treedoc war noch kein Wert gespeichert. Wie sich das
+    vereinheitlichen lässt, ist ungeklärt. Unser Entwurf legt für die Vitalität deshalb noch nichts fest.
+    Dasselbe gilt für den Fruchtbehang.
   </p>
   <table>
     <thead>
@@ -1125,7 +1131,7 @@
         <th scope="col">Zahl</th>
         <th scope="col">SEPP und Baumbuch, älterer Baum</th>
         <th scope="col">SEPP und Baumbuch, Jungbaum</th>
-        <th scope="col">TreePhoto und treedoc</th>
+        <th scope="col">TreePhoto bis 22.12.2026</th>
       </tr>
     </thead>
     <tbody>
@@ -1133,37 +1139,37 @@
         <th scope="row">3</th>
         <td data-l="SEPP und Baumbuch, älterer Baum">–</td>
         <td data-l="SEPP und Baumbuch, Jungbaum">–</td>
-        <td data-l="TreePhoto und treedoc">Resignation</td>
+        <td data-l="TreePhoto bis 22.12.2026">Resignation</td>
       </tr>
       <tr>
         <th scope="row">2</th>
         <td data-l="SEPP und Baumbuch, älterer Baum">sehr vital</td>
         <td data-l="SEPP und Baumbuch, Jungbaum">nicht beeinträchtigt (vital)</td>
-        <td data-l="TreePhoto und treedoc">Stagnation</td>
+        <td data-l="TreePhoto bis 22.12.2026">Stagnation</td>
       </tr>
       <tr>
         <th scope="row">1</th>
         <td data-l="SEPP und Baumbuch, älterer Baum">nicht beeinträchtigt (vital)</td>
         <td data-l="SEPP und Baumbuch, Jungbaum">gering beeinträchtigt</td>
-        <td data-l="TreePhoto und treedoc">Degeneration</td>
+        <td data-l="TreePhoto bis 22.12.2026">Degeneration</td>
       </tr>
       <tr>
         <th scope="row">0</th>
         <td data-l="SEPP und Baumbuch, älterer Baum">gering beeinträchtigt</td>
         <td data-l="SEPP und Baumbuch, Jungbaum">deutlich beeinträchtigt</td>
-        <td data-l="TreePhoto und treedoc">Exploration (vital)</td>
+        <td data-l="TreePhoto bis 22.12.2026">Exploration (vital)</td>
       </tr>
       <tr>
         <th scope="row">−1</th>
         <td data-l="SEPP und Baumbuch, älterer Baum">deutlich beeinträchtigt</td>
         <td data-l="SEPP und Baumbuch, Jungbaum">erheblich beeinträchtigt (vergreist)</td>
-        <td data-l="TreePhoto und treedoc">–</td>
+        <td data-l="TreePhoto bis 22.12.2026">–</td>
       </tr>
       <tr>
         <th scope="row">−2</th>
         <td data-l="SEPP und Baumbuch, älterer Baum">erheblich beeinträchtigt</td>
         <td data-l="SEPP und Baumbuch, Jungbaum">erheblich beeinträchtigt</td>
-        <td data-l="TreePhoto und treedoc">–</td>
+        <td data-l="TreePhoto bis 22.12.2026">–</td>
       </tr>
     </tbody>
   </table>
@@ -1249,7 +1255,7 @@
   <p>
     Der Export des Baumbuchs enthält keine Vitalität, keine früheren Pflegeprotokolle und keine Fotos.
     Mundraub und das Erhalternetzwerk bieten keinen Export, den wir kennen. Im Archivformat von treedoc fehlen
-    die Messwerte, also auch Vitalität und Stammumfang. Die gibt es nur über die Schnittstelle. Was bei SEPP
+    die Messwerte, also auch der Stammumfang. Die gibt es nur über die Schnittstelle. Was bei SEPP
     herauskommt, hängt vom Format ab: <a href="#austausch-sepp">CSV ohne Koordinaten, GeoJSON ohne lesbare
     Auswahlwerte</a>.
   </p>
@@ -1425,7 +1431,10 @@
       <b>Schlüssel:</b> hoehe (m), stammumfang (cm), bhd (cm), kronendurchmesser (m), stammlaenge (m),
       jahrestrieb (cm), ernte_liter (l), ernte_kilo (kg)
     </p>
-    <p><b>Zusätzlich aus TreePhoto:</b> kronenansatz, vitalitaet, fruchtbehang, totholzanteil</p>
+    <p>
+      <b>Zusätzlich aus TreePhoto:</b> kronenansatz, fruchtbehang, totholzanteil. vitalitaet bot TreePhoto bis
+      zum 22.12.2026 an, gespeichert wurde dafür kein Wert
+    </p>
     <p><b>Methode:</b> kluppe, messband, umfang_geteilt, geschaetzt, sichtbeurteilung</p>
   </details>
   <details>

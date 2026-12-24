@@ -456,9 +456,9 @@
     </p>
     <p>Beispiel: <code>https://treedoc.foxel.org/store/abc123/</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> ID als urn:uuid<br> <b>SEPP:</b> Baum-uuid als urn:uuid<br> <b>treedoc:</b>
-      https://treedoc.foxel.org/store/{id}/<br> <b>Mundraub:</b> https://mundraub.org/node/{nid}, kann mehrere
-      Bäume umfassen<br> <b>OpenStreetMap:</b> https://www.openstreetmap.org/node/{id}
+      <b>Baumbuch:</b> ID als urn:uuid<br> <b>SEPP:</b> Baum-uuid als urn:uuid<br> <b>treedoc:</b> uri, die
+      Archivseite https://treedoc.foxel.org/store/{id}/<br> <b>Mundraub:</b> https://mundraub.org/node/{nid},
+      kann mehrere Bäume umfassen<br> <b>OpenStreetMap:</b> https://www.openstreetmap.org/node/{id}
     </p>
   </article>
   <article id='feld-status'>
@@ -478,8 +478,9 @@
     <p>Beispiel: <code>stehend</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> aus Vitalität „abgestorben“<br> <b>SEPP:</b> aus Vitalität „abgestorben“<br>
-      <b>treedoc:</b> status: aktiv wird stehend<br> <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> natural=tree
-      wird stehend; gerodete Bäume werden meist gelöscht
+      <b>treedoc:</b> status: aktiv oder leer wird stehend. bongert.geojson enthält nur stehende Bäume<br>
+      <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> natural=tree wird stehend; gerodete Bäume werden meist
+      gelöscht
     </p>
   </article>
   <article id='feld-geaendert'>
@@ -488,8 +489,9 @@
     <p>Zeitpunkt der letzten inhaltlichen Änderung im Herkunftssystem, mit Zeitzone.</p>
     <p>Beispiel: <code>2026-12-22T12:00:00Z</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Geändert am, nur Tagesdatum<br> <b>SEPP:</b> Geändert am<br> <b>treedoc:</b> letzte
-      Änderung<br> <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> Zeitstempel der letzten Version des Knotens
+      <b>Baumbuch:</b> Geändert am, nur Tagesdatum<br> <b>SEPP:</b> Geändert am<br> <b>treedoc:</b>
+      updated_at, nur Tagesdatum<br> <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> Zeitstempel der letzten
+      Version des Knotens
     </p>
   </article>
   <article id='feld-obstart'>
@@ -503,13 +505,13 @@
       Erlaubte Werte: Apfel, Birne, Kirsche, Süßkirsche, Sauerkirsche, Bastardkirsche, Pflaume, Zwetschge,
       Mirabelle, Reneklode, Kirschpflaume, Walnuss, Quitte, Pfirsich, Aprikose, Mandel, Speierling, Elsbeere,
       Eberesche, Esskastanie, Haselnuss, Mispel, Kornelkirsche, Maulbeere, Holunder, Weißdorn, Johannisbeere,
-      Stachelbeere, Rosskastanie, Ahorn, Sonstige, unbekannt. Näheres unter
-      <a href='#obstarten'>Obstarten</a>.
+      Rote Johannisbeere, Schwarze Johannisbeere, Stachelbeere, Rosskastanie, Ahorn, Sonstige, unbekannt.
+      Näheres unter <a href='#obstarten'>Obstarten</a>.
     </p>
     <p>Beispiel: <code>Zwetschge</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Obstart<br> <b>SEPP:</b> Obstart<br> <b>treedoc:</b> aus species abgeleitet<br>
-      <b>Mundraub:</b> tid, Kategorie<br> <b>OpenStreetMap:</b> aus species, genus oder taxon abgeleitet
+      <b>Baumbuch:</b> Obstart<br> <b>SEPP:</b> Obstart<br> <b>treedoc:</b> obstart<br> <b>Mundraub:</b> tid,
+      Kategorie<br> <b>OpenStreetMap:</b> aus species, genus oder taxon abgeleitet
     </p>
   </article>
   <article id='feld-weitere_uris'>
@@ -521,8 +523,8 @@
     </p>
     <p>Beispiel: <code>[&quot;urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55&quot;]</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> osm.id als OSM-Adresse<br> <b>Mundraub:</b>
-      –<br> <b>OpenStreetMap:</b> website, wenn dort die Seite genau dieses Baums steht
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> osm_id als OSM-Adresse, nur im CSV<br>
+      <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> website, wenn dort die Seite genau dieses Baums steht
     </p>
   </article>
   <article id='feld-vorgaenger'>
@@ -531,7 +533,7 @@
     <p>URI des Baums, der vorher an diesem Platz stand und durch diesen ersetzt wurde.</p>
     <p>Beispiel: <code>https://treedoc.foxel.org/store/xyz789/</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> vorgaenger_tree_id<br> <b>Mundraub:</b> –<br>
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –<br>
       <b>OpenStreetMap:</b> –
     </p>
   </article>
@@ -544,8 +546,8 @@
     </p>
     <p>Beispiel: <code>017</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Baum-Nr.<br> <b>SEPP:</b> Baumnummer<br> <b>treedoc:</b> loc_name<br> <b>Mundraub:</b>
-      –<br> <b>OpenStreetMap:</b> loc_name, manchmal ref
+      <b>Baumbuch:</b> Baum-Nr.<br> <b>SEPP:</b> Baumnummer<br> <b>treedoc:</b> baumnummer<br>
+      <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> loc_name, manchmal ref
     </p>
   </article>
   <article id='feld-lage_genauigkeit_m'>
@@ -554,8 +556,8 @@
     <p>Geschätzte Genauigkeit der Lage als Radius in Metern. Fehlt sie, ist sie unbekannt.</p>
     <p>Beispiel: <code>2.5</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Genauigkeit (m)<br> <b>SEPP:</b> –<br> <b>treedoc:</b> estimate.error_m, nur bei Quelle
-      estimate<br> <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> –
+      <b>Baumbuch:</b> Genauigkeit (m)<br> <b>SEPP:</b> –<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –<br>
+      <b>OpenStreetMap:</b> –
     </p>
   </article>
   <article id='feld-obstart_lat'>
@@ -623,8 +625,8 @@
     </p>
     <p>Beispiel: <code>[&quot;obstdoc:479w7hfsm8&quot;, &quot;wikidata:Q504565&quot;]</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> obstdoc_id mit Kürzel obstdoc:<br>
-      <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> cultivar:wikidata mit Kürzel wikidata:
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –<br>
+      <b>OpenStreetMap:</b> cultivar:wikidata mit Kürzel wikidata:
     </p>
   </article>
   <article id='feld-pflanzjahr'>
@@ -705,13 +707,9 @@
       </tr>
       <tr>
         <th>Kirsche</th>
-        <td><i>Prunus</i></td>
+        <td><i>Prunus subg. Cerasus</i><br> <span class='mut'>auch Cerasus</span></td>
         <td></td>
-        <td>
-          <a href='https://www.wikidata.org/wiki/Q190545'>wikidata:Q190545</a><br>
-          <a href='https://www.gbif.org/species/3020559'>gbif:3020559</a><br>
-          <a href='https://gd.eppo.int/taxon/1PRNG'>eppo:1PRNG</a>
-        </td>
+        <td><a href='https://www.wikidata.org/wiki/Q2946681'>wikidata:Q2946681</a></td>
       </tr>
       <tr>
         <th>Süßkirsche</th>
@@ -944,10 +942,26 @@
         <th>Johannisbeere</th>
         <td><i>Ribes</i></td>
         <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th>Rote Johannisbeere</th>
+        <td><i>Ribes rubrum</i></td>
+        <td></td>
         <td>
-          <a href='https://www.wikidata.org/wiki/Q22691'>wikidata:Q22691</a><br>
-          <a href='https://www.gbif.org/species/2986095'>gbif:2986095</a><br>
-          <a href='https://gd.eppo.int/taxon/1RIBG'>eppo:1RIBG</a>
+          <a href='https://www.wikidata.org/wiki/Q146661'>wikidata:Q146661</a><br>
+          <a href='https://www.gbif.org/species/2986097'>gbif:2986097</a><br>
+          <a href='https://gd.eppo.int/taxon/RIBRU'>eppo:RIBRU</a>
+        </td>
+      </tr>
+      <tr>
+        <th>Schwarze Johannisbeere</th>
+        <td><i>Ribes nigrum</i></td>
+        <td></td>
+        <td>
+          <a href='https://www.wikidata.org/wiki/Q146604'>wikidata:Q146604</a><br>
+          <a href='https://www.gbif.org/species/2986192'>gbif:2986192</a><br>
+          <a href='https://gd.eppo.int/taxon/RIBNI'>eppo:RIBNI</a>
         </td>
       </tr>
       <tr>
@@ -1058,8 +1072,7 @@
     <p>Beispiel: <code>urn:uuid:0d1c7f0e-52a4-4d0b-8a51-6f2f4c1e9a10</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> id von Pflege oder Bonitur, je Merkmal eine eigene nötig<br> <b>SEPP:</b> uuid des
-      Protokolls, je Merkmal eine eigene nötig<br> <b>treedoc:</b> id von Messwert oder Notiz<br>
-      <b>Mundraub:</b> –
+      Protokolls, je Merkmal eine eigene nötig<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-baum'>
@@ -1068,7 +1081,7 @@
     <p>URI des Baums, zu dem der Eintrag gehört. Der Baum muss nicht in derselben Lieferung stehen.</p>
     <p>Beispiel: <code>https://treedoc.foxel.org/store/abc123/</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> baumId (intern)<br> <b>SEPP:</b> Zuordnung zum Baum<br> <b>treedoc:</b> tree_id<br>
+      <b>Baumbuch:</b> baumId (intern)<br> <b>SEPP:</b> Zuordnung zum Baum<br> <b>treedoc:</b> –<br>
       <b>Mundraub:</b> –
     </p>
   </article>
@@ -1084,8 +1097,7 @@
     <p>Beispiel: <code>2026</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> datum der Pflege; bei Bonituren nur das Jahr<br> <b>SEPP:</b> kein eigenes Feld;
-      Zeitpunkt des Anlegens oder Text der Bezeichnung<br> <b>treedoc:</b> measured_at, observed_at<br>
-      <b>Mundraub:</b> –
+      Zeitpunkt des Anlegens oder Text der Bezeichnung<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-merkmal'>
@@ -1101,7 +1113,7 @@
     <p>Beispiel: <code>stammumfang</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> Feldname, etwa Stammumfang<br> <b>SEPP:</b> Beschriftung des Feldes<br> <b>treedoc:</b>
-      quantity; beim Foto state für jahresphase<br> <b>Mundraub:</b> –
+      –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-wert'>
@@ -1111,7 +1123,7 @@
     <p>Beispiel: <code>94</code></p>
     <p>Beispiel: <code>6.5</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Zahl<br> <b>SEPP:</b> Zahl<br> <b>treedoc:</b> value<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> Zahl<br> <b>SEPP:</b> Zahl<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-stufe'>
@@ -1120,8 +1132,8 @@
     <p>Die Beobachtung in Worten, wo es keine Zahl gibt.</p>
     <p>Beispiel: <code>Vollblüte</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Text der Auswahl<br> <b>SEPP:</b> Text der Auswahl<br> <b>treedoc:</b> state am
-      Foto<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> Text der Auswahl<br> <b>SEPP:</b> Text der Auswahl<br> <b>treedoc:</b> –<br>
+      <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-einheit'>
@@ -1131,7 +1143,7 @@
     <p>Beispiel: <code>cm</code></p>
     <p>Beispiel: <code>m</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> aus der Beschriftung<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> unit<br>
+      <b>Baumbuch:</b> aus der Beschriftung<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br>
       <b>Mundraub:</b> –
     </p>
   </article>
@@ -1141,7 +1153,7 @@
     <p>Wie beobachtet oder gemessen wurde.</p>
     <p>Beispiel: <code>messband</code></p>
     <p>Beispiel: <code>sichtbeurteilung</code></p>
-    <p class='mut'><b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> method<br> <b>Mundraub:</b> –</p>
+    <p class='mut'><b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –</p>
   </article>
   <article id='feld-beobachtungen-beobachter'>
     <h3><code>beobachter</code> <span class='op'>optional</span></h3>
@@ -1149,7 +1161,7 @@
     <p>Wer beobachtet hat.</p>
     <p>Beispiel: <code>M. Muster</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> created_by<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-fotos'>
@@ -1159,7 +1171,7 @@
     <p>Beispiel: <code>[&quot;urn:uuid:5b1f0c52-8a0e-4c39-9d5e-3f6f7a1c2b90&quot;]</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> umgekehrt: das Foto zeigt auf die Pflege<br> <b>SEPP:</b> Fotos am Protokoll<br>
-      <b>treedoc:</b> photo_id<br> <b>Mundraub:</b> –
+      <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-beobachtungen-bemerkung'>
@@ -1168,7 +1180,7 @@
     <p>Freier Text.</p>
     <p>Beispiel: <code>Band zweimal angelegt.</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> Beschreibung<br> <b>SEPP:</b> Bemerkung<br> <b>treedoc:</b> note<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> Beschreibung<br> <b>SEPP:</b> Bemerkung<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
 </section>
@@ -1208,7 +1220,7 @@
     <p>Beispiel: <code>urn:uuid:5b1f0c52-8a0e-4c39-9d5e-3f6f7a1c2b90</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> id<br> <b>SEPP:</b> Baumpflegefoto uuid, gilt für mehrere Bilder<br> <b>treedoc:</b>
-      id<br> <b>Mundraub:</b> –
+      –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-baum'>
@@ -1217,18 +1229,18 @@
     <p>URI des Baums, zu dem der Eintrag gehört. Der Baum muss nicht in derselben Lieferung stehen.</p>
     <p>Beispiel: <code>https://treedoc.foxel.org/store/abc123/</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> baumId (intern)<br> <b>SEPP:</b> Zuordnung zum Baum<br> <b>treedoc:</b> tree_id<br>
+      <b>Baumbuch:</b> baumId (intern)<br> <b>SEPP:</b> Zuordnung zum Baum<br> <b>treedoc:</b> –<br>
       <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-datei'>
     <h3><code>datei</code> <span class='pf'>Pflicht</span></h3>
-    <p class='mut'>URI, höchstens 2000 Zeichen</p>
+    <p class='mut'>Webadresse oder relativer Pfad, höchstens 2000 Zeichen</p>
     <p>Webadresse des Bildes oder Pfad relativ zu dieser Datei.</p>
-    <p>Beispiel: <code>fotos/5b1f0c52.jpg</code></p>
+    <p>Beispiel: <code>fotos/5b1f0c52-SYNTHETISCH.jpg</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> nur lokal oder mit Anmeldung<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b>
-      store_key<br> <b>Mundraub:</b> field_image
+      <b>Baumbuch:</b> nur lokal oder mit Anmeldung<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br>
+      <b>Mundraub:</b> field_image
     </p>
   </article>
   <article id='feld-fotos-geaendert'>
@@ -1237,8 +1249,8 @@
     <p>Wann die Angaben zum Foto zuletzt geändert wurden.</p>
     <p>Beispiel: <code>2026-12-22T12:00:00Z</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> updatedAt<br> <b>SEPP:</b> Bilder geändert am<br> <b>treedoc:</b> saved_at des
-      Baums<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> updatedAt<br> <b>SEPP:</b> Bilder geändert am<br> <b>treedoc:</b> –<br>
+      <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-aufgenommen'>
@@ -1247,8 +1259,7 @@
     <p>Aufnahmezeitpunkt mit Zeitzone.</p>
     <p>Beispiel: <code>2026-04-24T15:20:00+02:00</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> aufgenommen<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> timestamp<br>
-      <b>Mundraub:</b> –
+      <b>Baumbuch:</b> aufgenommen<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-motiv'>
@@ -1280,7 +1291,7 @@
     <p>Beispiel: <code>Gesamtbaum</code></p>
     <p class='mut'>
       <b>Baumbuch:</b> zuordnung; „vor“ und „nach der Pflege“ werden später über die Maßnahme abgebildet<br>
-      <b>SEPP:</b> Fotozuordnung<br> <b>treedoc:</b> topic<br> <b>Mundraub:</b> –
+      <b>SEPP:</b> Fotozuordnung<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-lage_genauigkeit_m'>
@@ -1289,8 +1300,7 @@
     <p>Genauigkeit der Kameraposition als Radius in Metern, gleiche Bedeutung wie beim Baum.</p>
     <p>Beispiel: <code>2.5</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> gps_horiz_err_m<br>
-      <b>Mundraub:</b> –
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-richtung_grad'>
@@ -1299,7 +1309,7 @@
     <p>Blickrichtung der Kamera in Grad: 0 ist geografisch Nord, 90 ist Ost.</p>
     <p>Beispiel: <code>212</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> compass_deg<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-urheber'>
@@ -1308,14 +1318,14 @@
     <p>Wer das Foto gemacht hat.</p>
     <p>Beispiel: <code>M. Muster</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> creator<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> nicht bekannt<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
   <article id='feld-fotos-sha1'>
     <h3><code>sha1</code> <span class='op'>optional</span></h3>
     <p class='mut'>Text, höchstens 40 Zeichen</p>
     <p>SHA-1 der Bilddatei. Damit fallen Dubletten und beschädigte Dateien auf.</p>
-    <p>Beispiel: <code>da39a3ee5e6b4b0d3255bfef95601890afd80709</code></p>
+    <p>Beispiel: <code>535d22ffe8f3296fc7c5fd51fd3eaf1e8900c9d3</code></p>
     <p class='mut'><b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –</p>
   </article>
   <article id='feld-fotos-bemerkung'>
@@ -1324,7 +1334,7 @@
     <p>Freier Text.</p>
     <p>Beispiel: <code>Alte Schnittwunde, überwallt</code></p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> Bemerkung<br> <b>treedoc:</b> description<br> <b>Mundraub:</b> –
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> Bemerkung<br> <b>treedoc:</b> –<br> <b>Mundraub:</b> –
     </p>
   </article>
 </section>
@@ -1542,7 +1552,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;ID als urn:uuid&quot;,
             &quot;SEPP&quot;: &quot;Baum-uuid als urn:uuid&quot;,
-            &quot;treedoc&quot;: &quot;https://treedoc.foxel.org/store/{id}/&quot;,
+            &quot;treedoc&quot;: &quot;uri, die Archivseite https://treedoc.foxel.org/store/{id}/&quot;,
             &quot;Mundraub&quot;: &quot;https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen&quot;,
             &quot;OpenStreetMap&quot;: &quot;https://www.openstreetmap.org/node/{id}&quot;
           },
@@ -1565,7 +1575,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;–&quot;,
             &quot;SEPP&quot;: &quot;–&quot;,
-            &quot;treedoc&quot;: &quot;osm.id als OSM-Adresse&quot;,
+            &quot;treedoc&quot;: &quot;osm_id als OSM-Adresse, nur im CSV&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;website, wenn dort die Seite genau dieses Baums steht&quot;
           },
@@ -1581,7 +1591,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;–&quot;,
             &quot;SEPP&quot;: &quot;–&quot;,
-            &quot;treedoc&quot;: &quot;vorgaenger_tree_id&quot;,
+            &quot;treedoc&quot;: &quot;–&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;–&quot;
           },
@@ -1597,7 +1607,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;Baum-Nr.&quot;,
             &quot;SEPP&quot;: &quot;Baumnummer&quot;,
-            &quot;treedoc&quot;: &quot;loc_name&quot;,
+            &quot;treedoc&quot;: &quot;baumnummer&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;loc_name, manchmal ref&quot;
           },
@@ -1624,7 +1634,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;aus Vitalität „abgestorben“&quot;,
             &quot;SEPP&quot;: &quot;aus Vitalität „abgestorben“&quot;,
-            &quot;treedoc&quot;: &quot;status: aktiv wird stehend&quot;,
+            &quot;treedoc&quot;: &quot;status: aktiv oder leer wird stehend. bongert.geojson enthält nur stehende Bäume&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;natural=tree wird stehend; gerodete Bäume werden meist gelöscht&quot;
           }
@@ -1639,7 +1649,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;Geändert am, nur Tagesdatum&quot;,
             &quot;SEPP&quot;: &quot;Geändert am&quot;,
-            &quot;treedoc&quot;: &quot;letzte Änderung&quot;,
+            &quot;treedoc&quot;: &quot;updated_at, nur Tagesdatum&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;Zeitstempel der letzten Version des Knotens&quot;
           },
@@ -1655,7 +1665,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;Genauigkeit (m)&quot;,
             &quot;SEPP&quot;: &quot;–&quot;,
-            &quot;treedoc&quot;: &quot;estimate.error_m, nur bei Quelle estimate&quot;,
+            &quot;treedoc&quot;: &quot;–&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;–&quot;
           }
@@ -1694,6 +1704,8 @@
             &quot;Holunder&quot;,
             &quot;Weißdorn&quot;,
             &quot;Johannisbeere&quot;,
+            &quot;Rote Johannisbeere&quot;,
+            &quot;Schwarze Johannisbeere&quot;,
             &quot;Stachelbeere&quot;,
             &quot;Rosskastanie&quot;,
             &quot;Ahorn&quot;,
@@ -1703,7 +1715,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;Obstart&quot;,
             &quot;SEPP&quot;: &quot;Obstart&quot;,
-            &quot;treedoc&quot;: &quot;aus species abgeleitet&quot;,
+            &quot;treedoc&quot;: &quot;obstart&quot;,
             &quot;Mundraub&quot;: &quot;tid, Kategorie&quot;,
             &quot;OpenStreetMap&quot;: &quot;aus species, genus oder taxon abgeleitet&quot;
           }
@@ -1806,7 +1818,7 @@
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;–&quot;,
             &quot;SEPP&quot;: &quot;–&quot;,
-            &quot;treedoc&quot;: &quot;obstdoc_id mit Kürzel obstdoc:&quot;,
+            &quot;treedoc&quot;: &quot;–&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;cultivar:wikidata mit Kürzel wikidata:&quot;
           },

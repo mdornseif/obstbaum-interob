@@ -162,7 +162,7 @@
           "x-entsprechung": {
             "Baumbuch": "ID als urn:uuid",
             "SEPP": "Baum-uuid als urn:uuid",
-            "treedoc": "https://treedoc.foxel.org/store/{id}/",
+            "treedoc": "uri, die Archivseite https://treedoc.foxel.org/store/{id}/",
             "Mundraub": "https://mundraub.org/node/{nid}, kann mehrere Bäume umfassen",
             "OpenStreetMap": "https://www.openstreetmap.org/node/{id}"
           },
@@ -185,7 +185,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "–",
-            "treedoc": "osm.id als OSM-Adresse",
+            "treedoc": "osm_id als OSM-Adresse, nur im CSV",
             "Mundraub": "–",
             "OpenStreetMap": "website, wenn dort die Seite genau dieses Baums steht"
           },
@@ -201,7 +201,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "–",
-            "treedoc": "vorgaenger_tree_id",
+            "treedoc": "–",
             "Mundraub": "–",
             "OpenStreetMap": "–"
           },
@@ -217,7 +217,7 @@
           "x-entsprechung": {
             "Baumbuch": "Baum-Nr.",
             "SEPP": "Baumnummer",
-            "treedoc": "loc_name",
+            "treedoc": "baumnummer",
             "Mundraub": "–",
             "OpenStreetMap": "loc_name, manchmal ref"
           },
@@ -244,7 +244,7 @@
           "x-entsprechung": {
             "Baumbuch": "aus Vitalität „abgestorben“",
             "SEPP": "aus Vitalität „abgestorben“",
-            "treedoc": "status: aktiv wird stehend",
+            "treedoc": "status: aktiv oder leer wird stehend. bongert.geojson enthält nur stehende Bäume",
             "Mundraub": "–",
             "OpenStreetMap": "natural=tree wird stehend; gerodete Bäume werden meist gelöscht"
           }
@@ -259,7 +259,7 @@
           "x-entsprechung": {
             "Baumbuch": "Geändert am, nur Tagesdatum",
             "SEPP": "Geändert am",
-            "treedoc": "letzte Änderung",
+            "treedoc": "updated_at, nur Tagesdatum",
             "Mundraub": "–",
             "OpenStreetMap": "Zeitstempel der letzten Version des Knotens"
           },
@@ -275,7 +275,7 @@
           "x-entsprechung": {
             "Baumbuch": "Genauigkeit (m)",
             "SEPP": "–",
-            "treedoc": "estimate.error_m, nur bei Quelle estimate",
+            "treedoc": "–",
             "Mundraub": "–",
             "OpenStreetMap": "–"
           }
@@ -314,6 +314,8 @@
             "Holunder",
             "Weißdorn",
             "Johannisbeere",
+            "Rote Johannisbeere",
+            "Schwarze Johannisbeere",
             "Stachelbeere",
             "Rosskastanie",
             "Ahorn",
@@ -323,7 +325,7 @@
           "x-entsprechung": {
             "Baumbuch": "Obstart",
             "SEPP": "Obstart",
-            "treedoc": "aus species abgeleitet",
+            "treedoc": "obstart",
             "Mundraub": "tid, Kategorie",
             "OpenStreetMap": "aus species, genus oder taxon abgeleitet"
           }
@@ -426,7 +428,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "–",
-            "treedoc": "obstdoc_id mit Kürzel obstdoc:",
+            "treedoc": "–",
             "Mundraub": "–",
             "OpenStreetMap": "cultivar:wikidata mit Kürzel wikidata:"
           },

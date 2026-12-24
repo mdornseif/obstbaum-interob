@@ -35,12 +35,12 @@
     {
       "obstart": "Kirsche",
       "weitere_namen": [],
-      "obstart_lat": "Prunus",
-      "lat_synonyme": [],
+      "obstart_lat": "Prunus subg. Cerasus",
+      "lat_synonyme": [
+        "Cerasus"
+      ],
       "obstart_ids": [
-        "wikidata:Q190545",
-        "gbif:3020559",
-        "eppo:1PRNG"
+        "wikidata:Q2946681"
       ]
     },
     {
@@ -339,10 +339,28 @@
       "weitere_namen": [],
       "obstart_lat": "Ribes",
       "lat_synonyme": [],
+      "obstart_ids": []
+    },
+    {
+      "obstart": "Rote Johannisbeere",
+      "weitere_namen": [],
+      "obstart_lat": "Ribes rubrum",
+      "lat_synonyme": [],
       "obstart_ids": [
-        "wikidata:Q22691",
-        "gbif:2986095",
-        "eppo:1RIBG"
+        "wikidata:Q146661",
+        "gbif:2986097",
+        "eppo:RIBRU"
+      ]
+    },
+    {
+      "obstart": "Schwarze Johannisbeere",
+      "weitere_namen": [],
+      "obstart_lat": "Ribes nigrum",
+      "lat_synonyme": [],
+      "obstart_ids": [
+        "wikidata:Q146604",
+        "gbif:2986192",
+        "eppo:RIBNI"
       ]
     },
     {

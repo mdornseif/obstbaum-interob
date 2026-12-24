@@ -131,7 +131,7 @@
           "x-entsprechung": {
             "Baumbuch": "id",
             "SEPP": "Baumpflegefoto uuid, gilt für mehrere Bilder",
-            "treedoc": "id",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 2000
@@ -146,7 +146,7 @@
           "x-entsprechung": {
             "Baumbuch": "baumId (intern)",
             "SEPP": "Zuordnung zum Baum",
-            "treedoc": "tree_id",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 2000
@@ -156,12 +156,12 @@
           "pattern": "^(https?://\\S+|(?!/)(?!.*\\.\\.)[^\\s:\\\\]+)$",
           "description": "Webadresse des Bildes oder Pfad relativ zu dieser Datei.",
           "examples": [
-            "fotos/5b1f0c52.jpg"
+            "fotos/5b1f0c52-SYNTHETISCH.jpg"
           ],
           "x-entsprechung": {
             "Baumbuch": "nur lokal oder mit Anmeldung",
             "SEPP": "nicht bekannt",
-            "treedoc": "store_key",
+            "treedoc": "–",
             "Mundraub": "field_image"
           },
           "maxLength": 2000
@@ -176,7 +176,7 @@
           "x-entsprechung": {
             "Baumbuch": "updatedAt",
             "SEPP": "Bilder geändert am",
-            "treedoc": "saved_at des Baums",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 40
@@ -191,7 +191,7 @@
           "x-entsprechung": {
             "Baumbuch": "aufgenommen",
             "SEPP": "nicht bekannt",
-            "treedoc": "timestamp",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 40
@@ -221,7 +221,7 @@
           "x-entsprechung": {
             "Baumbuch": "zuordnung; „vor“ und „nach der Pflege“ werden später über die Maßnahme abgebildet",
             "SEPP": "Fotozuordnung",
-            "treedoc": "topic",
+            "treedoc": "–",
             "Mundraub": "–"
           }
         },
@@ -235,7 +235,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "nicht bekannt",
-            "treedoc": "gps_horiz_err_m",
+            "treedoc": "–",
             "Mundraub": "–"
           }
         },
@@ -250,7 +250,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "nicht bekannt",
-            "treedoc": "compass_deg",
+            "treedoc": "–",
             "Mundraub": "–"
           }
         },
@@ -264,7 +264,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "nicht bekannt",
-            "treedoc": "creator",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 200
@@ -274,7 +274,7 @@
           "pattern": "^[0-9a-f]{40}$",
           "description": "SHA-1 der Bilddatei. Damit fallen Dubletten und beschädigte Dateien auf.",
           "examples": [
-            "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+            "535d22ffe8f3296fc7c5fd51fd3eaf1e8900c9d3"
           ],
           "x-entsprechung": {
             "Baumbuch": "–",
@@ -294,7 +294,7 @@
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "Bemerkung",
-            "treedoc": "description",
+            "treedoc": "–",
             "Mundraub": "–"
           },
           "maxLength": 10000
