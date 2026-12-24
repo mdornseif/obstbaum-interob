@@ -1,6 +1,6 @@
 # Baumbuch: Testdateien und echte Exporte
 
-Entstanden am 23.12.2026 in der Web-App, ohne Konto. Was wir damit gemacht haben, steht auf der Seite [End-to-End-Tests](https://mdornseif.github.io/obstbaum-interob/tests.html).
+Entstanden am 23.12.2026 in der Web-App, ohne Konto. Was wir damit gemacht haben, steht auf der Seite [Export und Import](https://mdornseif.github.io/obstbaum-interob/tests.html).
 
 | Datei | Was es ist |
 |---|---|

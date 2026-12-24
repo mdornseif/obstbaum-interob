@@ -2,9 +2,9 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>End-to-End-Tests – Obstbaumdaten austauschen</title>
+<title>Export und Import – Obstbaumdaten austauschen</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Eine Streuobstwiese mit 31 Bäumen, wirklich zwischen treedoc, SEPP und Baumbuch übertragen: was ankommt und was verloren geht.">
+<meta name="description" content="Was Obstbaumprogramme lesen und schreiben. Eine Streuobstwiese mit 31 Bäumen, wirklich zwischen treedoc, SEPP und Baumbuch übertragen: was ankommt und was verloren geht.">
 <style>
   :root {
     color-scheme:light dark;
@@ -152,10 +152,10 @@
 <body>
 <header>
   <p><a href="./">Startseite</a></p>
-  <h1>End-to-End-Tests</h1>
+  <h1>Export und Import</h1>
   <p class="vor">
-    Was kommt an, wenn man eine echte Streuobstwiese von einem Programm ins andere bringt? Wir haben es mit
-    treedoc, SEPP und Baumbuch ausprobiert.
+    Was lesen und schreiben die Programme, und was kommt an, wenn man eine echte Streuobstwiese von einem ins
+    andere bringt? Wir haben es mit treedoc, SEPP und Baumbuch ausprobiert.
   </p>
 </header>
 
@@ -231,8 +231,109 @@
   </table>
 </section>
 
+<section id="programme">
+  <h2>Die Programme einzeln</h2>
+  <h3 id="sepp">SEPP</h3>
+  <p><b>Hinein</b></p>
+  <ul>
+    <li>
+      Aus GeoJSON-Dateien macht das Portal nur eine Kartenebene. Der Import in die Themen „Standort“ und
+      „Baum“ ist für unser normales Konto gesperrt.
+    </li>
+    <li>
+      Es bleibt nur das Formular: zuerst die Wiese mit ihrem Umriss, dann jeder Baum einzeln. Jeder Baum muss
+      in der Fläche eines Standorts liegen.
+    </li>
+    <li>Das Pflanzdatum ist Pflicht und verlangt einen Tag. Der heutige ist vorgetragen.</li>
+    <li>
+      SEPP füllt außerdem Fruchtbehang („keine“), Pflanzsystem („herkömmlich“) und Bodenzusatzstoffe („kein“)
+      aus. Später sieht das aus, als hätte es jemand festgestellt.
+    </li>
+    <li>Für fremde Kennungen gibt es kein Feld.</li>
+  </ul>
+  <p><b>Heraus</b></p>
+  <p>
+    Das klappt mit einem normalen Konto, auch für alle Bäume auf einmal. Je nach Format fehlt aber etwas
+    anderes:
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Format</th>
+        <th scope="col">Koordinaten</th>
+        <th scope="col">Auswahlwerte</th>
+        <th scope="col">Was sonst auffällt</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">CSV</th>
+        <td data-l="Koordinaten">fehlen</td>
+        <td data-l="Auswahlwerte">als Text: „Apfel“, „Hochstamm“</td>
+        <td data-l="Was sonst auffällt">
+          Zwei Spalten heißen „RS/Vitalität“, zwei „Bemerkung“. Umlaute in Windows-Kodierung statt UTF-8
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">GeoJSON, KML</th>
+        <td data-l="Koordinaten">vorhanden, bei GeoJSON auf unter 1 cm genau zurückbekommen</td>
+        <td data-l="Auswahlwerte">als Nummer: 1, 1</td>
+        <td data-l="Was sonst auffällt">Eindeutige technische Feldnamen wie <code>baumart_id</code></td>
+      </tr>
+      <tr>
+        <th scope="row">Shape</th>
+        <td data-l="Koordinaten">vorhanden</td>
+        <td data-l="Auswahlwerte">als Nummer</td>
+        <td data-l="Was sonst auffällt">
+          Feldnamen auf zehn Zeichen gekürzt: Aus <code>unterlage_arbeitsname</code> und den Nachbarfeldern
+          werden <code>unterlag_1</code> bis <code>unterlag_6</code>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Vollständig wird es erst, wenn man CSV und GeoJSON exportiert und über die UUID des Baums zusammenführt.
+    Zum Baum gehört die UUID des Standorts, so findet man die Wiese wieder. Pflegeprotokolle, Bonituren und
+    Fotos sind weitere Exporte.
+  </p>
+  <h3 id="baumbuch">Baumbuch</h3>
+  <p>
+    Als einziges der Obstbaumprogramme bietet es normalen Nutzern beides an, CSV und GeoJSON hinein und
+    heraus. Es zeigt vor dem Einlesen, was neu ist und was aktualisiert wird, und nennt ausdrücklich den
+    „SEPP-Export“ als Quelle. Der eigene Export enthält nur die Stammdaten und die letzte Pflege, aber keine
+    Vitalität, keine früheren Pflegeprotokolle und keine Fotos.
+  </p>
+  <h3>Die anderen</h3>
+  <ul>
+    <li>
+      <b>treedoc:</b> Heraus kommt eine <code>tree.json</code> je Baum. Ein JSON-Schema beschreibt jedes Feld,
+      und jede Datei wird dagegen geprüft. Dazu gibt es GeoJSON je Baum und je Wiese sowie ein CSV je Wiese.
+      Messwerte wie Stammumfang gibt es nur über die Programmierschnittstelle. Hinein geht es nur über
+      <a href="https://forge.23.nu/md/treephoto">TreePhoto</a>, Obsidian und OpenStreetMap. Einen Import für
+      CSV oder GeoJSON gibt es nicht.
+    </li>
+    <li>
+      <b>Erhalternetzwerk:</b> Hinein über Webformulare oder die Excel-Vorlagen. Einen Export kennen wir
+      nicht, nur Webseiten: die eigenen Einträge als Liste, geprüfte Akzessionen auch öffentlich. Koordinaten
+      und fremde Kennungen haben dort kein Feld, wer von dort umzieht, muss jeden Baum neu zuordnen.
+    </li>
+    <li><b>Mundraub:</b> Hinein über ein Webformular. Einen offiziellen Export gibt es nicht.</li>
+    <li>
+      <b>OpenStreetMap:</b> Heraus kommt alles, für jeden und samt früheren Fassungen. Hinein geht es auch
+      über die Programmierschnittstelle, größere Importe müssen aber vorher mit der Gemeinschaft abgesprochen
+      werden. Protokolle und Bonituren gehören nicht dorthin.
+    </li>
+    <li>
+      <b>QGIS:</b> Liest und schreibt fast alles und eignet sich zum Umwandeln und Zusammenführen. Was ein
+      Feld bedeutet, weiß es nicht: Vermutlich hat sich jeder sein eigenes Schema gebaut. Deshalb fehlt QGIS
+      in der <a href="./#felder">Feldtabelle</a>.
+    </li>
+  </ul>
+</section>
+
 <section id="vorgehen">
-  <h2>So haben wir getestet</h2>
+  <h2>Die Tests im Einzelnen</h2>
+  <h3>So haben wir getestet</h3>
   <ul>
     <li>
       <b>Daten:</b> die Streuobstwiese der Naturschule Aggerbogen aus treedoc, 31 Bäume und ein gerodeter.
@@ -254,12 +355,10 @@
 </section>
 
 <section id="treedoc-sepp">
-  <h2>treedoc → SEPP</h2>
+  <h3>treedoc → SEPP</h3>
   <p>
-    Unsere GeoJSON-Dateien nahm das Portal an, machte daraus aber nur eine Kartenebene. Der Import in die
-    Themen „Standort“ und „Baum“ ist für unser Konto gesperrt. Deshalb haben wir die Wiese und alle 31 Bäume
-    über die Formulare eingetragen und danach jedes Feld zurückgelesen: Alle Werte stimmten, die Lage auf
-    unter 1 cm.
+    Weil der <a href="#sepp">Import gesperrt</a> ist, haben wir die Wiese und alle 31 Bäume über die Formulare
+    eingetragen und danach jedes Feld zurückgelesen: Alle Werte stimmten, die Lage auf unter 1 cm.
   </p>
   <p>Drei Dinge wirken bei jedem weiteren Umzug nach:</p>
   <ul>
@@ -267,23 +366,22 @@
       <b>Sorte:</b> Wir haben sie als „Arbeitsname“ eingetragen, nicht aus der Sortenliste von SEPP gewählt.
     </li>
     <li>
-      <b>Pflanzdatum:</b> SEPP verlangt einen Tag. Aus „1992“ wurde der 1.1.1992. Bei vier Bäumen ohne
-      bekanntes Jahr blieb der Tag der Eingabe stehen.
+      <b>Pflanzdatum:</b> Aus „1992“ wurde der 1.1.1992. Bei vier Bäumen ohne bekanntes Jahr blieb der Tag der
+      Eingabe stehen.
     </li>
-    <li><b>Kennung aus treedoc:</b> Dafür gibt es kein Feld, der Link steht in der Bemerkung.</li>
+    <li><b>Kennung aus treedoc:</b> Der Link steht jetzt in der Bemerkung.</li>
   </ul>
   <p>
-    Zurück kommt alles nur, wenn man zwei Exporte zusammenführt: CSV hat die Texte, GeoJSON die Koordinaten.
-    Mehr dazu unter <a href="./#austausch-sepp">Export- und Importmöglichkeiten</a>. Die
-    <a href="https://github.com/mdornseif/obstbaum-interob/tree/main/examples/echt/nativ/sepp">Exporte liegen
+    Danach haben wir alles wieder exportiert. Die
+    <a href="https://github.com/mdornseif/obstbaum-interob/tree/main/examples/echt/nativ/sepp">Dateien liegen
     bei den Beispielen</a>.
   </p>
 </section>
 
 <section id="treedoc-baumbuch">
-  <h2>treedoc → Baumbuch</h2>
+  <h3>treedoc → Baumbuch</h3>
   <p>Drei Dateien mit denselben Bäumen, von unbearbeitet bis angepasst.</p>
-  <h3>1. Das CSV aus treedoc, unverändert</h3>
+  <h4>1. Das CSV aus treedoc, unverändert</h4>
   <p>
     Datei:
     <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/treedoc/bongert-IiVfBD5-2026-12-22.csv">bongert-IiVfBD5-2026-12-22.csv</a>.
@@ -303,7 +401,7 @@
       <figcaption>Nach dem Import: neue Nummern, alles „Sonstige“</figcaption>
     </figure>
   </div>
-  <h3>2. Unser Austauschformat, unverändert</h3>
+  <h4>2. Unser Austauschformat, unverändert</h4>
   <p>
     Datei:
     <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/aggerbogen/baeume.geojson">aggerbogen/baeume.geojson</a>.
@@ -326,7 +424,7 @@
       <figcaption>Baum 618 nach dem Import</figcaption>
     </figure>
   </div>
-  <h3>3. Eine für Baumbuch umgebaute Datei</h3>
+  <h4>3. Eine für Baumbuch umgebaute Datei</h4>
   <p>
     Datei:
     <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/eingabe-aus-treedoc.geojson">eingabe-aus-treedoc.geojson</a>.
@@ -356,18 +454,15 @@
 </section>
 
 <section id="sepp-baumbuch">
-  <h2>SEPP → Baumbuch</h2>
-  <p>
-    Ausgangspunkt sind die echten Exporte der Bäume, die wir vorher in SEPP eingetragen hatten. Baumbuch nennt
-    den „SEPP-Export“ ausdrücklich als Quelle für den CSV-Import.
-  </p>
-  <h3>1. Das CSV aus SEPP, unverändert</h3>
+  <h3>SEPP → Baumbuch</h3>
+  <p>Ausgangspunkt sind die echten Exporte der Bäume, die wir vorher in SEPP eingetragen hatten.</p>
+  <h4>1. Das CSV aus SEPP, unverändert</h4>
   <p>
     Datei:
     <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/baeume.csv">baeume.csv</a>.
     Baumbuch lehnt sie ab. Es sucht Koordinaten, und die schreibt SEPP nicht ins CSV.
   </p>
-  <h3>2. Das GeoJSON aus SEPP, unverändert</h3>
+  <h4>2. Das GeoJSON aus SEPP, unverändert</h4>
   <p>
     Dateien:
     <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/sepp/standort.geojson">standort.geojson</a>
@@ -391,7 +486,7 @@
       <figcaption>GeoJSON der Bäume: alles „Sonstige“</figcaption>
     </figure>
   </div>
-  <h3>3. Das CSV, von uns um Koordinaten ergänzt</h3>
+  <h4>3. Das CSV, von uns um Koordinaten ergänzt</h4>
   <p>
     Datei:
     <a href="https://github.com/mdornseif/obstbaum-interob/blob/main/examples/echt/nativ/baumbuch/eingabe-aus-sepp.csv">eingabe-aus-sepp.csv</a>.
@@ -440,7 +535,7 @@
 </section>
 
 <section id="baumbuch-baumbuch">
-  <h2>Baumbuch → Baumbuch</h2>
+  <h3>Baumbuch → Baumbuch</h3>
   <p>
     Den Bestand aus treedoc haben wir exportiert und in ein zweites, leeres Baumbuch eingelesen, einmal als
     CSV und einmal als GeoJSON. Alle Stammdaten der 31 Bäume sind danach gleich. Die Wiese kommt nur mit
@@ -496,7 +591,7 @@
       <figcaption>Nachher: 0 Protokolle, 0 Fotos</figcaption>
     </figure>
   </div>
-  <h3>Zweimal einlesen</h3>
+  <h4>Zweimal einlesen</h4>
   <ul>
     <li>
       <b>Der eigene Export im selben Bestand:</b> Baumbuch erkennt alle 31 Bäume an der Kennung und bietet an,
