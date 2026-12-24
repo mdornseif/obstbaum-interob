@@ -176,16 +176,17 @@
             "maxLength": 2000
           },
           "uniqueItems": true,
-          "description": "Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben.",
+          "description": "Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben. Ein OSM-Knoten heißt immer https://www.openstreetmap.org/node/{id}, mit https und www, ohne Schrägstrich am Ende. Die Adresse benennt den Knoten und wird als Text verglichen.",
           "examples": [
             [
+              "https://www.openstreetmap.org/node/14516668919",
               "urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55"
             ]
           ],
           "x-entsprechung": {
             "Baumbuch": "–",
             "SEPP": "–",
-            "treedoc": "osm_id als OSM-Adresse, nur im CSV",
+            "treedoc": "weitere_uris, der verknüpfte OSM-Knoten",
             "Mundraub": "–",
             "OpenStreetMap": "website, wenn dort die Seite genau dieses Baums steht"
           },

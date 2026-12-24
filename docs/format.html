@@ -519,11 +519,16 @@
     <p class='mut'>Liste von URIs, höchstens 100 Einträge mit je 2000 Zeichen</p>
     <p>
       Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein
-      Mensch muss die Zuordnung bestätigt haben.
+      Mensch muss die Zuordnung bestätigt haben. Ein OSM-Knoten heißt immer
+      https://www.openstreetmap.org/node/{id}, mit https und www, ohne Schrägstrich am Ende. Die Adresse
+      benennt den Knoten und wird als Text verglichen.
     </p>
-    <p>Beispiel: <code>[&quot;urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55&quot;]</code></p>
+    <p>
+      Beispiel: <code>[&quot;https://www.openstreetmap.org/node/14516668919&quot;,
+      &quot;urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55&quot;]</code>
+    </p>
     <p class='mut'>
-      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> osm_id als OSM-Adresse, nur im CSV<br>
+      <b>Baumbuch:</b> –<br> <b>SEPP:</b> –<br> <b>treedoc:</b> weitere_uris, der verknüpfte OSM-Knoten<br>
       <b>Mundraub:</b> –<br> <b>OpenStreetMap:</b> website, wenn dort die Seite genau dieses Baums steht
     </p>
   </article>
@@ -1566,16 +1571,17 @@
             &quot;maxLength&quot;: 2000
           },
           &quot;uniqueItems&quot;: true,
-          &quot;description&quot;: &quot;Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben.&quot;,
+          &quot;description&quot;: &quot;Weitere URIs desselben Baums, zum Beispiel aus anderen Apps. Räumliche Nähe allein genügt nicht, ein Mensch muss die Zuordnung bestätigt haben. Ein OSM-Knoten heißt immer https://www.openstreetmap.org/node/{id}, mit https und www, ohne Schrägstrich am Ende. Die Adresse benennt den Knoten und wird als Text verglichen.&quot;,
           &quot;examples&quot;: [
             [
+              &quot;https://www.openstreetmap.org/node/14516668919&quot;,
               &quot;urn:uuid:7f0c1c9e-3a52-4c1b-9d0e-2b8f6a1d4e55&quot;
             ]
           ],
           &quot;x-entsprechung&quot;: {
             &quot;Baumbuch&quot;: &quot;–&quot;,
             &quot;SEPP&quot;: &quot;–&quot;,
-            &quot;treedoc&quot;: &quot;osm_id als OSM-Adresse, nur im CSV&quot;,
+            &quot;treedoc&quot;: &quot;weitere_uris, der verknüpfte OSM-Knoten&quot;,
             &quot;Mundraub&quot;: &quot;–&quot;,
             &quot;OpenStreetMap&quot;: &quot;website, wenn dort die Seite genau dieses Baums steht&quot;
           },
